@@ -1,0 +1,16 @@
+#!/bin/bash
+#BSUB -J perf_once
+#BSUB -q normal
+#BSUB -W 00:20
+#BSUB -n 20
+#BSUB -m "polus-c4-ib.bmc.hpc.cs.msu.ru"
+#BSUB -R "span[hosts=1]"
+#BSUB -x
+#BSUB -o lsf/perf_once.%J.out
+#BSUB -e lsf/perf_once.%J.err
+
+set -e
+export PYTHONIOENCODING=utf-8
+cd "$LS_SUBCWD"
+source lsf/enable_gcc.sh
+python3 perf_once.py

@@ -6,5 +6,6 @@ logs/
 *_measured.csv
 _check_*.png
 polus/data/campaigns/
+polus/data/perf_experiments/
 polus/lsf/*.out
 polus/lsf/*.err
