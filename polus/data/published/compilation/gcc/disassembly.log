@@ -1,0 +1,3296 @@
+
+/polusfs/home_edu/edu-cmc-sqi26/edu-cmc-sqi26-11/stream-polus-symmetric/data/campaigns/run_1618407/compilation/stream:     file format elf64-powerpcle
+
+
+Disassembly of section .init:
+
+0000000010001420 <00000025.plt_call.__gmon_start__>:
+    10001420:	18 00 41 f8 	std     r2,24(r1)
+    10001424:	c0 80 82 e9 	ld      r12,-32576(r2)
+    10001428:	a6 03 89 7d 	mtctr   r12
+    1000142c:	20 04 80 4e 	bctr
+
+0000000010001430 <_init>:
+    10001430:	03 10 40 3c 	lis     r2,4099
+    10001434:	00 81 42 38 	addi    r2,r2,-32512
+    10001438:	a6 02 08 7c 	mflr    r0
+    1000143c:	10 00 01 f8 	std     r0,16(r1)
+    10001440:	a1 ff 21 f8 	stdu    r1,-96(r1)
+    10001444:	00 00 00 60 	nop
+    10001448:	08 80 02 e8 	ld      r0,-32760(r2)
+    1000144c:	00 00 a0 2f 	cmpdi   cr7,r0,0
+    10001450:	0c 00 fe 41 	beq+    cr7,1000145c <_init+0x2c>
+    10001454:	cd ff ff 4b 	bl      10001420 <00000025.plt_call.__gmon_start__>
+    10001458:	18 00 41 e8 	ld      r2,24(r1)
+    1000145c:	60 00 21 38 	addi    r1,r1,96
+    10001460:	10 00 01 e8 	ld      r0,16(r1)
+    10001464:	a6 03 08 7c 	mtlr    r0
+    10001468:	20 00 80 4e 	blr
+
+Disassembly of section .text:
+
+0000000010001480 <00000041.plt_call._ZNSs4_Rep10_M_destroyERKSaIcE@@GLIBCXX_3.4>:
+    10001480:	18 00 41 f8 	std     r2,24(r1)
+    10001484:	08 81 82 e9 	ld      r12,-32504(r2)
+    10001488:	a6 03 89 7d 	mtctr   r12
+    1000148c:	20 04 80 4e 	bctr
+
+0000000010001490 <00000041.plt_call.omp_get_num_threads@@OMP_1.0>:
+    10001490:	18 00 41 f8 	std     r2,24(r1)
+    10001494:	a0 80 82 e9 	ld      r12,-32608(r2)
+    10001498:	a6 03 89 7d 	mtctr   r12
+    1000149c:	20 04 80 4e 	bctr
+
+00000000100014a0 <00000041.plt_call._ZNSt18basic_stringstreamIcSt11char_traitsIcESaIcEED1Ev@@GLIBCXX_3.4>:
+    100014a0:	18 00 41 f8 	std     r2,24(r1)
+    100014a4:	90 81 82 e9 	ld      r12,-32368(r2)
+    100014a8:	a6 03 89 7d 	mtctr   r12
+    100014ac:	20 04 80 4e 	bctr
+
+00000000100014b0 <00000041.plt_call._ZNSt6localeC1Ev@@GLIBCXX_3.4>:
+    100014b0:	18 00 41 f8 	std     r2,24(r1)
+    100014b4:	28 81 82 e9 	ld      r12,-32472(r2)
+    100014b8:	a6 03 89 7d 	mtctr   r12
+    100014bc:	20 04 80 4e 	bctr
+
+00000000100014c0 <00000041.plt_call._ZNSt9basic_iosIcSt11char_traitsIcEE4initEPSt15basic_streambufIcS1_E@@GLIBCXX_3.4>:
+    100014c0:	18 00 41 f8 	std     r2,24(r1)
+    100014c4:	40 81 82 e9 	ld      r12,-32448(r2)
+    100014c8:	a6 03 89 7d 	mtctr   r12
+    100014cc:	20 04 80 4e 	bctr
+
+00000000100014d0 <00000041.plt_call._ZSt20__throw_length_errorPKc@@GLIBCXX_3.4>:
+    100014d0:	18 00 41 f8 	std     r2,24(r1)
+    100014d4:	88 80 82 e9 	ld      r12,-32632(r2)
+    100014d8:	a6 03 89 7d 	mtctr   r12
+    100014dc:	20 04 80 4e 	bctr
+
+00000000100014e0 <00000041.plt_call._Unwind_Resume@@GCC_3.0>:
+    100014e0:	18 00 41 f8 	std     r2,24(r1)
+    100014e4:	b8 81 82 e9 	ld      r12,-32328(r2)
+    100014e8:	a6 03 89 7d 	mtctr   r12
+    100014ec:	20 04 80 4e 	bctr
+
+00000000100014f0 <00000041.plt_call._Znwm@@GLIBCXX_3.4>:
+    100014f0:	18 00 41 f8 	std     r2,24(r1)
+    100014f4:	b0 81 82 e9 	ld      r12,-32336(r2)
+    100014f8:	a6 03 89 7d 	mtctr   r12
+    100014fc:	20 04 80 4e 	bctr
+
+0000000010001500 <00000041.plt_call._ZNSt6chrono3_V212steady_clock3nowEv@@GLIBCXX_3.4.19>:
+    10001500:	18 00 41 f8 	std     r2,24(r1)
+    10001504:	98 81 82 e9 	ld      r12,-32360(r2)
+    10001508:	a6 03 89 7d 	mtctr   r12
+    1000150c:	20 04 80 4e 	bctr
+
+0000000010001510 <00000041.plt_call._ZNSt6localeD1Ev@@GLIBCXX_3.4>:
+    10001510:	18 00 41 f8 	std     r2,24(r1)
+    10001514:	c0 81 82 e9 	ld      r12,-32320(r2)
+    10001518:	a6 03 89 7d 	mtctr   r12
+    1000151c:	20 04 80 4e 	bctr
+
+0000000010001520 <00000041.plt_call._ZdlPv@@GLIBCXX_3.4>:
+    10001520:	18 00 41 f8 	std     r2,24(r1)
+    10001524:	c8 80 82 e9 	ld      r12,-32568(r2)
+    10001528:	a6 03 89 7d 	mtctr   r12
+    1000152c:	20 04 80 4e 	bctr
+
+0000000010001530 <00000041.plt_call.__libc_start_main@@GLIBC_2.17>:
+    10001530:	18 00 41 f8 	std     r2,24(r1)
+    10001534:	a8 80 82 e9 	ld      r12,-32600(r2)
+    10001538:	a6 03 89 7d 	mtctr   r12
+    1000153c:	20 04 80 4e 	bctr
+
+0000000010001540 <00000041.plt_call.omp_get_thread_num@@OMP_1.0>:
+    10001540:	18 00 41 f8 	std     r2,24(r1)
+    10001544:	00 81 82 e9 	ld      r12,-32512(r2)
+    10001548:	a6 03 89 7d 	mtctr   r12
+    1000154c:	20 04 80 4e 	bctr
+
+0000000010001550 <00000041.plt_call._ZNSt15basic_stringbufIcSt11char_traitsIcESaIcEE7_M_syncEPcmm@@GLIBCXX_3.4>:
+    10001550:	18 00 41 f8 	std     r2,24(r1)
+    10001554:	58 81 82 e9 	ld      r12,-32424(r2)
+    10001558:	a6 03 89 7d 	mtctr   r12
+    1000155c:	20 04 80 4e 	bctr
+
+0000000010001560 <00000041.plt_call.GOMP_parallel@@GOMP_4.0>:
+    10001560:	18 00 41 f8 	std     r2,24(r1)
+    10001564:	38 81 82 e9 	ld      r12,-32456(r2)
+    10001568:	a6 03 89 7d 	mtctr   r12
+    1000156c:	20 04 80 4e 	bctr
+
+0000000010001570 <00000041.plt_call._ZNSt8ios_base4InitC1Ev@@GLIBCXX_3.4>:
+    10001570:	18 00 41 f8 	std     r2,24(r1)
+    10001574:	d8 80 82 e9 	ld      r12,-32552(r2)
+    10001578:	a6 03 89 7d 	mtctr   r12
+    1000157c:	20 04 80 4e 	bctr
+
+0000000010001580 <00000041.plt_call._ZSt16__ostream_insertIcSt11char_traitsIcEERSt13basic_ostreamIT_T0_ES6_PKS3_l@@GLIBCXX_3.4.9>:
+    10001580:	18 00 41 f8 	std     r2,24(r1)
+    10001584:	30 81 82 e9 	ld      r12,-32464(r2)
+    10001588:	a6 03 89 7d 	mtctr   r12
+    1000158c:	20 04 80 4e 	bctr
+
+0000000010001590 <00000041.plt_call._ZNSt9basic_iosIcSt11char_traitsIcEE5clearESt12_Ios_Iostate@@GLIBCXX_3.4>:
+    10001590:	18 00 41 f8 	std     r2,24(r1)
+    10001594:	78 81 82 e9 	ld      r12,-32392(r2)
+    10001598:	a6 03 89 7d 	mtctr   r12
+    1000159c:	20 04 80 4e 	bctr
+
+00000000100015a0 <00000041.plt_call.omp_set_num_threads@@OMP_1.0>:
+    100015a0:	18 00 41 f8 	std     r2,24(r1)
+    100015a4:	68 81 82 e9 	ld      r12,-32408(r2)
+    100015a8:	a6 03 89 7d 	mtctr   r12
+    100015ac:	20 04 80 4e 	bctr
+
+00000000100015b0 <00000041.plt_call._ZNSo9_M_insertIdEERSoT_@@GLIBCXX_3.4.9>:
+    100015b0:	18 00 41 f8 	std     r2,24(r1)
+    100015b4:	80 81 82 e9 	ld      r12,-32384(r2)
+    100015b8:	a6 03 89 7d 	mtctr   r12
+    100015bc:	20 04 80 4e 	bctr
+
+00000000100015c0 <00000041.plt_call._ZNSsC1EPKcRKSaIcE@@GLIBCXX_3.4>:
+    100015c0:	18 00 41 f8 	std     r2,24(r1)
+    100015c4:	10 81 82 e9 	ld      r12,-32496(r2)
+    100015c8:	a6 03 89 7d 	mtctr   r12
+    100015cc:	20 04 80 4e 	bctr
+
+00000000100015d0 <00000041.plt_call.free@@GLIBC_2.17>:
+    100015d0:	18 00 41 f8 	std     r2,24(r1)
+    100015d4:	88 81 82 e9 	ld      r12,-32376(r2)
+    100015d8:	a6 03 89 7d 	mtctr   r12
+    100015dc:	20 04 80 4e 	bctr
+
+00000000100015e0 <00000041.plt_call._ZSt7getlineIcSt11char_traitsIcESaIcEERSt13basic_istreamIT_T0_ES7_RSbIS4_S5_T1_ES4_@@GLIBCXX_3.4>:
+    100015e0:	18 00 41 f8 	std     r2,24(r1)
+    100015e4:	90 80 82 e9 	ld      r12,-32624(r2)
+    100015e8:	a6 03 89 7d 	mtctr   r12
+    100015ec:	20 04 80 4e 	bctr
+
+00000000100015f0 <00000041.plt_call.memmove@@GLIBC_2.17>:
+    100015f0:	18 00 41 f8 	std     r2,24(r1)
+    100015f4:	a8 81 82 e9 	ld      r12,-32344(r2)
+    100015f8:	a6 03 89 7d 	mtctr   r12
+    100015fc:	20 04 80 4e 	bctr
+
+0000000010001600 <00000041.plt_call.strtoll@@GLIBC_2.17>:
+    10001600:	18 00 41 f8 	std     r2,24(r1)
+    10001604:	18 81 82 e9 	ld      r12,-32488(r2)
+    10001608:	a6 03 89 7d 	mtctr   r12
+    1000160c:	20 04 80 4e 	bctr
+
+0000000010001610 <00000041.plt_call._ZNSt8ios_baseC2Ev@@GLIBCXX_3.4>:
+    10001610:	18 00 41 f8 	std     r2,24(r1)
+    10001614:	b0 80 82 e9 	ld      r12,-32592(r2)
+    10001618:	a6 03 89 7d 	mtctr   r12
+    1000161c:	20 04 80 4e 	bctr
+
+0000000010001620 <00000041.plt_call._ZNSolsEi@@GLIBCXX_3.4>:
+    10001620:	18 00 41 f8 	std     r2,24(r1)
+    10001624:	98 80 82 e9 	ld      r12,-32616(r2)
+    10001628:	a6 03 89 7d 	mtctr   r12
+    1000162c:	20 04 80 4e 	bctr
+
+0000000010001630 <00000041.plt_call.strlen@@GLIBC_2.17>:
+    10001630:	18 00 41 f8 	std     r2,24(r1)
+    10001634:	c8 81 82 e9 	ld      r12,-32312(r2)
+    10001638:	a6 03 89 7d 	mtctr   r12
+    1000163c:	20 04 80 4e 	bctr
+
+0000000010001640 <00000041.plt_call.memcpy@@GLIBC_2.17>:
+    10001640:	18 00 41 f8 	std     r2,24(r1)
+    10001644:	e0 80 82 e9 	ld      r12,-32544(r2)
+    10001648:	a6 03 89 7d 	mtctr   r12
+    1000164c:	20 04 80 4e 	bctr
+
+0000000010001650 <00000041.plt_call.posix_memalign@@GLIBC_2.17>:
+    10001650:	18 00 41 f8 	std     r2,24(r1)
+    10001654:	d0 80 82 e9 	ld      r12,-32560(r2)
+    10001658:	a6 03 89 7d 	mtctr   r12
+    1000165c:	20 04 80 4e 	bctr
+
+0000000010001660 <00000041.plt_call._ZNSo9_M_insertIxEERSoT_@@GLIBCXX_3.4.9>:
+    10001660:	18 00 41 f8 	std     r2,24(r1)
+    10001664:	d0 81 82 e9 	ld      r12,-32304(r2)
+    10001668:	a6 03 89 7d 	mtctr   r12
+    1000166c:	20 04 80 4e 	bctr
+
+0000000010001670 <00000041.plt_call.omp_set_dynamic@@OMP_1.0>:
+    10001670:	18 00 41 f8 	std     r2,24(r1)
+    10001674:	20 81 82 e9 	ld      r12,-32480(r2)
+    10001678:	a6 03 89 7d 	mtctr   r12
+    1000167c:	20 04 80 4e 	bctr
+
+0000000010001680 <00000041.plt_call.__cxa_atexit@@GLIBC_2.17>:
+    10001680:	18 00 41 f8 	std     r2,24(r1)
+    10001684:	e8 80 82 e9 	ld      r12,-32536(r2)
+    10001688:	a6 03 89 7d 	mtctr   r12
+    1000168c:	20 04 80 4e 	bctr
+
+0000000010001690 <00000041.plt_call._ZStlsISt11char_traitsIcEERSt13basic_ostreamIcT_ES5_PKc@@GLIBCXX_3.4>:
+    10001690:	18 00 41 f8 	std     r2,24(r1)
+    10001694:	f8 80 82 e9 	ld      r12,-32520(r2)
+    10001698:	a6 03 89 7d 	mtctr   r12
+    1000169c:	20 04 80 4e 	bctr
+
+00000000100016a0 <00000041.plt_call._ZNSt8ios_baseD2Ev@@GLIBCXX_3.4>:
+    100016a0:	18 00 41 f8 	std     r2,24(r1)
+    100016a4:	50 81 82 e9 	ld      r12,-32432(r2)
+    100016a8:	a6 03 89 7d 	mtctr   r12
+    100016ac:	20 04 80 4e 	bctr
+
+00000000100016b0 <00000041.plt_call.sched_setaffinity@@GLIBC_2.17>:
+    100016b0:	18 00 41 f8 	std     r2,24(r1)
+    100016b4:	48 81 82 e9 	ld      r12,-32440(r2)
+    100016b8:	a6 03 89 7d 	mtctr   r12
+    100016bc:	20 04 80 4e 	bctr
+
+00000000100016c0 <00000041.plt_call.strtol@@GLIBC_2.17>:
+    100016c0:	18 00 41 f8 	std     r2,24(r1)
+    100016c4:	60 81 82 e9 	ld      r12,-32416(r2)
+    100016c8:	a6 03 89 7d 	mtctr   r12
+    100016cc:	20 04 80 4e 	bctr
+
+00000000100016d0 <00000041.plt_call._ZNSsC1EPKcmRKSaIcE@@GLIBCXX_3.4>:
+    100016d0:	18 00 41 f8 	std     r2,24(r1)
+    100016d4:	b8 80 82 e9 	ld      r12,-32584(r2)
+    100016d8:	a6 03 89 7d 	mtctr   r12
+    100016dc:	20 04 80 4e 	bctr
+
+00000000100016e0 <std::string::_Rep::_M_dispose(std::allocator<char> const&) [clone .part.0]>:
+    100016e0:	03 10 40 3c 	lis     r2,4099
+    100016e4:	00 81 42 38 	addi    r2,r2,-32512
+    100016e8:	00 00 00 60 	nop
+    100016ec:	28 80 22 e9 	ld      r9,-32728(r2)
+    100016f0:	00 00 29 2c 	cmpdi   r9,0
+    100016f4:	28 00 82 41 	beq     1000171c <std::string::_Rep::_M_dispose(std::allocator<char> const&) [clone .part.0]+0x3c>
+    100016f8:	ac 04 20 7c 	lwsync
+    100016fc:	10 00 03 39 	addi    r8,r3,16
+    10001700:	28 40 20 7d 	lwarx   r9,0,r8
+    10001704:	ff ff 49 39 	addi    r10,r9,-1
+    10001708:	2d 41 40 7d 	stwcx.  r10,0,r8
+    1000170c:	f4 ff 82 40 	bne     10001700 <std::string::_Rep::_M_dispose(std::allocator<char> const&) [clone .part.0]+0x20>
+    10001710:	2c 01 00 4c 	isync
+    10001714:	b4 07 29 7d 	extsw   r9,r9
+    10001718:	10 00 00 48 	b       10001728 <std::string::_Rep::_M_dispose(std::allocator<char> const&) [clone .part.0]+0x48>
+    1000171c:	12 00 23 e9 	lwa     r9,16(r3)
+    10001720:	ff ff 49 39 	addi    r10,r9,-1
+    10001724:	10 00 43 91 	stw     r10,16(r3)
+    10001728:	00 00 09 2c 	cmpwi   r9,0
+    1000172c:	20 00 81 4d 	bgtlr   
+    10001730:	a6 02 08 7c 	mflr    r0
+    10001734:	10 00 01 f8 	std     r0,16(r1)
+    10001738:	e1 ff 21 f8 	stdu    r1,-32(r1)
+    1000173c:	45 fd ff 4b 	bl      10001480 <00000041.plt_call._ZNSs4_Rep10_M_destroyERKSaIcE@@GLIBCXX_3.4>
+    10001740:	18 00 41 e8 	ld      r2,24(r1)
+    10001744:	20 00 21 38 	addi    r1,r1,32
+    10001748:	10 00 01 e8 	ld      r0,16(r1)
+    1000174c:	a6 03 08 7c 	mtlr    r0
+    10001750:	20 00 80 4e 	blr
+    10001754:	00 00 00 00 	.long 0x0
+    10001758:	00 09 00 01 	.long 0x1000900
+    1000175c:	80 00 00 00 	.long 0x80
+
+0000000010001760 <main>:
+    10001760:	03 10 40 3c 	lis     r2,4099
+    10001764:	00 81 42 38 	addi    r2,r2,-32512
+    10001768:	a6 02 08 7c 	mflr    r0
+    1000176c:	e8 ff a1 db 	stfd    f29,-24(r1)
+    10001770:	f0 ff c1 db 	stfd    f30,-16(r1)
+    10001774:	0a 00 a0 38 	li      r5,10
+    10001778:	f8 ff e1 db 	stfd    f31,-8(r1)
+    1000177c:	60 ff e1 f9 	std     r15,-160(r1)
+    10001780:	68 ff 01 fa 	std     r16,-152(r1)
+    10001784:	70 ff 21 fa 	std     r17,-144(r1)
+    10001788:	78 ff 41 fa 	std     r18,-136(r1)
+    1000178c:	80 ff 61 fa 	std     r19,-128(r1)
+    10001790:	88 ff 81 fa 	std     r20,-120(r1)
+    10001794:	90 ff a1 fa 	std     r21,-112(r1)
+    10001798:	10 00 01 f8 	std     r0,16(r1)
+    1000179c:	98 ff c1 fa 	std     r22,-104(r1)
+    100017a0:	a0 ff e1 fa 	std     r23,-96(r1)
+    100017a4:	a8 ff 01 fb 	std     r24,-88(r1)
+    100017a8:	b0 ff 21 fb 	std     r25,-80(r1)
+    100017ac:	b8 ff 41 fb 	std     r26,-72(r1)
+    100017b0:	c0 ff 61 fb 	std     r27,-64(r1)
+    100017b4:	c8 ff 81 fb 	std     r28,-56(r1)
+    100017b8:	d0 ff a1 fb 	std     r29,-48(r1)
+    100017bc:	d8 ff c1 fb 	std     r30,-40(r1)
+    100017c0:	e0 ff e1 fb 	std     r31,-32(r1)
+    100017c4:	c1 fd 21 f8 	stdu    r1,-576(r1)
+    100017c8:	78 23 9f 7c 	mr      r31,r4
+    100017cc:	00 00 80 38 	li      r4,0
+    100017d0:	08 00 7f e8 	ld      r3,8(r31)
+    100017d4:	2d fe ff 4b 	bl      10001600 <00000041.plt_call.strtoll@@GLIBC_2.17>
+    100017d8:	18 00 41 e8 	ld      r2,24(r1)
+    100017dc:	0a 00 a0 38 	li      r5,10
+    100017e0:	00 00 80 38 	li      r4,0
+    100017e4:	88 01 c1 3a 	addi    r22,r1,392
+    100017e8:	80 01 e1 3a 	addi    r23,r1,384
+    100017ec:	78 1b 69 7c 	mr      r9,r3
+    100017f0:	10 00 7f e8 	ld      r3,16(r31)
+    100017f4:	78 01 a1 3b 	addi    r29,r1,376
+    100017f8:	90 00 01 3b 	addi    r24,r1,144
+    100017fc:	5c 01 c1 3b 	addi    r30,r1,348
+    10001800:	90 01 21 f9 	std     r9,400(r1)
+    10001804:	10 01 21 3b 	addi    r25,r1,272
+    10001808:	f0 00 41 3b 	addi    r26,r1,240
+    1000180c:	b5 fe ff 4b 	bl      100016c0 <00000041.plt_call.strtol@@GLIBC_2.17>
+    10001810:	18 00 41 e8 	ld      r2,24(r1)
+    10001814:	0a 00 a0 38 	li      r5,10
+    10001818:	00 00 80 38 	li      r4,0
+    1000181c:	d0 00 61 3b 	addi    r27,r1,208
+    10001820:	b0 00 81 3b 	addi    r28,r1,176
+    10001824:	78 1b 73 7c 	mr      r19,r3
+    10001828:	18 00 7f e8 	ld      r3,24(r31)
+    1000182c:	78 c3 10 7f 	mr      r16,r24
+    10001830:	b4 07 73 7e 	extsw   r19,r19
+    10001834:	78 f3 d1 7f 	mr      r17,r30
+    10001838:	78 cb 32 7f 	mr      r18,r25
+    1000183c:	78 d3 55 7f 	mr      r21,r26
+    10001840:	81 fe ff 4b 	bl      100016c0 <00000041.plt_call.strtol@@GLIBC_2.17>
+    10001844:	18 00 41 e8 	ld      r2,24(r1)
+    10001848:	0a 00 a0 38 	li      r5,10
+    1000184c:	00 00 80 38 	li      r4,0
+    10001850:	78 1b 6f 7c 	mr      r15,r3
+    10001854:	20 00 7f e8 	ld      r3,32(r31)
+    10001858:	b4 07 ef 7d 	extsw   r15,r15
+    1000185c:	65 fe ff 4b 	bl      100016c0 <00000041.plt_call.strtol@@GLIBC_2.17>
+    10001860:	18 00 41 e8 	ld      r2,24(r1)
+    10001864:	78 1b 74 7c 	mr      r20,r3
+    10001868:	28 00 7f e8 	ld      r3,40(r31)
+    1000186c:	00 00 e0 3b 	li      r31,0
+    10001870:	b4 07 94 7e 	extsw   r20,r20
+    10001874:	25 13 00 48 	bl      10002b98 <read_cpus(char const*)+0x8>
+    10001878:	00 00 60 38 	li      r3,0
+    1000187c:	f5 fd ff 4b 	bl      10001670 <00000041.plt_call.omp_set_dynamic@@OMP_1.0>
+    10001880:	18 00 41 e8 	ld      r2,24(r1)
+    10001884:	78 9b 63 7e 	mr      r3,r19
+    10001888:	19 fd ff 4b 	bl      100015a0 <00000041.plt_call.omp_set_num_threads@@OMP_1.0>
+    1000188c:	18 00 41 e8 	ld      r2,24(r1)
+    10001890:	90 01 a1 e8 	ld      r5,400(r1)
+    10001894:	78 b3 c3 7e 	mr      r3,r22
+    10001898:	80 00 80 38 	li      r4,128
+    1000189c:	24 1f a5 78 	rldicr  r5,r5,3,60
+    100018a0:	b1 fd ff 4b 	bl      10001650 <00000041.plt_call.posix_memalign@@GLIBC_2.17>
+    100018a4:	18 00 41 e8 	ld      r2,24(r1)
+    100018a8:	90 01 a1 e8 	ld      r5,400(r1)
+    100018ac:	78 bb e3 7e 	mr      r3,r23
+    100018b0:	80 00 80 38 	li      r4,128
+    100018b4:	24 1f a5 78 	rldicr  r5,r5,3,60
+    100018b8:	99 fd ff 4b 	bl      10001650 <00000041.plt_call.posix_memalign@@GLIBC_2.17>
+    100018bc:	18 00 41 e8 	ld      r2,24(r1)
+    100018c0:	90 01 a1 e8 	ld      r5,400(r1)
+    100018c4:	78 eb a3 7f 	mr      r3,r29
+    100018c8:	80 00 80 38 	li      r4,128
+    100018cc:	24 1f a5 78 	rldicr  r5,r5,3,60
+    100018d0:	81 fd ff 4b 	bl      10001650 <00000041.plt_call.posix_memalign@@GLIBC_2.17>
+    100018d4:	18 00 41 e8 	ld      r2,24(r1)
+    100018d8:	90 01 21 39 	addi    r9,r1,400
+    100018dc:	fe ff 62 3c 	addis   r3,r2,-2
+    100018e0:	98 00 c1 fa 	std     r22,152(r1)
+    100018e4:	a0 00 e1 fa 	std     r23,160(r1)
+    100018e8:	00 00 c0 38 	li      r6,0
+    100018ec:	00 00 a0 38 	li      r5,0
+    100018f0:	a8 00 a1 fb 	std     r29,168(r1)
+    100018f4:	90 00 81 38 	addi    r4,r1,144
+    100018f8:	40 9e 63 38 	addi    r3,r3,-25024
+    100018fc:	90 00 21 f9 	std     r9,144(r1)
+    10001900:	61 fc ff 4b 	bl      10001560 <00000041.plt_call.GOMP_parallel@@GOMP_4.0>
+    10001904:	18 00 41 e8 	ld      r2,24(r1)
+    10001908:	fe ff a2 3c 	addis   r5,r2,-2
+    1000190c:	fe ff c2 3c 	addis   r6,r2,-2
+    10001910:	98 c4 c6 e8 	ld      r6,-15208(r6)
+    10001914:	fe ff e2 3c 	addis   r7,r2,-2
+    10001918:	a0 c4 e7 e8 	ld      r7,-15200(r7)
+    1000191c:	fe ff 02 3d 	addis   r8,r2,-2
+    10001920:	a8 c4 08 e9 	ld      r8,-15192(r8)
+    10001924:	fe ff 42 3d 	addis   r10,r2,-2
+    10001928:	b0 c4 4a e9 	ld      r10,-15184(r10)
+    1000192c:	60 01 20 39 	li      r9,352
+    10001930:	60 c4 a5 38 	addi    r5,r5,-15264
+    10001934:	78 db 76 7f 	mr      r22,r27
+    10001938:	78 e3 97 7f 	mr      r23,r28
+    1000193c:	50 01 a1 3b 	addi    r29,r1,336
+    10001940:	98 2e 00 7c 	lxvd2x  vs0,0,r5
+    10001944:	30 01 c1 f8 	std     r6,304(r1)
+    10001948:	38 01 e1 f8 	std     r7,312(r1)
+    1000194c:	40 01 01 f9 	std     r8,320(r1)
+    10001950:	48 01 41 f9 	std     r10,328(r1)
+    10001954:	98 4f 01 7c 	stxvd2x vs0,r1,r9
+    10001958:	88 00 01 fa 	std     r16,136(r1)
+    1000195c:	80 00 e1 fa 	std     r23,128(r1)
+    10001960:	04 00 31 3a 	addi    r17,r17,4
+    10001964:	78 fb e3 7f 	mr      r3,r31
+    10001968:	78 00 c1 fa 	std     r22,120(r1)
+    1000196c:	70 00 a1 fa 	std     r21,112(r1)
+    10001970:	01 00 ff 3b 	addi    r31,r31,1
+    10001974:	78 7b e9 7d 	mr      r9,r15
+    10001978:	68 00 41 fa 	std     r18,104(r1)
+    1000197c:	60 00 a1 fb 	std     r29,96(r1)
+    10001980:	78 a3 88 7e 	mr      r8,r20
+    10001984:	08 00 52 3a 	addi    r18,r18,8
+    10001988:	90 01 e1 e8 	ld      r7,400(r1)
+    1000198c:	78 01 c1 e8 	ld      r6,376(r1)
+    10001990:	80 01 a1 e8 	ld      r5,384(r1)
+    10001994:	88 01 81 e8 	ld      r4,392(r1)
+    10001998:	04 00 bd 3b 	addi    r29,r29,4
+    1000199c:	08 00 b5 3a 	addi    r21,r21,8
+    100019a0:	08 00 d6 3a 	addi    r22,r22,8
+    100019a4:	08 00 f7 3a 	addi    r23,r23,8
+    100019a8:	08 00 10 3a 	addi    r16,r16,8
+    100019ac:	02 00 51 e9 	lwa     r10,0(r17)
+    100019b0:	09 18 00 48 	bl      100031b8 <measure(int, double*, double*, double*, long long, int, int, int, int&, double&, double&, double&, double&, double&)+0x8>
+    100019b4:	04 00 1f 2c 	cmpwi   r31,4
+    100019b8:	b4 07 ff 7f 	extsw   r31,r31
+    100019bc:	9c ff 82 40 	bne     10001958 <main+0x1f8>
+    100019c0:	90 01 21 e9 	ld      r9,400(r1)
+    100019c4:	80 01 01 e9 	ld      r8,384(r1)
+    100019c8:	88 01 e1 e8 	ld      r7,392(r1)
+    100019cc:	78 01 41 e9 	ld      r10,376(r1)
+    100019d0:	fe ff 82 3c 	addis   r4,r2,-2
+    100019d4:	4c 01 a1 3b 	addi    r29,r1,332
+    100019d8:	00 00 00 60 	nop
+    100019dc:	68 80 c2 ea 	ld      r22,-32664(r2)
+    100019e0:	80 c3 84 38 	addi    r4,r4,-15488
+    100019e4:	28 01 a1 3a 	addi    r21,r1,296
+    100019e8:	6c 01 41 3a 	addi    r18,r1,364
+    100019ec:	2c 00 e0 3b 	li      r31,44
+    100019f0:	74 0e 29 7d 	sradi   r9,r9,1
+    100019f4:	94 01 29 7d 	addze   r9,r9
+    100019f8:	0a 00 20 3a 	li      r17,10
+    100019fc:	78 b3 c3 7e 	mr      r3,r22
+    10001a00:	24 1f 29 79 	rldicr  r9,r9,3,60
+    10001a04:	ae 4c 68 7d 	lfdx    f11,r8,r9
+    10001a08:	ae 4c 07 7c 	lfdx    f0,r7,r9
+    10001a0c:	ae 4c 8a 7d 	lfdx    f12,r10,r9
+    10001a10:	2a 58 00 fc 	fadd    f0,f0,f11
+    10001a14:	2a 60 00 fc 	fadd    f0,f0,f12
+    10001a18:	70 01 01 d8 	stfd    f0,368(r1)
+    10001a1c:	00 00 42 60 	ori     r2,r2,0
+    10001a20:	70 01 01 c8 	lfd     f0,368(r1)
+    10001a24:	6d fc ff 4b 	bl      10001690 <00000041.plt_call._ZStlsISt11char_traitsIcEERSt13basic_ostreamIcT_ES5_PKc@@GLIBCXX_3.4>
+    10001a28:	18 00 41 e8 	ld      r2,24(r1)
+    10001a2c:	00 00 36 e9 	ld      r9,0(r22)
+    10001a30:	fe ff 42 3d 	addis   r10,r2,-2
+    10001a34:	66 01 14 7c 	mtvsrd  vs0,r20
+    10001a38:	06 00 00 39 	li      r8,6
+    10001a3c:	88 c4 ca cb 	lfd     f30,-15224(r10)
+    10001a40:	e8 ff 49 e9 	ld      r10,-24(r9)
+    10001a44:	9c 06 a0 ff 	fcfid   f29,f0
+    10001a48:	14 52 56 7d 	add     r10,r22,r10
+    10001a4c:	18 00 2a 81 	lwz     r9,24(r10)
+    10001a50:	08 00 0a f9 	std     r8,8(r10)
+    10001a54:	b8 07 29 55 	rlwinm  r9,r9,0,30,28
+    10001a58:	2c 06 29 55 	rlwinm  r9,r9,0,24,22
+    10001a5c:	04 00 29 61 	ori     r9,r9,4
+    10001a60:	18 00 2a 91 	stw     r9,24(r10)
+    10001a64:	09 00 f5 ea 	ldu     r23,8(r21)
+    10001a68:	04 00 de 3b 	addi    r30,r30,4
+    10001a6c:	90 01 01 c8 	lfd     f0,400(r1)
+    10001a70:	02 00 1e ea 	lwa     r16,0(r30)
+    10001a74:	04 00 bd 3b 	addi    r29,r29,4
+    10001a78:	ae f6 80 7d 	lfiwax  f12,0,r30
+    10001a7c:	00 00 37 2c 	cmpdi   r23,0
+    10001a80:	9c 06 e0 ff 	fcfid   f31,f0
+    10001a84:	ae ee 00 7c 	lfiwax  f0,0,r29
+    10001a88:	9c 66 80 fd 	fcfid   f12,f12
+    10001a8c:	9c 06 00 fc 	fcfid   f0,f0
+    10001a90:	32 03 ff ff 	fmul    f31,f31,f12
+    10001a94:	72 07 ff ff 	fmul    f31,f31,f29
+    10001a98:	32 00 ff ff 	fmul    f31,f31,f0
+    10001a9c:	24 f0 ff ff 	fdiv    f31,f31,f30
+    10001aa0:	40 02 82 41 	beq     10001ce0 <main+0x580>
+    10001aa4:	78 bb e3 7e 	mr      r3,r23
+    10001aa8:	89 fb ff 4b 	bl      10001630 <00000041.plt_call.strlen@@GLIBC_2.17>
+    10001aac:	18 00 41 e8 	ld      r2,24(r1)
+    10001ab0:	78 bb e4 7e 	mr      r4,r23
+    10001ab4:	78 1b 65 7c 	mr      r5,r3
+    10001ab8:	78 b3 c3 7e 	mr      r3,r22
+    10001abc:	c5 fa ff 4b 	bl      10001580 <00000041.plt_call._ZSt16__ostream_insertIcSt11char_traitsIcEERSt13basic_ostreamIT_T0_ES6_PKS3_l@@GLIBCXX_3.4.9>
+    10001ac0:	18 00 41 e8 	ld      r2,24(r1)
+    10001ac4:	01 00 a0 38 	li      r5,1
+    10001ac8:	98 01 81 38 	addi    r4,r1,408
+    10001acc:	98 01 e1 9b 	stb     r31,408(r1)
+    10001ad0:	78 b3 c3 7e 	mr      r3,r22
+    10001ad4:	08 00 39 3b 	addi    r25,r25,8
+    10001ad8:	a9 fa ff 4b 	bl      10001580 <00000041.plt_call._ZSt16__ostream_insertIcSt11char_traitsIcEERSt13basic_ostreamIT_T0_ES6_PKS3_l@@GLIBCXX_3.4.9>
+    10001adc:	18 00 41 e8 	ld      r2,24(r1)
+    10001ae0:	90 01 81 e8 	ld      r4,400(r1)
+    10001ae4:	08 00 5a 3b 	addi    r26,r26,8
+    10001ae8:	08 00 7b 3b 	addi    r27,r27,8
+    10001aec:	08 00 9c 3b 	addi    r28,r28,8
+    10001af0:	08 00 18 3b 	addi    r24,r24,8
+    10001af4:	6d fb ff 4b 	bl      10001660 <00000041.plt_call._ZNSo9_M_insertIxEERSoT_@@GLIBCXX_3.4.9>
+    10001af8:	18 00 41 e8 	ld      r2,24(r1)
+    10001afc:	01 00 a0 38 	li      r5,1
+    10001b00:	98 01 81 38 	addi    r4,r1,408
+    10001b04:	98 01 e1 9b 	stb     r31,408(r1)
+    10001b08:	79 fa ff 4b 	bl      10001580 <00000041.plt_call._ZSt16__ostream_insertIcSt11char_traitsIcEERSt13basic_ostreamIT_T0_ES6_PKS3_l@@GLIBCXX_3.4.9>
+    10001b0c:	18 00 41 e8 	ld      r2,24(r1)
+    10001b10:	78 9b 64 7e 	mr      r4,r19
+    10001b14:	0d fb ff 4b 	bl      10001620 <00000041.plt_call._ZNSolsEi@@GLIBCXX_3.4>
+    10001b18:	18 00 41 e8 	ld      r2,24(r1)
+    10001b1c:	01 00 a0 38 	li      r5,1
+    10001b20:	98 01 81 38 	addi    r4,r1,408
+    10001b24:	98 01 e1 9b 	stb     r31,408(r1)
+    10001b28:	59 fa ff 4b 	bl      10001580 <00000041.plt_call._ZSt16__ostream_insertIcSt11char_traitsIcEERSt13basic_ostreamIT_T0_ES6_PKS3_l@@GLIBCXX_3.4.9>
+    10001b2c:	18 00 41 e8 	ld      r2,24(r1)
+    10001b30:	78 83 04 7e 	mr      r4,r16
+    10001b34:	ed fa ff 4b 	bl      10001620 <00000041.plt_call._ZNSolsEi@@GLIBCXX_3.4>
+    10001b38:	18 00 41 e8 	ld      r2,24(r1)
+    10001b3c:	01 00 a0 38 	li      r5,1
+    10001b40:	98 01 81 38 	addi    r4,r1,408
+    10001b44:	98 01 e1 9b 	stb     r31,408(r1)
+    10001b48:	39 fa ff 4b 	bl      10001580 <00000041.plt_call._ZSt16__ostream_insertIcSt11char_traitsIcEERSt13basic_ostreamIT_T0_ES6_PKS3_l@@GLIBCXX_3.4.9>
+    10001b4c:	18 00 41 e8 	ld      r2,24(r1)
+    10001b50:	78 a3 84 7e 	mr      r4,r20
+    10001b54:	cd fa ff 4b 	bl      10001620 <00000041.plt_call._ZNSolsEi@@GLIBCXX_3.4>
+    10001b58:	18 00 41 e8 	ld      r2,24(r1)
+    10001b5c:	01 00 a0 38 	li      r5,1
+    10001b60:	98 01 81 38 	addi    r4,r1,408
+    10001b64:	98 01 e1 9b 	stb     r31,408(r1)
+    10001b68:	19 fa ff 4b 	bl      10001580 <00000041.plt_call._ZSt16__ostream_insertIcSt11char_traitsIcEERSt13basic_ostreamIT_T0_ES6_PKS3_l@@GLIBCXX_3.4.9>
+    10001b6c:	18 00 41 e8 	ld      r2,24(r1)
+    10001b70:	02 00 9d e8 	lwa     r4,0(r29)
+    10001b74:	ad fa ff 4b 	bl      10001620 <00000041.plt_call._ZNSolsEi@@GLIBCXX_3.4>
+    10001b78:	18 00 41 e8 	ld      r2,24(r1)
+    10001b7c:	01 00 a0 38 	li      r5,1
+    10001b80:	98 01 81 38 	addi    r4,r1,408
+    10001b84:	98 01 e1 9b 	stb     r31,408(r1)
+    10001b88:	f9 f9 ff 4b 	bl      10001580 <00000041.plt_call._ZSt16__ostream_insertIcSt11char_traitsIcEERSt13basic_ostreamIT_T0_ES6_PKS3_l@@GLIBCXX_3.4.9>
+    10001b8c:	18 00 41 e8 	ld      r2,24(r1)
+    10001b90:	90 f8 20 fc 	fmr     f1,f31
+    10001b94:	1d fa ff 4b 	bl      100015b0 <00000041.plt_call._ZNSo9_M_insertIdEERSoT_@@GLIBCXX_3.4.9>
+    10001b98:	18 00 41 e8 	ld      r2,24(r1)
+    10001b9c:	01 00 a0 38 	li      r5,1
+    10001ba0:	98 01 81 38 	addi    r4,r1,408
+    10001ba4:	98 01 e1 9b 	stb     r31,408(r1)
+    10001ba8:	d9 f9 ff 4b 	bl      10001580 <00000041.plt_call._ZSt16__ostream_insertIcSt11char_traitsIcEERSt13basic_ostreamIT_T0_ES6_PKS3_l@@GLIBCXX_3.4.9>
+    10001bac:	18 00 41 e8 	ld      r2,24(r1)
+    10001bb0:	f8 ff 39 c8 	lfd     f1,-8(r25)
+    10001bb4:	fd f9 ff 4b 	bl      100015b0 <00000041.plt_call._ZNSo9_M_insertIdEERSoT_@@GLIBCXX_3.4.9>
+    10001bb8:	18 00 41 e8 	ld      r2,24(r1)
+    10001bbc:	01 00 a0 38 	li      r5,1
+    10001bc0:	98 01 81 38 	addi    r4,r1,408
+    10001bc4:	98 01 e1 9b 	stb     r31,408(r1)
+    10001bc8:	b9 f9 ff 4b 	bl      10001580 <00000041.plt_call._ZSt16__ostream_insertIcSt11char_traitsIcEERSt13basic_ostreamIT_T0_ES6_PKS3_l@@GLIBCXX_3.4.9>
+    10001bcc:	18 00 41 e8 	ld      r2,24(r1)
+    10001bd0:	f8 ff 3a c8 	lfd     f1,-8(r26)
+    10001bd4:	dd f9 ff 4b 	bl      100015b0 <00000041.plt_call._ZNSo9_M_insertIdEERSoT_@@GLIBCXX_3.4.9>
+    10001bd8:	18 00 41 e8 	ld      r2,24(r1)
+    10001bdc:	01 00 a0 38 	li      r5,1
+    10001be0:	98 01 81 38 	addi    r4,r1,408
+    10001be4:	98 01 e1 9b 	stb     r31,408(r1)
+    10001be8:	99 f9 ff 4b 	bl      10001580 <00000041.plt_call._ZSt16__ostream_insertIcSt11char_traitsIcEERSt13basic_ostreamIT_T0_ES6_PKS3_l@@GLIBCXX_3.4.9>
+    10001bec:	18 00 41 e8 	ld      r2,24(r1)
+    10001bf0:	f8 ff 3b c8 	lfd     f1,-8(r27)
+    10001bf4:	bd f9 ff 4b 	bl      100015b0 <00000041.plt_call._ZNSo9_M_insertIdEERSoT_@@GLIBCXX_3.4.9>
+    10001bf8:	18 00 41 e8 	ld      r2,24(r1)
+    10001bfc:	01 00 a0 38 	li      r5,1
+    10001c00:	98 01 81 38 	addi    r4,r1,408
+    10001c04:	98 01 e1 9b 	stb     r31,408(r1)
+    10001c08:	79 f9 ff 4b 	bl      10001580 <00000041.plt_call._ZSt16__ostream_insertIcSt11char_traitsIcEERSt13basic_ostreamIT_T0_ES6_PKS3_l@@GLIBCXX_3.4.9>
+    10001c0c:	18 00 41 e8 	ld      r2,24(r1)
+    10001c10:	f8 ff 3c c8 	lfd     f1,-8(r28)
+    10001c14:	9d f9 ff 4b 	bl      100015b0 <00000041.plt_call._ZNSo9_M_insertIdEERSoT_@@GLIBCXX_3.4.9>
+    10001c18:	18 00 41 e8 	ld      r2,24(r1)
+    10001c1c:	01 00 a0 38 	li      r5,1
+    10001c20:	98 01 81 38 	addi    r4,r1,408
+    10001c24:	98 01 e1 9b 	stb     r31,408(r1)
+    10001c28:	59 f9 ff 4b 	bl      10001580 <00000041.plt_call._ZSt16__ostream_insertIcSt11char_traitsIcEERSt13basic_ostreamIT_T0_ES6_PKS3_l@@GLIBCXX_3.4.9>
+    10001c2c:	18 00 41 e8 	ld      r2,24(r1)
+    10001c30:	f8 ff 38 c8 	lfd     f1,-8(r24)
+    10001c34:	7d f9 ff 4b 	bl      100015b0 <00000041.plt_call._ZNSo9_M_insertIdEERSoT_@@GLIBCXX_3.4.9>
+    10001c38:	18 00 41 e8 	ld      r2,24(r1)
+    10001c3c:	01 00 a0 38 	li      r5,1
+    10001c40:	98 01 81 38 	addi    r4,r1,408
+    10001c44:	98 01 21 9a 	stb     r17,408(r1)
+    10001c48:	39 f9 ff 4b 	bl      10001580 <00000041.plt_call._ZSt16__ostream_insertIcSt11char_traitsIcEERSt13basic_ostreamIT_T0_ES6_PKS3_l@@GLIBCXX_3.4.9>
+    10001c4c:	18 00 41 e8 	ld      r2,24(r1)
+    10001c50:	40 90 3e 7c 	cmpld   r30,r18
+    10001c54:	10 fe 82 40 	bne     10001a64 <main+0x304>
+    10001c58:	88 01 61 e8 	ld      r3,392(r1)
+    10001c5c:	75 f9 ff 4b 	bl      100015d0 <00000041.plt_call.free@@GLIBC_2.17>
+    10001c60:	18 00 41 e8 	ld      r2,24(r1)
+    10001c64:	80 01 61 e8 	ld      r3,384(r1)
+    10001c68:	69 f9 ff 4b 	bl      100015d0 <00000041.plt_call.free@@GLIBC_2.17>
+    10001c6c:	18 00 41 e8 	ld      r2,24(r1)
+    10001c70:	78 01 61 e8 	ld      r3,376(r1)
+    10001c74:	5d f9 ff 4b 	bl      100015d0 <00000041.plt_call.free@@GLIBC_2.17>
+    10001c78:	18 00 41 e8 	ld      r2,24(r1)
+    10001c7c:	40 02 21 38 	addi    r1,r1,576
+    10001c80:	00 00 60 38 	li      r3,0
+    10001c84:	10 00 01 e8 	ld      r0,16(r1)
+    10001c88:	e8 ff a1 cb 	lfd     f29,-24(r1)
+    10001c8c:	f0 ff c1 cb 	lfd     f30,-16(r1)
+    10001c90:	60 ff e1 e9 	ld      r15,-160(r1)
+    10001c94:	f8 ff e1 cb 	lfd     f31,-8(r1)
+    10001c98:	68 ff 01 ea 	ld      r16,-152(r1)
+    10001c9c:	70 ff 21 ea 	ld      r17,-144(r1)
+    10001ca0:	78 ff 41 ea 	ld      r18,-136(r1)
+    10001ca4:	80 ff 61 ea 	ld      r19,-128(r1)
+    10001ca8:	88 ff 81 ea 	ld      r20,-120(r1)
+    10001cac:	90 ff a1 ea 	ld      r21,-112(r1)
+    10001cb0:	98 ff c1 ea 	ld      r22,-104(r1)
+    10001cb4:	a6 03 08 7c 	mtlr    r0
+    10001cb8:	a0 ff e1 ea 	ld      r23,-96(r1)
+    10001cbc:	a8 ff 01 eb 	ld      r24,-88(r1)
+    10001cc0:	b0 ff 21 eb 	ld      r25,-80(r1)
+    10001cc4:	b8 ff 41 eb 	ld      r26,-72(r1)
+    10001cc8:	c0 ff 61 eb 	ld      r27,-64(r1)
+    10001ccc:	c8 ff 81 eb 	ld      r28,-56(r1)
+    10001cd0:	d0 ff a1 eb 	ld      r29,-48(r1)
+    10001cd4:	d8 ff c1 eb 	ld      r30,-40(r1)
+    10001cd8:	e0 ff e1 eb 	ld      r31,-32(r1)
+    10001cdc:	20 00 80 4e 	blr
+    10001ce0:	00 00 36 e9 	ld      r9,0(r22)
+    10001ce4:	e8 ff 69 e8 	ld      r3,-24(r9)
+    10001ce8:	14 1a 76 7c 	add     r3,r22,r3
+    10001cec:	20 00 83 80 	lwz     r4,32(r3)
+    10001cf0:	01 00 84 60 	ori     r4,r4,1
+    10001cf4:	b4 07 84 7c 	extsw   r4,r4
+    10001cf8:	99 f8 ff 4b 	bl      10001590 <00000041.plt_call._ZNSt9basic_iosIcSt11char_traitsIcEE5clearESt12_Ios_Iostate@@GLIBCXX_3.4>
+    10001cfc:	18 00 41 e8 	ld      r2,24(r1)
+    10001d00:	c4 fd ff 4b 	b       10001ac4 <main+0x364>
+    10001d04:	00 00 00 00 	.long 0x0
+    10001d08:	00 09 02 01 	.long 0x1020900
+    10001d0c:	83 11 00 00 	.long 0x1183
+
+0000000010001d10 <_GLOBAL__sub_I__Z16compiler_barrierv>:
+    10001d10:	03 10 40 3c 	lis     r2,4099
+    10001d14:	00 81 42 38 	addi    r2,r2,-32512
+    10001d18:	a6 02 08 7c 	mflr    r0
+    10001d1c:	f8 ff e1 fb 	std     r31,-8(r1)
+    10001d20:	00 00 00 60 	nop
+    10001d24:	fe ff a2 3c 	addis   r5,r2,-2
+    10001d28:	f8 81 82 38 	addi    r4,r2,-32264
+    10001d2c:	58 c3 a5 38 	addi    r5,r5,-15528
+    10001d30:	78 23 83 7c 	mr      r3,r4
+    10001d34:	00 00 00 60 	nop
+    10001d38:	e0 81 e2 3b 	addi    r31,r2,-32288
+    10001d3c:	10 00 01 f8 	std     r0,16(r1)
+    10001d40:	c1 ff 21 f8 	stdu    r1,-64(r1)
+    10001d44:	28 00 a1 f8 	std     r5,40(r1)
+    10001d48:	20 00 81 f8 	std     r4,32(r1)
+    10001d4c:	25 f8 ff 4b 	bl      10001570 <00000041.plt_call._ZNSt8ios_base4InitC1Ev@@GLIBCXX_3.4>
+    10001d50:	18 00 41 e8 	ld      r2,24(r1)
+    10001d54:	20 00 81 e8 	ld      r4,32(r1)
+    10001d58:	28 00 a1 e8 	ld      r5,40(r1)
+    10001d5c:	00 00 00 60 	nop
+    10001d60:	70 80 62 e8 	ld      r3,-32656(r2)
+    10001d64:	20 00 a1 f8 	std     r5,32(r1)
+    10001d68:	19 f9 ff 4b 	bl      10001680 <00000041.plt_call.__cxa_atexit@@GLIBC_2.17>
+    10001d6c:	18 00 41 e8 	ld      r2,24(r1)
+    10001d70:	8c 03 00 10 	vspltisw v0,0
+    10001d74:	20 00 a1 e8 	ld      r5,32(r1)
+    10001d78:	00 00 20 39 	li      r9,0
+    10001d7c:	00 00 00 60 	nop
+    10001d80:	fe ff 62 3c 	addis   r3,r2,-2
+    10001d84:	78 fb e4 7f 	mr      r4,r31
+    10001d88:	56 02 00 f0 	xxswapd vs0,vs32
+    10001d8c:	70 b8 63 38 	addi    r3,r3,-18320
+    10001d90:	f0 81 22 f9 	std     r9,-32272(r2)
+    10001d94:	98 ff 00 7c 	stxvd2x vs0,0,r31
+    10001d98:	e9 f8 ff 4b 	bl      10001680 <00000041.plt_call.__cxa_atexit@@GLIBC_2.17>
+    10001d9c:	18 00 41 e8 	ld      r2,24(r1)
+    10001da0:	40 00 21 38 	addi    r1,r1,64
+    10001da4:	10 00 01 e8 	ld      r0,16(r1)
+    10001da8:	f8 ff e1 eb 	ld      r31,-8(r1)
+    10001dac:	a6 03 08 7c 	mtlr    r0
+    10001db0:	20 00 80 4e 	blr
+    10001db4:	00 00 00 00 	.long 0x0
+    10001db8:	00 09 00 01 	.long 0x1000900
+    10001dbc:	80 01 00 00 	.long 0x180
+
+0000000010001dc0 <_start>:
+    10001dc0:	03 10 40 3c 	lis     r2,4099
+    10001dc4:	00 81 42 38 	addi    r2,r2,-32512
+    10001dc8:	78 0b 29 7c 	mr      r9,r1
+    10001dcc:	e4 06 21 78 	rldicr  r1,r1,0,59
+    10001dd0:	00 00 00 38 	li      r0,0
+    10001dd4:	81 ff 21 f8 	stdu    r1,-128(r1)
+    10001dd8:	a6 03 08 7c 	mtlr    r0
+    10001ddc:	00 00 01 f8 	std     r0,0(r1)
+    10001de0:	10 80 02 e9 	ld      r8,-32752(r2)
+    10001de4:	4c f7 ff 4b 	b       10001530 <00000041.plt_call.__libc_start_main@@GLIBC_2.17>
+    10001de8:	00 00 00 60 	nop
+	...
+    10001df4:	40 20 0c 00 	.long 0xc2040
+    10001df8:	2c 00 00 00 	.long 0x2c
+    10001dfc:	06 00 5f 73 	andi.   r31,r26,6
+    10001e00:	74 61 72 74 	andis.  r18,r3,24948
+    10001e04:	00 00 00 60 	nop
+    10001e08:	00 00 00 60 	nop
+    10001e0c:	00 00 00 60 	nop
+
+0000000010001e10 <deregister_tm_clones>:
+    10001e10:	03 10 40 3c 	lis     r2,4099
+    10001e14:	00 81 42 38 	addi    r2,r2,-32512
+    10001e18:	ff ff 62 3c 	addis   r3,r2,-1
+    10001e1c:	ff ff 22 3d 	addis   r9,r2,-1
+    10001e20:	10 7f 63 38 	addi    r3,r3,32528
+    10001e24:	10 7f 29 39 	addi    r9,r9,32528
+    10001e28:	00 18 29 7c 	cmpd    r9,r3
+    10001e2c:	20 00 82 4d 	beqlr   
+    10001e30:	00 00 00 60 	nop
+    10001e34:	18 80 82 e9 	ld      r12,-32744(r2)
+    10001e38:	00 00 2c 2c 	cmpdi   r12,0
+    10001e3c:	20 00 82 4d 	beqlr   
+    10001e40:	a6 02 08 7c 	mflr    r0
+    10001e44:	a6 03 89 7d 	mtctr   r12
+    10001e48:	10 00 01 f8 	std     r0,16(r1)
+    10001e4c:	e1 ff 21 f8 	stdu    r1,-32(r1)
+    10001e50:	18 00 41 f8 	std     r2,24(r1)
+    10001e54:	21 04 80 4e 	bctrl
+    10001e58:	18 00 41 e8 	ld      r2,24(r1)
+    10001e5c:	20 00 21 38 	addi    r1,r1,32
+    10001e60:	10 00 01 e8 	ld      r0,16(r1)
+    10001e64:	a6 03 08 7c 	mtlr    r0
+    10001e68:	20 00 80 4e 	blr
+    10001e6c:	00 00 42 60 	ori     r2,r2,0
+
+0000000010001e70 <register_tm_clones>:
+    10001e70:	03 10 40 3c 	lis     r2,4099
+    10001e74:	00 81 42 38 	addi    r2,r2,-32512
+    10001e78:	ff ff 62 3c 	addis   r3,r2,-1
+    10001e7c:	ff ff 82 3c 	addis   r4,r2,-1
+    10001e80:	10 7f 63 38 	addi    r3,r3,32528
+    10001e84:	10 7f 84 38 	addi    r4,r4,32528
+    10001e88:	50 20 83 7c 	subf    r4,r3,r4
+    10001e8c:	74 1e 84 7c 	sradi   r4,r4,3
+    10001e90:	74 0e 84 7c 	sradi   r4,r4,1
+    10001e94:	95 01 84 7c 	addze.  r4,r4
+    10001e98:	20 00 82 4d 	beqlr   
+    10001e9c:	00 00 00 60 	nop
+    10001ea0:	20 80 82 e9 	ld      r12,-32736(r2)
+    10001ea4:	00 00 2c 2c 	cmpdi   r12,0
+    10001ea8:	20 00 82 4d 	beqlr   
+    10001eac:	a6 02 08 7c 	mflr    r0
+    10001eb0:	a6 03 89 7d 	mtctr   r12
+    10001eb4:	10 00 01 f8 	std     r0,16(r1)
+    10001eb8:	e1 ff 21 f8 	stdu    r1,-32(r1)
+    10001ebc:	18 00 41 f8 	std     r2,24(r1)
+    10001ec0:	21 04 80 4e 	bctrl
+    10001ec4:	18 00 41 e8 	ld      r2,24(r1)
+    10001ec8:	20 00 21 38 	addi    r1,r1,32
+    10001ecc:	10 00 01 e8 	ld      r0,16(r1)
+    10001ed0:	a6 03 08 7c 	mtlr    r0
+    10001ed4:	20 00 80 4e 	blr
+    10001ed8:	00 00 00 60 	nop
+    10001edc:	00 00 42 60 	ori     r2,r2,0
+
+0000000010001ee0 <__do_global_dtors_aux>:
+    10001ee0:	03 10 40 3c 	lis     r2,4099
+    10001ee4:	00 81 42 38 	addi    r2,r2,-32512
+    10001ee8:	f8 ff e1 fb 	std     r31,-8(r1)
+    10001eec:	00 00 00 60 	nop
+    10001ef0:	d1 ff 21 f8 	stdu    r1,-48(r1)
+    10001ef4:	d8 81 22 89 	lbz     r9,-32296(r2)
+    10001ef8:	00 00 09 2c 	cmpwi   r9,0
+    10001efc:	20 00 82 40 	bne     10001f1c <__do_global_dtors_aux+0x3c>
+    10001f00:	a6 02 08 7c 	mflr    r0
+    10001f04:	40 00 01 f8 	std     r0,64(r1)
+    10001f08:	11 ff ff 4b 	bl      10001e18 <deregister_tm_clones+0x8>
+    10001f0c:	40 00 01 e8 	ld      r0,64(r1)
+    10001f10:	01 00 20 39 	li      r9,1
+    10001f14:	d8 81 22 99 	stb     r9,-32296(r2)
+    10001f18:	a6 03 08 7c 	mtlr    r0
+    10001f1c:	30 00 21 38 	addi    r1,r1,48
+    10001f20:	f8 ff e1 eb 	ld      r31,-8(r1)
+    10001f24:	20 00 80 4e 	blr
+    10001f28:	00 00 00 60 	nop
+    10001f2c:	00 00 42 60 	ori     r2,r2,0
+
+0000000010001f30 <frame_dummy>:
+    10001f30:	03 10 40 3c 	lis     r2,4099
+    10001f34:	00 81 42 38 	addi    r2,r2,-32512
+    10001f38:	40 ff ff 4b 	b       10001e78 <register_tm_clones+0x8>
+    10001f3c:	00 00 00 60 	nop
+
+0000000010001f40 <main._omp_fn.0>:
+    10001f40:	03 10 40 3c 	lis     r2,4099
+    10001f44:	00 81 42 38 	addi    r2,r2,-32512
+    10001f48:	a6 02 08 7c 	mflr    r0
+    10001f4c:	f8 ff e1 fb 	std     r31,-8(r1)
+    10001f50:	f0 ff c1 fb 	std     r30,-16(r1)
+    10001f54:	78 1b 7f 7c 	mr      r31,r3
+    10001f58:	10 00 01 f8 	std     r0,16(r1)
+    10001f5c:	31 ff 21 f8 	stdu    r1,-208(r1)
+    10001f60:	e1 f5 ff 4b 	bl      10001540 <00000041.plt_call.omp_get_thread_num@@OMP_1.0>
+    10001f64:	18 00 41 e8 	ld      r2,24(r1)
+    10001f68:	8c 03 00 10 	vspltisw v0,0
+    10001f6c:	20 00 a0 38 	li      r5,32
+    10001f70:	30 00 00 38 	li      r0,48
+    10001f74:	00 00 00 60 	nop
+    10001f78:	e0 81 22 e9 	ld      r9,-32288(r2)
+    10001f7c:	40 00 60 39 	li      r11,64
+    10001f80:	50 00 80 38 	li      r4,80
+    10001f84:	ce 29 01 7c 	stvx    v0,r1,r5
+    10001f88:	60 00 c0 38 	li      r6,96
+    10001f8c:	70 00 e0 38 	li      r7,112
+    10001f90:	ce 01 01 7c 	stvx    v0,r1,r0
+    10001f94:	80 00 00 39 	li      r8,128
+    10001f98:	90 00 40 39 	li      r10,144
+    10001f9c:	ce 59 01 7c 	stvx    v0,r1,r11
+    10001fa0:	64 17 63 78 	rldicr  r3,r3,2,61
+    10001fa4:	20 00 a1 38 	addi    r5,r1,32
+    10001fa8:	ce 21 01 7c 	stvx    v0,r1,r4
+    10001fac:	ce 31 01 7c 	stvx    v0,r1,r6
+    10001fb0:	ce 39 01 7c 	stvx    v0,r1,r7
+    10001fb4:	ce 41 01 7c 	stvx    v0,r1,r8
+    10001fb8:	ce 51 01 7c 	stvx    v0,r1,r10
+    10001fbc:	aa 1a 29 7d 	lwax    r9,r9,r3
+    10001fc0:	ff 03 29 28 	cmpldi  r9,1023
+    10001fc4:	24 00 81 41 	bgt     10001fe8 <main._omp_fn.0+0xa8>
+    10001fc8:	82 d1 2a 79 	rldicl  r10,r9,58,6
+    10001fcc:	01 00 00 39 	li      r8,1
+    10001fd0:	24 1f 4a 79 	rldicr  r10,r10,3,60
+    10001fd4:	be 06 29 55 	clrlwi  r9,r9,26
+    10001fd8:	36 48 08 7d 	sld     r8,r8,r9
+    10001fdc:	2a 50 25 7d 	ldx     r9,r5,r10
+    10001fe0:	78 43 29 7d 	or      r9,r9,r8
+    10001fe4:	2a 51 25 7d 	stdx    r9,r5,r10
+    10001fe8:	80 00 80 38 	li      r4,128
+    10001fec:	00 00 60 38 	li      r3,0
+    10001ff0:	c1 f6 ff 4b 	bl      100016b0 <00000041.plt_call.sched_setaffinity@@GLIBC_2.17>
+    10001ff4:	18 00 41 e8 	ld      r2,24(r1)
+    10001ff8:	49 f5 ff 4b 	bl      10001540 <00000041.plt_call.omp_get_thread_num@@OMP_1.0>
+    10001ffc:	18 00 41 e8 	ld      r2,24(r1)
+    10002000:	78 1b 7e 7c 	mr      r30,r3
+    10002004:	8d f4 ff 4b 	bl      10001490 <00000041.plt_call.omp_get_num_threads@@OMP_1.0>
+    10002008:	18 00 41 e8 	ld      r2,24(r1)
+    1000200c:	00 00 3f e9 	ld      r9,0(r31)
+    10002010:	00 00 09 e9 	ld      r8,0(r9)
+    10002014:	0f 00 48 39 	addi    r10,r8,15
+    10002018:	74 26 4a 7d 	sradi   r10,r10,4
+    1000201c:	94 01 4a 7d 	addze   r10,r10
+    10002020:	d2 51 3e 7d 	mulld   r9,r30,r10
+    10002024:	d2 1b e9 7c 	divd    r7,r9,r3
+    10002028:	e4 26 fe 78 	rldicr  r30,r7,4,59
+    1000202c:	00 f0 28 7c 	cmpd    r8,r30
+    10002030:	20 00 81 41 	bgt     10002050 <main._omp_fn.0+0x110>
+    10002034:	d0 00 21 38 	addi    r1,r1,208
+    10002038:	10 00 01 e8 	ld      r0,16(r1)
+    1000203c:	f0 ff c1 eb 	ld      r30,-16(r1)
+    10002040:	f8 ff e1 eb 	ld      r31,-8(r1)
+    10002044:	a6 03 08 7c 	mtlr    r0
+    10002048:	20 00 80 4e 	blr
+    1000204c:	00 00 42 60 	ori     r2,r2,0
+    10002050:	14 4a 4a 7d 	add     r10,r10,r9
+    10002054:	a8 00 61 fb 	std     r27,168(r1)
+    10002058:	b0 00 81 fb 	std     r28,176(r1)
+    1000205c:	d2 1b 2a 7d 	divd    r9,r10,r3
+    10002060:	b8 00 a1 fb 	std     r29,184(r1)
+    10002064:	e4 26 25 79 	rldicr  r5,r9,4,59
+    10002068:	00 28 28 7c 	cmpd    r8,r5
+    1000206c:	8c 01 81 41 	bgt     100021f8 <main._omp_fn.0+0x2b8>
+    10002070:	78 43 05 7d 	mr      r5,r8
+    10002074:	10 00 df e8 	ld      r6,16(r31)
+    10002078:	08 00 5f e9 	ld      r10,8(r31)
+    1000207c:	18 00 3f e9 	ld      r9,24(r31)
+    10002080:	02 00 1e 39 	addi    r8,r30,2
+    10002084:	24 1f 08 79 	rldicr  r8,r8,3,60
+    10002088:	f0 ff e8 38 	addi    r7,r8,-16
+    1000208c:	00 00 86 e9 	ld      r12,0(r6)
+    10002090:	00 00 6a e9 	ld      r11,0(r10)
+    10002094:	00 00 e9 eb 	ld      r31,0(r9)
+    10002098:	78 3b e6 7c 	mr      r6,r7
+    1000209c:	14 3a 8c 7c 	add     r4,r12,r7
+    100020a0:	14 42 0b 7c 	add     r0,r11,r8
+    100020a4:	10 20 20 7d 	subfc   r9,r0,r4
+    100020a8:	14 3a 6b 7c 	add     r3,r11,r7
+    100020ac:	14 42 2c 7d 	add     r9,r12,r8
+    100020b0:	10 51 4a 7d 	subfe   r10,r10,r10
+    100020b4:	14 3a ff 7c 	add     r7,r31,r7
+    100020b8:	10 18 a9 7f 	subfc   r29,r9,r3
+    100020bc:	14 42 1f 7d 	add     r8,r31,r8
+    100020c0:	10 d9 7b 7f 	subfe   r27,r27,r27
+    100020c4:	10 38 00 7c 	subfc   r0,r0,r7
+    100020c8:	01 00 4a 39 	addi    r10,r10,1
+    100020cc:	10 e9 bd 7f 	subfe   r29,r29,r29
+    100020d0:	10 18 08 7c 	subfc   r0,r8,r3
+    100020d4:	10 e1 9c 7f 	subfe   r28,r28,r28
+    100020d8:	10 38 29 7d 	subfc   r9,r9,r7
+    100020dc:	10 49 29 7d 	subfe   r9,r9,r9
+    100020e0:	10 20 08 7d 	subfc   r8,r8,r4
+    100020e4:	01 00 1c 38 	addi    r0,r28,1
+    100020e8:	01 00 1d 39 	addi    r8,r29,1
+    100020ec:	01 00 7b 3b 	addi    r27,r27,1
+    100020f0:	10 e9 bd 7f 	subfe   r29,r29,r29
+    100020f4:	78 03 08 7d 	or      r8,r8,r0
+    100020f8:	78 db 4a 7d 	or      r10,r10,r27
+    100020fc:	01 00 29 39 	addi    r9,r9,1
+    10002100:	01 00 1d 38 	addi    r0,r29,1
+    10002104:	38 40 4a 7d 	and     r10,r10,r8
+    10002108:	78 03 29 7d 	or      r9,r9,r0
+    1000210c:	38 48 4a 7d 	and     r10,r10,r9
+    10002110:	3e 06 4a 55 	clrlwi  r10,r10,24
+    10002114:	00 00 0a 2c 	cmpwi   r10,0
+    10002118:	f8 00 82 41 	beq     10002210 <main._omp_fn.0+0x2d0>
+    1000211c:	f8 f0 c9 7f 	not     r9,r30
+    10002120:	14 2a 29 7d 	add     r9,r9,r5
+    10002124:	09 00 29 21 	subfic  r9,r9,9
+    10002128:	10 51 4a 7d 	subfe   r10,r10,r10
+    1000212c:	d0 00 4a 7d 	neg     r10,r10
+    10002130:	3e 06 4a 55 	clrlwi  r10,r10,24
+    10002134:	00 00 0a 2c 	cmpwi   r10,0
+    10002138:	d8 00 82 41 	beq     10002210 <main._omp_fn.0+0x2d0>
+    1000213c:	50 28 be 7c 	subf    r5,r30,r5
+    10002140:	fe ff 22 3d 	addis   r9,r2,-2
+    10002144:	8c 03 00 10 	vspltisw v0,0
+    10002148:	e4 1e a8 78 	rldicr  r8,r5,3,59
+    1000214c:	40 c4 29 39 	addi    r9,r9,-15296
+    10002150:	f0 ff 08 39 	addi    r8,r8,-16
+    10002154:	fe ff 42 3d 	addis   r10,r2,-2
+    10002158:	02 e1 08 79 	rldicl  r8,r8,60,4
+    1000215c:	98 4e 40 7d 	lxvd2x  vs10,0,r9
+    10002160:	30 c4 4a 39 	addi    r10,r10,-15312
+    10002164:	01 00 28 39 	addi    r9,r8,1
+    10002168:	a6 03 29 7d 	mtctr   r9
+    1000216c:	98 56 20 7d 	lxvd2x  vs9,0,r10
+    10002170:	00 00 40 39 	li      r10,0
+    10002174:	00 00 00 60 	nop
+    10002178:	00 00 00 60 	nop
+    1000217c:	00 00 42 60 	ori     r2,r2,0
+    10002180:	50 4a 69 f1 	xxswapd vs11,vs9
+    10002184:	50 52 8a f1 	xxswapd vs12,vs10
+    10002188:	56 02 00 f0 	xxswapd vs0,vs32
+    1000218c:	98 57 63 7d 	stxvd2x vs11,r3,r10
+    10002190:	98 57 84 7d 	stxvd2x vs12,r4,r10
+    10002194:	98 57 07 7c 	stxvd2x vs0,r7,r10
+    10002198:	10 00 4a 39 	addi    r10,r10,16
+    1000219c:	e4 ff 00 42 	bdnz    10002180 <main._omp_fn.0+0x240>
+    100021a0:	a4 07 a9 78 	rldicr  r9,r5,0,62
+    100021a4:	40 48 25 7c 	cmpld   r5,r9
+    100021a8:	14 f2 29 7d 	add     r9,r9,r30
+    100021ac:	54 00 82 41 	beq     10002200 <main._omp_fn.0+0x2c0>
+    100021b0:	fe ff 42 3d 	addis   r10,r2,-2
+    100021b4:	a8 00 61 eb 	ld      r27,168(r1)
+    100021b8:	b0 00 81 eb 	ld      r28,176(r1)
+    100021bc:	b8 00 a1 eb 	ld      r29,184(r1)
+    100021c0:	d0 00 21 38 	addi    r1,r1,208
+    100021c4:	d0 04 00 f0 	xxlxor  vs0,vs0,vs0
+    100021c8:	24 1f 29 79 	rldicr  r9,r9,3,60
+    100021cc:	70 c4 6a c9 	lfd     f11,-15248(r10)
+    100021d0:	fe ff 42 3d 	addis   r10,r2,-2
+    100021d4:	10 00 01 e8 	ld      r0,16(r1)
+    100021d8:	f0 ff c1 eb 	ld      r30,-16(r1)
+    100021dc:	78 c4 8a c9 	lfd     f12,-15240(r10)
+    100021e0:	a6 03 08 7c 	mtlr    r0
+    100021e4:	ae 4d 6b 7d 	stfdx   f11,r11,r9
+    100021e8:	ae 4d 8c 7d 	stfdx   f12,r12,r9
+    100021ec:	ae 4d 1f 7c 	stfdx   f0,r31,r9
+    100021f0:	f8 ff e1 eb 	ld      r31,-8(r1)
+    100021f4:	20 00 80 4e 	blr
+    100021f8:	00 48 27 7c 	cmpd    r7,r9
+    100021fc:	78 fe 80 41 	blt     10002074 <main._omp_fn.0+0x134>
+    10002200:	a8 00 61 eb 	ld      r27,168(r1)
+    10002204:	b0 00 81 eb 	ld      r28,176(r1)
+    10002208:	b8 00 a1 eb 	ld      r29,184(r1)
+    1000220c:	28 fe ff 4b 	b       10002034 <main._omp_fn.0+0xf4>
+    10002210:	fe ff 22 3d 	addis   r9,r2,-2
+    10002214:	d0 04 00 f0 	xxlxor  vs0,vs0,vs0
+    10002218:	24 1f a5 78 	rldicr  r5,r5,3,60
+    1000221c:	70 c4 69 c9 	lfd     f11,-15248(r9)
+    10002220:	fe ff 22 3d 	addis   r9,r2,-2
+    10002224:	78 c4 89 c9 	lfd     f12,-15240(r9)
+    10002228:	18 00 00 48 	b       10002240 <main._omp_fn.0+0x300>
+    1000222c:	00 00 00 60 	nop
+    10002230:	00 00 00 60 	nop
+    10002234:	00 00 00 60 	nop
+    10002238:	00 00 00 60 	nop
+    1000223c:	00 00 42 60 	ori     r2,r2,0
+    10002240:	ae 35 6b 7d 	stfdx   f11,r11,r6
+    10002244:	ae 35 8c 7d 	stfdx   f12,r12,r6
+    10002248:	ae 35 1f 7c 	stfdx   f0,r31,r6
+    1000224c:	08 00 c6 38 	addi    r6,r6,8
+    10002250:	40 28 26 7c 	cmpld   r6,r5
+    10002254:	ec ff 82 40 	bne     10002240 <main._omp_fn.0+0x300>
+    10002258:	a8 00 61 eb 	ld      r27,168(r1)
+    1000225c:	b0 00 81 eb 	ld      r28,176(r1)
+    10002260:	b8 00 a1 eb 	ld      r29,184(r1)
+    10002264:	d0 fd ff 4b 	b       10002034 <main._omp_fn.0+0xf4>
+    10002268:	00 00 00 00 	.long 0x0
+    1000226c:	00 09 00 01 	.long 0x1000900
+    10002270:	80 05 00 00 	.long 0x580
+    10002274:	00 00 00 60 	nop
+    10002278:	00 00 00 60 	nop
+    1000227c:	00 00 42 60 	ori     r2,r2,0
+
+0000000010002280 <stream_kernel(int, double*, double*, double*, long long, int) [clone ._omp_fn.0]>:
+    10002280:	03 10 40 3c 	lis     r2,4099
+    10002284:	00 81 42 38 	addi    r2,r2,-32512
+    10002288:	a6 02 08 7c 	mflr    r0
+    1000228c:	c8 ff 21 fb 	std     r25,-56(r1)
+    10002290:	d0 ff 41 fb 	std     r26,-48(r1)
+    10002294:	d8 ff 61 fb 	std     r27,-40(r1)
+    10002298:	e0 ff 81 fb 	std     r28,-32(r1)
+    1000229c:	f0 ff c1 fb 	std     r30,-16(r1)
+    100022a0:	f8 ff e1 fb 	std     r31,-8(r1)
+    100022a4:	78 1b 7f 7c 	mr      r31,r3
+    100022a8:	e8 ff a1 fb 	std     r29,-24(r1)
+    100022ac:	10 00 01 f8 	std     r0,16(r1)
+    100022b0:	21 ff 21 f8 	stdu    r1,-224(r1)
+    100022b4:	26 00 83 eb 	lwa     r28,36(r3)
+    100022b8:	10 00 63 eb 	ld      r27,16(r3)
+    100022bc:	08 00 23 eb 	ld      r25,8(r3)
+    100022c0:	00 00 43 eb 	ld      r26,0(r3)
+    100022c4:	22 00 c3 eb 	lwa     r30,32(r3)
+    100022c8:	79 f2 ff 4b 	bl      10001540 <00000041.plt_call.omp_get_thread_num@@OMP_1.0>
+    100022cc:	18 00 41 e8 	ld      r2,24(r1)
+    100022d0:	8c 03 00 10 	vspltisw v0,0
+    100022d4:	20 00 e0 38 	li      r7,32
+    100022d8:	00 00 00 60 	nop
+    100022dc:	e0 81 22 e9 	ld      r9,-32288(r2)
+    100022e0:	30 00 00 39 	li      r8,48
+    100022e4:	40 00 40 39 	li      r10,64
+    100022e8:	ce 39 01 7c 	stvx    v0,r1,r7
+    100022ec:	50 00 a0 38 	li      r5,80
+    100022f0:	60 00 c0 38 	li      r6,96
+    100022f4:	ce 41 01 7c 	stvx    v0,r1,r8
+    100022f8:	70 00 e0 38 	li      r7,112
+    100022fc:	80 00 00 39 	li      r8,128
+    10002300:	ce 51 01 7c 	stvx    v0,r1,r10
+    10002304:	90 00 40 39 	li      r10,144
+    10002308:	64 17 63 78 	rldicr  r3,r3,2,61
+    1000230c:	ce 29 01 7c 	stvx    v0,r1,r5
+    10002310:	20 00 a1 38 	addi    r5,r1,32
+    10002314:	ce 31 01 7c 	stvx    v0,r1,r6
+    10002318:	ce 39 01 7c 	stvx    v0,r1,r7
+    1000231c:	ce 41 01 7c 	stvx    v0,r1,r8
+    10002320:	ce 51 01 7c 	stvx    v0,r1,r10
+    10002324:	aa 1a 29 7d 	lwax    r9,r9,r3
+    10002328:	ff 03 29 28 	cmpldi  r9,1023
+    1000232c:	24 00 81 41 	bgt     10002350 <stream_kernel(int, double*, double*, double*, long long, int) [clone ._omp_fn.0]+0xd0>
+    10002330:	82 d1 2a 79 	rldicl  r10,r9,58,6
+    10002334:	01 00 00 39 	li      r8,1
+    10002338:	24 1f 4a 79 	rldicr  r10,r10,3,60
+    1000233c:	be 06 29 55 	clrlwi  r9,r9,26
+    10002340:	36 48 08 7d 	sld     r8,r8,r9
+    10002344:	2a 50 25 7d 	ldx     r9,r5,r10
+    10002348:	78 43 29 7d 	or      r9,r9,r8
+    1000234c:	2a 51 25 7d 	stdx    r9,r5,r10
+    10002350:	80 00 80 38 	li      r4,128
+    10002354:	00 00 60 38 	li      r3,0
+    10002358:	59 f3 ff 4b 	bl      100016b0 <00000041.plt_call.sched_setaffinity@@GLIBC_2.17>
+    1000235c:	18 00 41 e8 	ld      r2,24(r1)
+    10002360:	e1 f1 ff 4b 	bl      10001540 <00000041.plt_call.omp_get_thread_num@@OMP_1.0>
+    10002364:	18 00 41 e8 	ld      r2,24(r1)
+    10002368:	78 1b 7d 7c 	mr      r29,r3
+    1000236c:	25 f1 ff 4b 	bl      10001490 <00000041.plt_call.omp_get_num_threads@@OMP_1.0>
+    10002370:	18 00 41 e8 	ld      r2,24(r1)
+    10002374:	18 00 3f e9 	ld      r9,24(r31)
+    10002378:	00 00 e9 e8 	ld      r7,0(r9)
+    1000237c:	0f 00 47 39 	addi    r10,r7,15
+    10002380:	74 26 4a 7d 	sradi   r10,r10,4
+    10002384:	94 01 4a 7d 	addze   r10,r10
+    10002388:	d2 51 3d 7d 	mulld   r9,r29,r10
+    1000238c:	d2 1b 09 7d 	divd    r8,r9,r3
+    10002390:	e4 26 08 79 	rldicr  r8,r8,4,59
+    10002394:	00 38 28 7c 	cmpd    r8,r7
+    10002398:	08 00 81 40 	ble     100023a0 <stream_kernel(int, double*, double*, double*, long long, int) [clone ._omp_fn.0]+0x120>
+    1000239c:	78 3b e8 7c 	mr      r8,r7
+    100023a0:	14 4a 2a 7d 	add     r9,r10,r9
+    100023a4:	d2 1b 29 7d 	divd    r9,r9,r3
+    100023a8:	e4 26 29 79 	rldicr  r9,r9,4,59
+    100023ac:	00 38 29 7c 	cmpd    r9,r7
+    100023b0:	08 00 81 40 	ble     100023b8 <stream_kernel(int, double*, double*, double*, long long, int) [clone ._omp_fn.0]+0x138>
+    100023b4:	78 3b e9 7c 	mr      r9,r7
+    100023b8:	00 00 3e 2c 	cmpdi   r30,0
+    100023bc:	50 48 28 7d 	subf    r9,r8,r9
+    100023c0:	c0 01 82 41 	beq     10002580 <stream_kernel(int, double*, double*, double*, long long, int) [clone ._omp_fn.0]+0x300>
+    100023c4:	01 00 1e 2c 	cmpwi   r30,1
+    100023c8:	e8 00 82 41 	beq     100024b0 <stream_kernel(int, double*, double*, double*, long long, int) [clone ._omp_fn.0]+0x230>
+    100023cc:	02 00 1e 2c 	cmpwi   r30,2
+    100023d0:	60 02 82 41 	beq     10002630 <stream_kernel(int, double*, double*, double*, long long, int) [clone ._omp_fn.0]+0x3b0>
+    100023d4:	03 00 1e 2c 	cmpwi   r30,3
+    100023d8:	a0 00 82 40 	bne     10002478 <stream_kernel(int, double*, double*, double*, long long, int) [clone ._omp_fn.0]+0x1f8>
+    100023dc:	00 00 1c 2c 	cmpwi   r28,0
+    100023e0:	98 00 81 40 	ble     10002478 <stream_kernel(int, double*, double*, double*, long long, int) [clone ._omp_fn.0]+0x1f8>
+    100023e4:	24 1f 06 79 	rldicr  r6,r8,3,60
+    100023e8:	fe ff 82 3c 	addis   r4,r2,-2
+    100023ec:	00 00 29 2c 	cmpdi   r9,0
+    100023f0:	01 00 a9 2e 	cmpdi   cr5,r9,1
+    100023f4:	14 32 f9 7f 	add     r31,r25,r6
+    100023f8:	14 32 7b 7d 	add     r11,r27,r6
+    100023fc:	e4 1e 23 79 	rldicr  r3,r9,3,59
+    10002400:	14 32 da 7c 	add     r6,r26,r6
+    10002404:	a4 07 25 79 	rldicr  r5,r9,0,62
+    10002408:	00 00 e0 38 	li      r7,0
+    1000240c:	50 c4 84 38 	addi    r4,r4,-15280
+    10002410:	58 00 81 40 	ble     10002468 <stream_kernel(int, double*, double*, double*, long long, int) [clone ._omp_fn.0]+0x1e8>
+    10002414:	ec 02 96 41 	beq     cr5,10002700 <stream_kernel(int, double*, double*, double*, long long, int) [clone ._omp_fn.0]+0x480>
+    10002418:	98 26 80 7d 	lxvd2x  vs12,0,r4
+    1000241c:	00 00 40 39 	li      r10,0
+    10002420:	98 56 0b 7c 	lxvd2x  vs0,r11,r10
+    10002424:	98 56 7f 7d 	lxvd2x  vs11,r31,r10
+    10002428:	48 5b 0c f0 	xvmaddmdp vs0,vs12,vs11
+    1000242c:	98 57 06 7c 	stxvd2x vs0,r6,r10
+    10002430:	10 00 4a 39 	addi    r10,r10,16
+    10002434:	40 50 a3 7f 	cmpld   cr7,r3,r10
+    10002438:	e8 ff 9e 40 	bne     cr7,10002420 <stream_kernel(int, double*, double*, double*, long long, int) [clone ._omp_fn.0]+0x1a0>
+    1000243c:	40 28 a9 7f 	cmpld   cr7,r9,r5
+    10002440:	78 2b aa 7c 	mr      r10,r5
+    10002444:	24 00 9e 41 	beq     cr7,10002468 <stream_kernel(int, double*, double*, double*, long long, int) [clone ._omp_fn.0]+0x1e8>
+    10002448:	14 42 4a 7d 	add     r10,r10,r8
+    1000244c:	fe ff c2 3f 	addis   r30,r2,-2
+    10002450:	24 1f 4a 79 	rldicr  r10,r10,3,60
+    10002454:	80 c4 7e c9 	lfd     f11,-15232(r30)
+    10002458:	ae 54 1b 7c 	lfdx    f0,r27,r10
+    1000245c:	ae 54 99 7d 	lfdx    f12,r25,r10
+    10002460:	fa 62 00 fc 	fmadd   f0,f0,f11,f12
+    10002464:	ae 55 1a 7c 	stfdx   f0,r26,r10
+    10002468:	01 00 47 39 	addi    r10,r7,1
+    1000246c:	00 50 9c 7f 	cmpw    cr7,r28,r10
+    10002470:	b4 07 47 7d 	extsw   r7,r10
+    10002474:	9c ff 9e 40 	bne     cr7,10002410 <stream_kernel(int, double*, double*, double*, long long, int) [clone ._omp_fn.0]+0x190>
+    10002478:	e0 00 21 38 	addi    r1,r1,224
+    1000247c:	10 00 01 e8 	ld      r0,16(r1)
+    10002480:	c8 ff 21 eb 	ld      r25,-56(r1)
+    10002484:	d0 ff 41 eb 	ld      r26,-48(r1)
+    10002488:	d8 ff 61 eb 	ld      r27,-40(r1)
+    1000248c:	e0 ff 81 eb 	ld      r28,-32(r1)
+    10002490:	e8 ff a1 eb 	ld      r29,-24(r1)
+    10002494:	f0 ff c1 eb 	ld      r30,-16(r1)
+    10002498:	f8 ff e1 eb 	ld      r31,-8(r1)
+    1000249c:	a6 03 08 7c 	mtlr    r0
+    100024a0:	20 00 80 4e 	blr
+    100024a4:	00 00 00 60 	nop
+    100024a8:	00 00 00 60 	nop
+    100024ac:	00 00 42 60 	ori     r2,r2,0
+    100024b0:	00 00 1c 2c 	cmpwi   r28,0
+    100024b4:	c4 ff 81 40 	ble     10002478 <stream_kernel(int, double*, double*, double*, long long, int) [clone ._omp_fn.0]+0x1f8>
+    100024b8:	24 1f 06 79 	rldicr  r6,r8,3,60
+    100024bc:	fe ff 82 3c 	addis   r4,r2,-2
+    100024c0:	00 00 29 2c 	cmpdi   r9,0
+    100024c4:	01 00 a9 2e 	cmpdi   cr5,r9,1
+    100024c8:	14 32 7b 7d 	add     r11,r27,r6
+    100024cc:	e4 1e 23 79 	rldicr  r3,r9,3,59
+    100024d0:	14 32 d9 7c 	add     r6,r25,r6
+    100024d4:	a4 07 25 79 	rldicr  r5,r9,0,62
+    100024d8:	00 00 e0 38 	li      r7,0
+    100024dc:	50 c4 84 38 	addi    r4,r4,-15280
+    100024e0:	60 00 81 40 	ble     10002540 <stream_kernel(int, double*, double*, double*, long long, int) [clone ._omp_fn.0]+0x2c0>
+    100024e4:	2c 02 96 41 	beq     cr5,10002710 <stream_kernel(int, double*, double*, double*, long long, int) [clone ._omp_fn.0]+0x490>
+    100024e8:	98 26 80 7d 	lxvd2x  vs12,0,r4
+    100024ec:	00 00 40 39 	li      r10,0
+    100024f0:	00 00 00 60 	nop
+    100024f4:	00 00 00 60 	nop
+    100024f8:	00 00 00 60 	nop
+    100024fc:	00 00 42 60 	ori     r2,r2,0
+    10002500:	98 56 0b 7c 	lxvd2x  vs0,r11,r10
+    10002504:	80 63 00 f0 	xvmuldp vs0,vs0,vs12
+    10002508:	98 57 06 7c 	stxvd2x vs0,r6,r10
+    1000250c:	10 00 4a 39 	addi    r10,r10,16
+    10002510:	40 50 a3 7f 	cmpld   cr7,r3,r10
+    10002514:	ec ff 9e 40 	bne     cr7,10002500 <stream_kernel(int, double*, double*, double*, long long, int) [clone ._omp_fn.0]+0x280>
+    10002518:	40 48 a5 7f 	cmpld   cr7,r5,r9
+    1000251c:	78 2b aa 7c 	mr      r10,r5
+    10002520:	20 00 9e 41 	beq     cr7,10002540 <stream_kernel(int, double*, double*, double*, long long, int) [clone ._omp_fn.0]+0x2c0>
+    10002524:	14 42 4a 7d 	add     r10,r10,r8
+    10002528:	fe ff e2 3f 	addis   r31,r2,-2
+    1000252c:	24 1f 4a 79 	rldicr  r10,r10,3,60
+    10002530:	80 c4 9f c9 	lfd     f12,-15232(r31)
+    10002534:	ae 54 1b 7c 	lfdx    f0,r27,r10
+    10002538:	32 03 00 fc 	fmul    f0,f0,f12
+    1000253c:	ae 55 19 7c 	stfdx   f0,r25,r10
+    10002540:	01 00 47 39 	addi    r10,r7,1
+    10002544:	00 50 9c 7f 	cmpw    cr7,r28,r10
+    10002548:	b4 07 47 7d 	extsw   r7,r10
+    1000254c:	94 ff 9e 40 	bne     cr7,100024e0 <stream_kernel(int, double*, double*, double*, long long, int) [clone ._omp_fn.0]+0x260>
+    10002550:	e0 00 21 38 	addi    r1,r1,224
+    10002554:	10 00 01 e8 	ld      r0,16(r1)
+    10002558:	c8 ff 21 eb 	ld      r25,-56(r1)
+    1000255c:	d0 ff 41 eb 	ld      r26,-48(r1)
+    10002560:	d8 ff 61 eb 	ld      r27,-40(r1)
+    10002564:	e0 ff 81 eb 	ld      r28,-32(r1)
+    10002568:	e8 ff a1 eb 	ld      r29,-24(r1)
+    1000256c:	f0 ff c1 eb 	ld      r30,-16(r1)
+    10002570:	f8 ff e1 eb 	ld      r31,-8(r1)
+    10002574:	a6 03 08 7c 	mtlr    r0
+    10002578:	20 00 80 4e 	blr
+    1000257c:	00 00 42 60 	ori     r2,r2,0
+    10002580:	00 00 1c 2c 	cmpwi   r28,0
+    10002584:	f4 fe 81 40 	ble     10002478 <stream_kernel(int, double*, double*, double*, long long, int) [clone ._omp_fn.0]+0x1f8>
+    10002588:	24 1f 07 79 	rldicr  r7,r8,3,60
+    1000258c:	00 00 29 2c 	cmpdi   r9,0
+    10002590:	01 00 a9 2e 	cmpdi   cr5,r9,1
+    10002594:	14 3a 9a 7c 	add     r4,r26,r7
+    10002598:	e4 1e 25 79 	rldicr  r5,r9,3,59
+    1000259c:	14 3a fb 7c 	add     r7,r27,r7
+    100025a0:	a4 07 26 79 	rldicr  r6,r9,0,62
+    100025a4:	00 00 00 60 	nop
+    100025a8:	00 00 00 60 	nop
+    100025ac:	00 00 42 60 	ori     r2,r2,0
+    100025b0:	40 00 81 40 	ble     100025f0 <stream_kernel(int, double*, double*, double*, long long, int) [clone ._omp_fn.0]+0x370>
+    100025b4:	00 00 40 39 	li      r10,0
+    100025b8:	28 00 96 41 	beq     cr5,100025e0 <stream_kernel(int, double*, double*, double*, long long, int) [clone ._omp_fn.0]+0x360>
+    100025bc:	00 00 42 60 	ori     r2,r2,0
+    100025c0:	98 56 04 7c 	lxvd2x  vs0,r4,r10
+    100025c4:	98 57 07 7c 	stxvd2x vs0,r7,r10
+    100025c8:	10 00 4a 39 	addi    r10,r10,16
+    100025cc:	40 28 aa 7f 	cmpld   cr7,r10,r5
+    100025d0:	f0 ff 9e 40 	bne     cr7,100025c0 <stream_kernel(int, double*, double*, double*, long long, int) [clone ._omp_fn.0]+0x340>
+    100025d4:	40 48 a6 7f 	cmpld   cr7,r6,r9
+    100025d8:	18 00 9e 41 	beq     cr7,100025f0 <stream_kernel(int, double*, double*, double*, long long, int) [clone ._omp_fn.0]+0x370>
+    100025dc:	78 33 ca 7c 	mr      r10,r6
+    100025e0:	14 42 4a 7d 	add     r10,r10,r8
+    100025e4:	24 1f 4a 79 	rldicr  r10,r10,3,60
+    100025e8:	ae 54 1a 7c 	lfdx    f0,r26,r10
+    100025ec:	ae 55 1b 7c 	stfdx   f0,r27,r10
+    100025f0:	01 00 de 3b 	addi    r30,r30,1
+    100025f4:	00 f0 9c 7f 	cmpw    cr7,r28,r30
+    100025f8:	b4 07 de 7f 	extsw   r30,r30
+    100025fc:	b4 ff 9e 40 	bne     cr7,100025b0 <stream_kernel(int, double*, double*, double*, long long, int) [clone ._omp_fn.0]+0x330>
+    10002600:	e0 00 21 38 	addi    r1,r1,224
+    10002604:	10 00 01 e8 	ld      r0,16(r1)
+    10002608:	c8 ff 21 eb 	ld      r25,-56(r1)
+    1000260c:	d0 ff 41 eb 	ld      r26,-48(r1)
+    10002610:	d8 ff 61 eb 	ld      r27,-40(r1)
+    10002614:	e0 ff 81 eb 	ld      r28,-32(r1)
+    10002618:	e8 ff a1 eb 	ld      r29,-24(r1)
+    1000261c:	f0 ff c1 eb 	ld      r30,-16(r1)
+    10002620:	f8 ff e1 eb 	ld      r31,-8(r1)
+    10002624:	a6 03 08 7c 	mtlr    r0
+    10002628:	20 00 80 4e 	blr
+    1000262c:	00 00 42 60 	ori     r2,r2,0
+    10002630:	00 00 1c 2c 	cmpwi   r28,0
+    10002634:	44 fe 81 40 	ble     10002478 <stream_kernel(int, double*, double*, double*, long long, int) [clone ._omp_fn.0]+0x1f8>
+    10002638:	24 1f 06 79 	rldicr  r6,r8,3,60
+    1000263c:	00 00 29 2c 	cmpdi   r9,0
+    10002640:	01 00 a9 2e 	cmpdi   cr5,r9,1
+    10002644:	14 32 7a 7d 	add     r11,r26,r6
+    10002648:	14 32 79 7c 	add     r3,r25,r6
+    1000264c:	e4 1e 24 79 	rldicr  r4,r9,3,59
+    10002650:	14 32 db 7c 	add     r6,r27,r6
+    10002654:	a4 07 25 79 	rldicr  r5,r9,0,62
+    10002658:	00 00 e0 38 	li      r7,0
+    1000265c:	00 00 42 60 	ori     r2,r2,0
+    10002660:	60 00 81 40 	ble     100026c0 <stream_kernel(int, double*, double*, double*, long long, int) [clone ._omp_fn.0]+0x440>
+    10002664:	00 00 40 39 	li      r10,0
+    10002668:	40 00 96 41 	beq     cr5,100026a8 <stream_kernel(int, double*, double*, double*, long long, int) [clone ._omp_fn.0]+0x428>
+    1000266c:	14 00 00 48 	b       10002680 <stream_kernel(int, double*, double*, double*, long long, int) [clone ._omp_fn.0]+0x400>
+    10002670:	00 00 00 60 	nop
+    10002674:	00 00 00 60 	nop
+    10002678:	00 00 00 60 	nop
+    1000267c:	00 00 42 60 	ori     r2,r2,0
+    10002680:	98 56 0b 7c 	lxvd2x  vs0,r11,r10
+    10002684:	98 56 83 7d 	lxvd2x  vs12,r3,r10
+    10002688:	00 63 00 f0 	xvadddp vs0,vs0,vs12
+    1000268c:	98 57 06 7c 	stxvd2x vs0,r6,r10
+    10002690:	10 00 4a 39 	addi    r10,r10,16
+    10002694:	40 50 a4 7f 	cmpld   cr7,r4,r10
+    10002698:	e8 ff 9e 40 	bne     cr7,10002680 <stream_kernel(int, double*, double*, double*, long long, int) [clone ._omp_fn.0]+0x400>
+    1000269c:	40 28 a9 7f 	cmpld   cr7,r9,r5
+    100026a0:	20 00 9e 41 	beq     cr7,100026c0 <stream_kernel(int, double*, double*, double*, long long, int) [clone ._omp_fn.0]+0x440>
+    100026a4:	78 2b aa 7c 	mr      r10,r5
+    100026a8:	14 42 4a 7d 	add     r10,r10,r8
+    100026ac:	24 1f 4a 79 	rldicr  r10,r10,3,60
+    100026b0:	ae 54 1a 7c 	lfdx    f0,r26,r10
+    100026b4:	ae 54 99 7d 	lfdx    f12,r25,r10
+    100026b8:	2a 60 00 fc 	fadd    f0,f0,f12
+    100026bc:	ae 55 1b 7c 	stfdx   f0,r27,r10
+    100026c0:	01 00 47 39 	addi    r10,r7,1
+    100026c4:	00 50 9c 7f 	cmpw    cr7,r28,r10
+    100026c8:	b4 07 47 7d 	extsw   r7,r10
+    100026cc:	94 ff 9e 40 	bne     cr7,10002660 <stream_kernel(int, double*, double*, double*, long long, int) [clone ._omp_fn.0]+0x3e0>
+    100026d0:	e0 00 21 38 	addi    r1,r1,224
+    100026d4:	10 00 01 e8 	ld      r0,16(r1)
+    100026d8:	c8 ff 21 eb 	ld      r25,-56(r1)
+    100026dc:	d0 ff 41 eb 	ld      r26,-48(r1)
+    100026e0:	d8 ff 61 eb 	ld      r27,-40(r1)
+    100026e4:	e0 ff 81 eb 	ld      r28,-32(r1)
+    100026e8:	e8 ff a1 eb 	ld      r29,-24(r1)
+    100026ec:	f0 ff c1 eb 	ld      r30,-16(r1)
+    100026f0:	f8 ff e1 eb 	ld      r31,-8(r1)
+    100026f4:	a6 03 08 7c 	mtlr    r0
+    100026f8:	20 00 80 4e 	blr
+    100026fc:	00 00 42 60 	ori     r2,r2,0
+    10002700:	00 00 40 39 	li      r10,0
+    10002704:	44 fd ff 4b 	b       10002448 <stream_kernel(int, double*, double*, double*, long long, int) [clone ._omp_fn.0]+0x1c8>
+    10002708:	00 00 00 60 	nop
+    1000270c:	00 00 42 60 	ori     r2,r2,0
+    10002710:	00 00 40 39 	li      r10,0
+    10002714:	10 fe ff 4b 	b       10002524 <stream_kernel(int, double*, double*, double*, long long, int) [clone ._omp_fn.0]+0x2a4>
+    10002718:	00 00 00 00 	.long 0x0
+    1000271c:	00 09 00 01 	.long 0x1000900
+    10002720:	80 07 00 00 	.long 0x780
+    10002724:	00 00 00 60 	nop
+    10002728:	00 00 00 60 	nop
+    1000272c:	00 00 42 60 	ori     r2,r2,0
+
+0000000010002730 <compiler_barrier()>:
+    10002730:	20 00 80 4e 	blr
+    10002734:	00 00 00 00 	.long 0x0
+    10002738:	00 09 00 00 	.long 0x900
+    1000273c:	00 00 00 00 	.long 0x0
+
+0000000010002740 <bind_thread()>:
+    10002740:	03 10 40 3c 	lis     r2,4099
+    10002744:	00 81 42 38 	addi    r2,r2,-32512
+    10002748:	a6 02 08 7c 	mflr    r0
+    1000274c:	10 00 01 f8 	std     r0,16(r1)
+    10002750:	61 ff 21 f8 	stdu    r1,-160(r1)
+    10002754:	ed ed ff 4b 	bl      10001540 <00000041.plt_call.omp_get_thread_num@@OMP_1.0>
+    10002758:	18 00 41 e8 	ld      r2,24(r1)
+    1000275c:	8c 03 00 10 	vspltisw v0,0
+    10002760:	20 00 a0 38 	li      r5,32
+    10002764:	30 00 00 38 	li      r0,48
+    10002768:	00 00 00 60 	nop
+    1000276c:	e0 81 22 e9 	ld      r9,-32288(r2)
+    10002770:	40 00 60 39 	li      r11,64
+    10002774:	50 00 80 38 	li      r4,80
+    10002778:	ce 29 01 7c 	stvx    v0,r1,r5
+    1000277c:	60 00 c0 38 	li      r6,96
+    10002780:	70 00 e0 38 	li      r7,112
+    10002784:	ce 01 01 7c 	stvx    v0,r1,r0
+    10002788:	80 00 00 39 	li      r8,128
+    1000278c:	90 00 40 39 	li      r10,144
+    10002790:	ce 59 01 7c 	stvx    v0,r1,r11
+    10002794:	64 17 63 78 	rldicr  r3,r3,2,61
+    10002798:	20 00 a1 38 	addi    r5,r1,32
+    1000279c:	ce 21 01 7c 	stvx    v0,r1,r4
+    100027a0:	ce 31 01 7c 	stvx    v0,r1,r6
+    100027a4:	ce 39 01 7c 	stvx    v0,r1,r7
+    100027a8:	ce 41 01 7c 	stvx    v0,r1,r8
+    100027ac:	ce 51 01 7c 	stvx    v0,r1,r10
+    100027b0:	aa 1a 29 7d 	lwax    r9,r9,r3
+    100027b4:	ff 03 29 28 	cmpldi  r9,1023
+    100027b8:	24 00 81 41 	bgt     100027dc <bind_thread()+0x9c>
+    100027bc:	82 d1 2a 79 	rldicl  r10,r9,58,6
+    100027c0:	01 00 00 39 	li      r8,1
+    100027c4:	24 1f 4a 79 	rldicr  r10,r10,3,60
+    100027c8:	be 06 29 55 	clrlwi  r9,r9,26
+    100027cc:	36 48 08 7d 	sld     r8,r8,r9
+    100027d0:	2a 50 25 7d 	ldx     r9,r5,r10
+    100027d4:	78 43 29 7d 	or      r9,r9,r8
+    100027d8:	2a 51 25 7d 	stdx    r9,r5,r10
+    100027dc:	80 00 80 38 	li      r4,128
+    100027e0:	00 00 60 38 	li      r3,0
+    100027e4:	cd ee ff 4b 	bl      100016b0 <00000041.plt_call.sched_setaffinity@@GLIBC_2.17>
+    100027e8:	18 00 41 e8 	ld      r2,24(r1)
+    100027ec:	a0 00 21 38 	addi    r1,r1,160
+    100027f0:	10 00 01 e8 	ld      r0,16(r1)
+    100027f4:	a6 03 08 7c 	mtlr    r0
+    100027f8:	20 00 80 4e 	blr
+    100027fc:	00 00 00 00 	.long 0x0
+    10002800:	00 09 00 01 	.long 0x1000900
+    10002804:	80 00 00 00 	.long 0x80
+    10002808:	00 00 00 60 	nop
+    1000280c:	00 00 42 60 	ori     r2,r2,0
+
+0000000010002810 <copy_kernel(double const*, double*, long long, int)>:
+    10002810:	00 00 06 2c 	cmpwi   r6,0
+    10002814:	20 00 81 4c 	blelr   
+    10002818:	00 00 a5 2f 	cmpdi   cr7,r5,0
+    1000281c:	01 00 a5 2e 	cmpdi   cr5,r5,1
+    10002820:	e4 1e a8 78 	rldicr  r8,r5,3,59
+    10002824:	a4 07 a7 78 	rldicr  r7,r5,0,62
+    10002828:	00 00 40 39 	li      r10,0
+    1000282c:	00 00 42 60 	ori     r2,r2,0
+    10002830:	3c 00 9d 40 	ble     cr7,1000286c <copy_kernel(double const*, double*, long long, int)+0x5c>
+    10002834:	00 00 20 39 	li      r9,0
+    10002838:	28 00 96 41 	beq     cr5,10002860 <copy_kernel(double const*, double*, long long, int)+0x50>
+    1000283c:	00 00 42 60 	ori     r2,r2,0
+    10002840:	98 4e 03 7c 	lxvd2x  vs0,r3,r9
+    10002844:	98 4f 04 7c 	stxvd2x vs0,r4,r9
+    10002848:	10 00 29 39 	addi    r9,r9,16
+    1000284c:	40 48 28 7c 	cmpld   r8,r9
+    10002850:	f0 ff 82 40 	bne     10002840 <copy_kernel(double const*, double*, long long, int)+0x30>
+    10002854:	40 38 25 7c 	cmpld   r5,r7
+    10002858:	14 00 82 41 	beq     1000286c <copy_kernel(double const*, double*, long long, int)+0x5c>
+    1000285c:	78 3b e9 7c 	mr      r9,r7
+    10002860:	24 1f 29 79 	rldicr  r9,r9,3,60
+    10002864:	ae 4c 03 7c 	lfdx    f0,r3,r9
+    10002868:	ae 4d 04 7c 	stfdx   f0,r4,r9
+    1000286c:	01 00 2a 39 	addi    r9,r10,1
+    10002870:	00 48 06 7c 	cmpw    r6,r9
+    10002874:	b4 07 2a 7d 	extsw   r10,r9
+    10002878:	b8 ff 82 40 	bne     10002830 <copy_kernel(double const*, double*, long long, int)+0x20>
+    1000287c:	20 00 80 4e 	blr
+    10002880:	00 00 00 00 	.long 0x0
+    10002884:	00 09 00 00 	.long 0x900
+    10002888:	00 00 00 00 	.long 0x0
+    1000288c:	00 00 42 60 	ori     r2,r2,0
+
+0000000010002890 <scale_kernel(double const*, double*, long long, int)>:
+    10002890:	03 10 40 3c 	lis     r2,4099
+    10002894:	00 81 42 38 	addi    r2,r2,-32512
+    10002898:	00 00 06 2c 	cmpwi   r6,0
+    1000289c:	20 00 81 4c 	blelr   
+    100028a0:	fe ff 62 3d 	addis   r11,r2,-2
+    100028a4:	00 00 a5 2f 	cmpdi   cr7,r5,0
+    100028a8:	01 00 a5 2e 	cmpdi   cr5,r5,1
+    100028ac:	e4 1e a8 78 	rldicr  r8,r5,3,59
+    100028b0:	a4 07 a7 78 	rldicr  r7,r5,0,62
+    100028b4:	00 00 40 39 	li      r10,0
+    100028b8:	50 c4 6b 39 	addi    r11,r11,-15280
+    100028bc:	00 00 42 60 	ori     r2,r2,0
+    100028c0:	5c 00 9d 40 	ble     cr7,1000291c <scale_kernel(double const*, double*, long long, int)+0x8c>
+    100028c4:	6c 00 96 41 	beq     cr5,10002930 <scale_kernel(double const*, double*, long long, int)+0xa0>
+    100028c8:	98 5e 80 7d 	lxvd2x  vs12,0,r11
+    100028cc:	00 00 20 39 	li      r9,0
+    100028d0:	00 00 00 60 	nop
+    100028d4:	00 00 00 60 	nop
+    100028d8:	00 00 00 60 	nop
+    100028dc:	00 00 42 60 	ori     r2,r2,0
+    100028e0:	98 4e 03 7c 	lxvd2x  vs0,r3,r9
+    100028e4:	80 63 00 f0 	xvmuldp vs0,vs0,vs12
+    100028e8:	98 4f 04 7c 	stxvd2x vs0,r4,r9
+    100028ec:	10 00 29 39 	addi    r9,r9,16
+    100028f0:	40 48 28 7c 	cmpld   r8,r9
+    100028f4:	ec ff 82 40 	bne     100028e0 <scale_kernel(double const*, double*, long long, int)+0x50>
+    100028f8:	40 38 25 7c 	cmpld   r5,r7
+    100028fc:	78 3b e9 7c 	mr      r9,r7
+    10002900:	1c 00 82 41 	beq     1000291c <scale_kernel(double const*, double*, long long, int)+0x8c>
+    10002904:	24 1f 29 79 	rldicr  r9,r9,3,60
+    10002908:	fe ff 82 3d 	addis   r12,r2,-2
+    1000290c:	ae 4c 03 7c 	lfdx    f0,r3,r9
+    10002910:	80 c4 8c c9 	lfd     f12,-15232(r12)
+    10002914:	32 03 00 fc 	fmul    f0,f0,f12
+    10002918:	ae 4d 04 7c 	stfdx   f0,r4,r9
+    1000291c:	01 00 2a 39 	addi    r9,r10,1
+    10002920:	00 48 06 7c 	cmpw    r6,r9
+    10002924:	b4 07 2a 7d 	extsw   r10,r9
+    10002928:	98 ff 82 40 	bne     100028c0 <scale_kernel(double const*, double*, long long, int)+0x30>
+    1000292c:	20 00 80 4e 	blr
+    10002930:	00 00 20 39 	li      r9,0
+    10002934:	d0 ff ff 4b 	b       10002904 <scale_kernel(double const*, double*, long long, int)+0x74>
+    10002938:	00 00 00 00 	.long 0x0
+    1000293c:	00 09 00 00 	.long 0x900
+    10002940:	00 00 00 00 	.long 0x0
+    10002944:	00 00 00 60 	nop
+    10002948:	00 00 00 60 	nop
+    1000294c:	00 00 42 60 	ori     r2,r2,0
+
+0000000010002950 <add_kernel(double const*, double const*, double*, long long, int)>:
+    10002950:	00 00 07 2c 	cmpwi   r7,0
+    10002954:	20 00 81 4c 	blelr   
+    10002958:	00 00 a6 2f 	cmpdi   cr7,r6,0
+    1000295c:	01 00 a6 2e 	cmpdi   cr5,r6,1
+    10002960:	e4 1e c8 78 	rldicr  r8,r6,3,59
+    10002964:	a4 07 cb 78 	rldicr  r11,r6,0,62
+    10002968:	00 00 40 39 	li      r10,0
+    1000296c:	00 00 42 60 	ori     r2,r2,0
+    10002970:	4c 00 9d 40 	ble     cr7,100029bc <add_kernel(double const*, double const*, double*, long long, int)+0x6c>
+    10002974:	00 00 20 39 	li      r9,0
+    10002978:	30 00 96 41 	beq     cr5,100029a8 <add_kernel(double const*, double const*, double*, long long, int)+0x58>
+    1000297c:	00 00 42 60 	ori     r2,r2,0
+    10002980:	98 4e 03 7c 	lxvd2x  vs0,r3,r9
+    10002984:	98 4e 84 7d 	lxvd2x  vs12,r4,r9
+    10002988:	00 63 00 f0 	xvadddp vs0,vs0,vs12
+    1000298c:	98 4f 05 7c 	stxvd2x vs0,r5,r9
+    10002990:	10 00 29 39 	addi    r9,r9,16
+    10002994:	40 48 28 7c 	cmpld   r8,r9
+    10002998:	e8 ff 82 40 	bne     10002980 <add_kernel(double const*, double const*, double*, long long, int)+0x30>
+    1000299c:	40 30 2b 7c 	cmpld   r11,r6
+    100029a0:	1c 00 82 41 	beq     100029bc <add_kernel(double const*, double const*, double*, long long, int)+0x6c>
+    100029a4:	78 5b 69 7d 	mr      r9,r11
+    100029a8:	24 1f 29 79 	rldicr  r9,r9,3,60
+    100029ac:	ae 4c 04 7c 	lfdx    f0,r4,r9
+    100029b0:	ae 4c 83 7d 	lfdx    f12,r3,r9
+    100029b4:	2a 60 00 fc 	fadd    f0,f0,f12
+    100029b8:	ae 4d 05 7c 	stfdx   f0,r5,r9
+    100029bc:	01 00 2a 39 	addi    r9,r10,1
+    100029c0:	00 48 07 7c 	cmpw    r7,r9
+    100029c4:	b4 07 2a 7d 	extsw   r10,r9
+    100029c8:	a8 ff 82 40 	bne     10002970 <add_kernel(double const*, double const*, double*, long long, int)+0x20>
+    100029cc:	20 00 80 4e 	blr
+    100029d0:	00 00 00 00 	.long 0x0
+    100029d4:	00 09 00 00 	.long 0x900
+    100029d8:	00 00 00 00 	.long 0x0
+    100029dc:	00 00 42 60 	ori     r2,r2,0
+
+00000000100029e0 <triad_kernel(double const*, double const*, double*, long long, int)>:
+    100029e0:	03 10 40 3c 	lis     r2,4099
+    100029e4:	00 81 42 38 	addi    r2,r2,-32512
+    100029e8:	00 00 07 2c 	cmpwi   r7,0
+    100029ec:	20 00 81 4c 	blelr   
+    100029f0:	fe ff 82 3d 	addis   r12,r2,-2
+    100029f4:	00 00 a6 2f 	cmpdi   cr7,r6,0
+    100029f8:	01 00 a6 2e 	cmpdi   cr5,r6,1
+    100029fc:	e4 1e c8 78 	rldicr  r8,r6,3,59
+    10002a00:	a4 07 cb 78 	rldicr  r11,r6,0,62
+    10002a04:	00 00 40 39 	li      r10,0
+    10002a08:	50 c4 8c 39 	addi    r12,r12,-15280
+    10002a0c:	c0 00 9d 40 	ble     cr7,10002acc <triad_kernel(double const*, double const*, double*, long long, int)+0xec>
+    10002a10:	d0 00 96 41 	beq     cr5,10002ae0 <triad_kernel(double const*, double const*, double*, long long, int)+0x100>
+    10002a14:	98 66 60 7d 	lxvd2x  vs11,0,r12
+    10002a18:	00 00 20 39 	li      r9,0
+    10002a1c:	98 4e 04 7c 	lxvd2x  vs0,r4,r9
+    10002a20:	98 4e 83 7d 	lxvd2x  vs12,r3,r9
+    10002a24:	48 63 0b f0 	xvmaddmdp vs0,vs11,vs12
+    10002a28:	98 4f 05 7c 	stxvd2x vs0,r5,r9
+    10002a2c:	10 00 29 39 	addi    r9,r9,16
+    10002a30:	40 48 28 7c 	cmpld   r8,r9
+    10002a34:	e8 ff 82 40 	bne     10002a1c <triad_kernel(double const*, double const*, double*, long long, int)+0x3c>
+    10002a38:	40 30 2b 7c 	cmpld   r11,r6
+    10002a3c:	90 00 82 41 	beq     10002acc <triad_kernel(double const*, double const*, double*, long long, int)+0xec>
+    10002a40:	78 5b 69 7d 	mr      r9,r11
+    10002a44:	f8 ff e1 fb 	std     r31,-8(r1)
+    10002a48:	00 00 00 60 	nop
+    10002a4c:	00 00 42 60 	ori     r2,r2,0
+    10002a50:	24 1f 29 79 	rldicr  r9,r9,3,60
+    10002a54:	fe ff e2 3f 	addis   r31,r2,-2
+    10002a58:	ae 4c 04 7c 	lfdx    f0,r4,r9
+    10002a5c:	80 c4 7f c9 	lfd     f11,-15232(r31)
+    10002a60:	ae 4c 83 7d 	lfdx    f12,r3,r9
+    10002a64:	fa 62 00 fc 	fmadd   f0,f0,f11,f12
+    10002a68:	ae 4d 05 7c 	stfdx   f0,r5,r9
+    10002a6c:	01 00 2a 39 	addi    r9,r10,1
+    10002a70:	00 48 07 7c 	cmpw    r7,r9
+    10002a74:	b4 07 2a 7d 	extsw   r10,r9
+    10002a78:	78 00 82 41 	beq     10002af0 <triad_kernel(double const*, double const*, double*, long long, int)+0x110>
+    10002a7c:	f0 ff 9d 40 	ble     cr7,10002a6c <triad_kernel(double const*, double const*, double*, long long, int)+0x8c>
+    10002a80:	78 00 96 41 	beq     cr5,10002af8 <triad_kernel(double const*, double const*, double*, long long, int)+0x118>
+    10002a84:	98 66 60 7d 	lxvd2x  vs11,0,r12
+    10002a88:	00 00 20 39 	li      r9,0
+    10002a8c:	14 00 00 48 	b       10002aa0 <triad_kernel(double const*, double const*, double*, long long, int)+0xc0>
+    10002a90:	00 00 00 60 	nop
+    10002a94:	00 00 00 60 	nop
+    10002a98:	00 00 00 60 	nop
+    10002a9c:	00 00 42 60 	ori     r2,r2,0
+    10002aa0:	98 4e 04 7c 	lxvd2x  vs0,r4,r9
+    10002aa4:	98 4e 83 7d 	lxvd2x  vs12,r3,r9
+    10002aa8:	48 63 0b f0 	xvmaddmdp vs0,vs11,vs12
+    10002aac:	98 4f 05 7c 	stxvd2x vs0,r5,r9
+    10002ab0:	10 00 29 39 	addi    r9,r9,16
+    10002ab4:	40 48 28 7c 	cmpld   r8,r9
+    10002ab8:	e8 ff 82 40 	bne     10002aa0 <triad_kernel(double const*, double const*, double*, long long, int)+0xc0>
+    10002abc:	40 30 2b 7c 	cmpld   r11,r6
+    10002ac0:	ac ff 82 41 	beq     10002a6c <triad_kernel(double const*, double const*, double*, long long, int)+0x8c>
+    10002ac4:	78 5b 69 7d 	mr      r9,r11
+    10002ac8:	88 ff ff 4b 	b       10002a50 <triad_kernel(double const*, double const*, double*, long long, int)+0x70>
+    10002acc:	01 00 2a 39 	addi    r9,r10,1
+    10002ad0:	00 48 07 7c 	cmpw    r7,r9
+    10002ad4:	b4 07 2a 7d 	extsw   r10,r9
+    10002ad8:	34 ff 82 40 	bne     10002a0c <triad_kernel(double const*, double const*, double*, long long, int)+0x2c>
+    10002adc:	20 00 80 4e 	blr
+    10002ae0:	00 00 20 39 	li      r9,0
+    10002ae4:	60 ff ff 4b 	b       10002a44 <triad_kernel(double const*, double const*, double*, long long, int)+0x64>
+    10002ae8:	00 00 00 60 	nop
+    10002aec:	00 00 42 60 	ori     r2,r2,0
+    10002af0:	f8 ff e1 eb 	ld      r31,-8(r1)
+    10002af4:	20 00 80 4e 	blr
+    10002af8:	00 00 20 39 	li      r9,0
+    10002afc:	54 ff ff 4b 	b       10002a50 <triad_kernel(double const*, double const*, double*, long long, int)+0x70>
+    10002b00:	00 00 00 00 	.long 0x0
+    10002b04:	00 09 00 00 	.long 0x900
+    10002b08:	00 01 00 00 	.long 0x100
+    10002b0c:	00 00 42 60 	ori     r2,r2,0
+
+0000000010002b10 <stream_kernel(int, double*, double*, double*, long long, int)>:
+    10002b10:	03 10 40 3c 	lis     r2,4099
+    10002b14:	00 81 42 38 	addi    r2,r2,-32512
+    10002b18:	a6 02 08 7c 	mflr    r0
+    10002b1c:	78 33 ca 7c 	mr      r10,r6
+    10002b20:	00 00 c0 38 	li      r6,0
+    10002b24:	10 00 01 f8 	std     r0,16(r1)
+    10002b28:	a1 ff 21 f8 	stdu    r1,-96(r1)
+    10002b2c:	50 00 e1 f8 	std     r7,80(r1)
+    10002b30:	40 00 61 90 	stw     r3,64(r1)
+    10002b34:	78 2b a7 7c 	mr      r7,r5
+    10002b38:	50 00 21 39 	addi    r9,r1,80
+    10002b3c:	fe ff 62 3c 	addis   r3,r2,-2
+    10002b40:	20 00 81 f8 	std     r4,32(r1)
+    10002b44:	00 00 a0 38 	li      r5,0
+    10002b48:	30 00 41 f9 	std     r10,48(r1)
+    10002b4c:	20 00 81 38 	addi    r4,r1,32
+    10002b50:	80 a1 63 38 	addi    r3,r3,-24192
+    10002b54:	28 00 e1 f8 	std     r7,40(r1)
+    10002b58:	44 00 01 91 	stw     r8,68(r1)
+    10002b5c:	38 00 21 f9 	std     r9,56(r1)
+    10002b60:	01 ea ff 4b 	bl      10001560 <00000041.plt_call.GOMP_parallel@@GOMP_4.0>
+    10002b64:	18 00 41 e8 	ld      r2,24(r1)
+    10002b68:	60 00 21 38 	addi    r1,r1,96
+    10002b6c:	10 00 01 e8 	ld      r0,16(r1)
+    10002b70:	a6 03 08 7c 	mtlr    r0
+    10002b74:	20 00 80 4e 	blr
+    10002b78:	00 00 00 00 	.long 0x0
+    10002b7c:	00 09 00 01 	.long 0x1000900
+    10002b80:	80 00 00 00 	.long 0x80
+    10002b84:	00 00 00 60 	nop
+    10002b88:	00 00 00 60 	nop
+    10002b8c:	00 00 42 60 	ori     r2,r2,0
+
+0000000010002b90 <read_cpus(char const*)>:
+    10002b90:	03 10 40 3c 	lis     r2,4099
+    10002b94:	00 81 42 38 	addi    r2,r2,-32512
+    10002b98:	a6 02 08 7c 	mflr    r0
+    10002b9c:	c0 ff 01 fb 	std     r24,-64(r1)
+    10002ba0:	d0 ff 41 fb 	std     r26,-48(r1)
+    10002ba4:	78 1b 64 7c 	mr      r4,r3
+    10002ba8:	e8 ff a1 fb 	std     r29,-24(r1)
+    10002bac:	f8 ff e1 fb 	std     r31,-8(r1)
+    10002bb0:	90 ff 41 fa 	std     r18,-112(r1)
+    10002bb4:	98 ff 61 fa 	std     r19,-104(r1)
+    10002bb8:	a0 ff 81 fa 	std     r20,-96(r1)
+    10002bbc:	a8 ff a1 fa 	std     r21,-88(r1)
+    10002bc0:	b0 ff c1 fa 	std     r22,-80(r1)
+    10002bc4:	b8 ff e1 fa 	std     r23,-72(r1)
+    10002bc8:	10 00 01 f8 	std     r0,16(r1)
+    10002bcc:	c8 ff 21 fb 	std     r25,-56(r1)
+    10002bd0:	d8 ff 61 fb 	std     r27,-40(r1)
+    10002bd4:	e0 ff 81 fb 	std     r28,-32(r1)
+    10002bd8:	f0 ff c1 fb 	std     r30,-16(r1)
+    10002bdc:	f1 fd 21 f8 	stdu    r1,-528(r1)
+    10002be0:	90 01 61 38 	addi    r3,r1,400
+    10002be4:	9c 01 a1 38 	addi    r5,r1,412
+    10002be8:	d9 e9 ff 4b 	bl      100015c0 <00000041.plt_call._ZNSsC1EPKcRKSaIcE@@GLIBCXX_3.4>
+    10002bec:	18 00 41 e8 	ld      r2,24(r1)
+    10002bf0:	88 00 61 38 	addi    r3,r1,136
+    10002bf4:	1d ea ff 4b 	bl      10001610 <00000041.plt_call._ZNSt8ios_baseC2Ev@@GLIBCXX_3.4>
+    10002bf8:	18 00 41 e8 	ld      r2,24(r1)
+    10002bfc:	00 00 20 39 	li      r9,0
+    10002c00:	8c 03 00 10 	vspltisw v0,0
+    10002c04:	80 01 40 39 	li      r10,384
+    10002c08:	00 00 00 60 	nop
+    10002c0c:	38 80 e2 eb 	ld      r31,-32712(r2)
+    10002c10:	00 00 00 60 	nop
+    10002c14:	30 80 02 eb 	ld      r24,-32720(r2)
+    10002c18:	70 01 00 39 	li      r8,368
+    10002c1c:	00 00 80 38 	li      r4,0
+    10002c20:	ce 51 01 7c 	stvx    v0,r1,r10
+    10002c24:	68 01 21 b1 	sth     r9,360(r1)
+    10002c28:	ce 41 01 7c 	stvx    v0,r1,r8
+    10002c2c:	10 00 bf eb 	ld      r29,16(r31)
+    10002c30:	18 00 5f eb 	ld      r26,24(r31)
+    10002c34:	60 01 21 f9 	std     r9,352(r1)
+    10002c38:	88 00 01 fb 	std     r24,136(r1)
+    10002c3c:	20 00 a1 fb 	std     r29,32(r1)
+    10002c40:	e8 ff 5d e9 	ld      r10,-24(r29)
+    10002c44:	14 52 41 7d 	add     r10,r1,r10
+    10002c48:	20 00 4a fb 	std     r26,32(r10)
+    10002c4c:	28 00 21 f9 	std     r9,40(r1)
+    10002c50:	20 00 21 39 	addi    r9,r1,32
+    10002c54:	e8 ff 7d e8 	ld      r3,-24(r29)
+    10002c58:	14 1a 69 7c 	add     r3,r9,r3
+    10002c5c:	65 e8 ff 4b 	bl      100014c0 <00000041.plt_call._ZNSt9basic_iosIcSt11char_traitsIcEE4initEPSt15basic_streambufIcS1_E@@GLIBCXX_3.4>
+    10002c60:	18 00 41 e8 	ld      r2,24(r1)
+    10002c64:	20 00 9f eb 	ld      r28,32(r31)
+    10002c68:	28 00 ff ea 	ld      r23,40(r31)
+    10002c6c:	30 00 41 39 	addi    r10,r1,48
+    10002c70:	00 00 80 38 	li      r4,0
+    10002c74:	e8 ff 3c e9 	ld      r9,-24(r28)
+    10002c78:	30 00 81 fb 	std     r28,48(r1)
+    10002c7c:	2a 49 ea 7e 	stdx    r23,r10,r9
+    10002c80:	14 4a 6a 7c 	add     r3,r10,r9
+    10002c84:	3d e8 ff 4b 	bl      100014c0 <00000041.plt_call._ZNSt9basic_iosIcSt11char_traitsIcEE4initEPSt15basic_streambufIcS1_E@@GLIBCXX_3.4>
+    10002c88:	18 00 41 e8 	ld      r2,24(r1)
+    10002c8c:	08 00 bf ea 	ld      r21,8(r31)
+    10002c90:	30 00 df ea 	ld      r22,48(r31)
+    10002c94:	00 00 00 60 	nop
+    10002c98:	40 80 62 eb 	ld      r27,-32704(r2)
+    10002c9c:	00 00 00 60 	nop
+    10002ca0:	48 80 22 eb 	ld      r25,-32696(r2)
+    10002ca4:	00 00 e0 3b 	li      r31,0
+    10002ca8:	70 00 61 38 	addi    r3,r1,112
+    10002cac:	e8 ff 35 e9 	ld      r9,-24(r21)
+    10002cb0:	50 00 5b 3a 	addi    r18,r27,80
+    10002cb4:	28 00 7b 3a 	addi    r19,r27,40
+    10002cb8:	14 4a 21 7d 	add     r9,r1,r9
+    10002cbc:	20 00 c9 fa 	std     r22,32(r9)
+    10002cc0:	20 00 61 fb 	std     r27,32(r1)
+    10002cc4:	88 00 41 fa 	std     r18,136(r1)
+    10002cc8:	30 00 61 fa 	std     r19,48(r1)
+    10002ccc:	38 00 21 fb 	std     r25,56(r1)
+    10002cd0:	40 00 e1 fb 	std     r31,64(r1)
+    10002cd4:	48 00 e1 fb 	std     r31,72(r1)
+    10002cd8:	50 00 e1 fb 	std     r31,80(r1)
+    10002cdc:	58 00 e1 fb 	std     r31,88(r1)
+    10002ce0:	60 00 e1 fb 	std     r31,96(r1)
+    10002ce4:	68 00 e1 fb 	std     r31,104(r1)
+    10002ce8:	c9 e7 ff 4b 	bl      100014b0 <00000041.plt_call._ZNSt6localeC1Ev@@GLIBCXX_3.4>
+    10002cec:	18 00 41 e8 	ld      r2,24(r1)
+    10002cf0:	90 01 81 e8 	ld      r4,400(r1)
+    10002cf4:	00 00 00 60 	nop
+    10002cf8:	50 80 82 ea 	ld      r20,-32688(r2)
+    10002cfc:	98 01 c1 38 	addi    r6,r1,408
+    10002d00:	80 00 61 38 	addi    r3,r1,128
+    10002d04:	78 00 e1 93 	stw     r31,120(r1)
+    10002d08:	e8 ff a4 e8 	ld      r5,-24(r4)
+    10002d0c:	38 00 81 fa 	std     r20,56(r1)
+    10002d10:	c1 e9 ff 4b 	bl      100016d0 <00000041.plt_call._ZNSsC1EPKcmRKSaIcE@@GLIBCXX_3.4>
+    10002d14:	18 00 41 e8 	ld      r2,24(r1)
+    10002d18:	80 00 81 e8 	ld      r4,128(r1)
+    10002d1c:	18 00 20 39 	li      r9,24
+    10002d20:	38 00 61 38 	addi    r3,r1,56
+    10002d24:	00 00 c0 38 	li      r6,0
+    10002d28:	00 00 a0 38 	li      r5,0
+    10002d2c:	78 00 21 91 	stw     r9,120(r1)
+    10002d30:	21 e8 ff 4b 	bl      10001550 <00000041.plt_call._ZNSt15basic_stringbufIcSt11char_traitsIcESaIcEE7_M_syncEPcmm@@GLIBCXX_3.4>
+    10002d34:	18 00 41 e8 	ld      r2,24(r1)
+    10002d38:	38 00 81 38 	addi    r4,r1,56
+    10002d3c:	88 00 61 38 	addi    r3,r1,136
+    10002d40:	81 e7 ff 4b 	bl      100014c0 <00000041.plt_call._ZNSt9basic_iosIcSt11char_traitsIcEE4initEPSt15basic_streambufIcS1_E@@GLIBCXX_3.4>
+    10002d44:	18 00 41 e8 	ld      r2,24(r1)
+    10002d48:	90 01 21 e9 	ld      r9,400(r1)
+    10002d4c:	00 00 00 60 	nop
+    10002d50:	58 80 c2 eb 	ld      r30,-32680(r2)
+    10002d54:	e8 ff 69 38 	addi    r3,r9,-24
+    10002d58:	00 f0 23 7c 	cmpd    r3,r30
+    10002d5c:	a4 01 82 40 	bne     10002f00 <read_cpus(char const*)+0x370>
+    10002d60:	00 00 00 60 	nop
+    10002d64:	60 80 22 e9 	ld      r9,-32672(r2)
+    10002d68:	00 00 00 60 	nop
+    10002d6c:	e0 81 e2 3b 	addi    r31,r2,-32288
+    10002d70:	90 01 21 f9 	std     r9,400(r1)
+    10002d74:	2c 00 a0 38 	li      r5,44
+    10002d78:	90 01 81 38 	addi    r4,r1,400
+    10002d7c:	20 00 61 38 	addi    r3,r1,32
+    10002d80:	61 e8 ff 4b 	bl      100015e0 <00000041.plt_call._ZSt7getlineIcSt11char_traitsIcESaIcEERSt13basic_istreamIT_T0_ES7_RSbIS4_S5_T1_ES4_@@GLIBCXX_3.4>
+    10002d84:	18 00 41 e8 	ld      r2,24(r1)
+    10002d88:	00 00 03 e9 	ld      r8,0(r3)
+    10002d8c:	78 1b 69 7c 	mr      r9,r3
+    10002d90:	90 01 41 e9 	ld      r10,400(r1)
+    10002d94:	e8 ff 68 e8 	ld      r3,-24(r8)
+    10002d98:	14 1a 29 7d 	add     r9,r9,r3
+    10002d9c:	20 00 29 81 	lwz     r9,32(r9)
+    10002da0:	05 00 29 71 	andi.   r9,r9,5
+    10002da4:	70 00 82 40 	bne     10002e14 <read_cpus(char const*)+0x284>
+    10002da8:	00 00 80 38 	li      r4,0
+    10002dac:	78 53 43 7d 	mr      r3,r10
+    10002db0:	0a 00 a0 38 	li      r5,10
+    10002db4:	0d e9 ff 4b 	bl      100016c0 <00000041.plt_call.strtol@@GLIBC_2.17>
+    10002db8:	18 00 41 e8 	ld      r2,24(r1)
+    10002dbc:	08 00 9f e8 	ld      r4,8(r31)
+    10002dc0:	10 00 3f e9 	ld      r9,16(r31)
+    10002dc4:	b4 07 63 7c 	extsw   r3,r3
+    10002dc8:	00 48 24 7c 	cmpd    r4,r9
+    10002dcc:	98 01 61 90 	stw     r3,408(r1)
+    10002dd0:	10 01 82 41 	beq     10002ee0 <read_cpus(char const*)+0x350>
+    10002dd4:	00 00 64 90 	stw     r3,0(r4)
+    10002dd8:	04 00 24 39 	addi    r9,r4,4
+    10002ddc:	2c 00 a0 38 	li      r5,44
+    10002de0:	90 01 81 38 	addi    r4,r1,400
+    10002de4:	20 00 61 38 	addi    r3,r1,32
+    10002de8:	08 00 3f f9 	std     r9,8(r31)
+    10002dec:	f5 e7 ff 4b 	bl      100015e0 <00000041.plt_call._ZSt7getlineIcSt11char_traitsIcESaIcEERSt13basic_istreamIT_T0_ES7_RSbIS4_S5_T1_ES4_@@GLIBCXX_3.4>
+    10002df0:	18 00 41 e8 	ld      r2,24(r1)
+    10002df4:	00 00 03 e9 	ld      r8,0(r3)
+    10002df8:	78 1b 69 7c 	mr      r9,r3
+    10002dfc:	90 01 41 e9 	ld      r10,400(r1)
+    10002e00:	e8 ff 68 e8 	ld      r3,-24(r8)
+    10002e04:	14 1a 29 7d 	add     r9,r9,r3
+    10002e08:	20 00 29 81 	lwz     r9,32(r9)
+    10002e0c:	05 00 29 71 	andi.   r9,r9,5
+    10002e10:	98 ff 82 41 	beq     10002da8 <read_cpus(char const*)+0x218>
+    10002e14:	e8 ff 6a 38 	addi    r3,r10,-24
+    10002e18:	00 f0 23 7c 	cmpd    r3,r30
+    10002e1c:	34 01 82 40 	bne     10002f50 <read_cpus(char const*)+0x3c0>
+    10002e20:	80 00 21 e9 	ld      r9,128(r1)
+    10002e24:	20 00 61 fb 	std     r27,32(r1)
+    10002e28:	88 00 41 fa 	std     r18,136(r1)
+    10002e2c:	30 00 61 fa 	std     r19,48(r1)
+    10002e30:	38 00 81 fa 	std     r20,56(r1)
+    10002e34:	e8 ff 69 38 	addi    r3,r9,-24
+    10002e38:	00 f0 23 7c 	cmpd    r3,r30
+    10002e3c:	64 01 82 40 	bne     10002fa0 <read_cpus(char const*)+0x410>
+    10002e40:	70 00 61 38 	addi    r3,r1,112
+    10002e44:	38 00 21 fb 	std     r25,56(r1)
+    10002e48:	c9 e6 ff 4b 	bl      10001510 <00000041.plt_call._ZNSt6localeD1Ev@@GLIBCXX_3.4>
+    10002e4c:	18 00 41 e8 	ld      r2,24(r1)
+    10002e50:	e8 ff 15 e9 	ld      r8,-24(r21)
+    10002e54:	e8 ff 5c e9 	ld      r10,-24(r28)
+    10002e58:	e8 ff 3d e9 	ld      r9,-24(r29)
+    10002e5c:	20 00 c1 38 	addi    r6,r1,32
+    10002e60:	00 00 e0 38 	li      r7,0
+    10002e64:	88 00 61 38 	addi    r3,r1,136
+    10002e68:	14 42 01 7d 	add     r8,r1,r8
+    10002e6c:	14 4a 21 7d 	add     r9,r1,r9
+    10002e70:	14 52 46 7d 	add     r10,r6,r10
+    10002e74:	20 00 c8 fa 	std     r22,32(r8)
+    10002e78:	30 00 81 fb 	std     r28,48(r1)
+    10002e7c:	10 00 ea fa 	std     r23,16(r10)
+    10002e80:	20 00 a1 fb 	std     r29,32(r1)
+    10002e84:	20 00 49 fb 	std     r26,32(r9)
+    10002e88:	88 00 01 fb 	std     r24,136(r1)
+    10002e8c:	28 00 e1 f8 	std     r7,40(r1)
+    10002e90:	11 e8 ff 4b 	bl      100016a0 <00000041.plt_call._ZNSt8ios_baseD2Ev@@GLIBCXX_3.4>
+    10002e94:	18 00 41 e8 	ld      r2,24(r1)
+    10002e98:	10 02 21 38 	addi    r1,r1,528
+    10002e9c:	10 00 01 e8 	ld      r0,16(r1)
+    10002ea0:	90 ff 41 ea 	ld      r18,-112(r1)
+    10002ea4:	98 ff 61 ea 	ld      r19,-104(r1)
+    10002ea8:	a0 ff 81 ea 	ld      r20,-96(r1)
+    10002eac:	a8 ff a1 ea 	ld      r21,-88(r1)
+    10002eb0:	b0 ff c1 ea 	ld      r22,-80(r1)
+    10002eb4:	b8 ff e1 ea 	ld      r23,-72(r1)
+    10002eb8:	c0 ff 01 eb 	ld      r24,-64(r1)
+    10002ebc:	c8 ff 21 eb 	ld      r25,-56(r1)
+    10002ec0:	d0 ff 41 eb 	ld      r26,-48(r1)
+    10002ec4:	d8 ff 61 eb 	ld      r27,-40(r1)
+    10002ec8:	e0 ff 81 eb 	ld      r28,-32(r1)
+    10002ecc:	a6 03 08 7c 	mtlr    r0
+    10002ed0:	e8 ff a1 eb 	ld      r29,-24(r1)
+    10002ed4:	f0 ff c1 eb 	ld      r30,-16(r1)
+    10002ed8:	f8 ff e1 eb 	ld      r31,-8(r1)
+    10002edc:	20 00 80 4e 	blr
+    10002ee0:	98 01 a1 38 	addi    r5,r1,408
+    10002ee4:	78 fb e3 7f 	mr      r3,r31
+    10002ee8:	01 0d 00 48 	bl      10003be8 <void std::vector<int, std::allocator<int> >::_M_realloc_insert<int>(__gnu_cxx::__normal_iterator<int*, std::vector<int, std::allocator<int> > >, int&&)+0x8>
+    10002eec:	00 00 00 60 	nop
+    10002ef0:	84 fe ff 4b 	b       10002d74 <read_cpus(char const*)+0x1e4>
+    10002ef4:	00 00 00 60 	nop
+    10002ef8:	00 00 00 60 	nop
+    10002efc:	00 00 42 60 	ori     r2,r2,0
+    10002f00:	00 00 00 60 	nop
+    10002f04:	28 80 42 e9 	ld      r10,-32728(r2)
+    10002f08:	00 00 2a 2c 	cmpdi   r10,0
+    10002f0c:	dc 00 82 41 	beq     10002fe8 <read_cpus(char const*)+0x458>
+    10002f10:	ac 04 20 7c 	lwsync
+    10002f14:	f8 ff 29 39 	addi    r9,r9,-8
+    10002f18:	28 48 40 7d 	lwarx   r10,0,r9
+    10002f1c:	ff ff 0a 39 	addi    r8,r10,-1
+    10002f20:	2d 49 00 7d 	stwcx.  r8,0,r9
+    10002f24:	f4 ff 82 40 	bne     10002f18 <read_cpus(char const*)+0x388>
+    10002f28:	2c 01 00 4c 	isync
+    10002f2c:	b4 07 4a 7d 	extsw   r10,r10
+    10002f30:	00 00 0a 2c 	cmpwi   r10,0
+    10002f34:	2c fe 81 41 	bgt     10002d60 <read_cpus(char const*)+0x1d0>
+    10002f38:	98 01 81 38 	addi    r4,r1,408
+    10002f3c:	45 e5 ff 4b 	bl      10001480 <00000041.plt_call._ZNSs4_Rep10_M_destroyERKSaIcE@@GLIBCXX_3.4>
+    10002f40:	18 00 41 e8 	ld      r2,24(r1)
+    10002f44:	1c fe ff 4b 	b       10002d60 <read_cpus(char const*)+0x1d0>
+    10002f48:	00 00 00 60 	nop
+    10002f4c:	00 00 42 60 	ori     r2,r2,0
+    10002f50:	00 00 00 60 	nop
+    10002f54:	28 80 22 e9 	ld      r9,-32728(r2)
+    10002f58:	00 00 29 2c 	cmpdi   r9,0
+    10002f5c:	ac 00 82 41 	beq     10003008 <read_cpus(char const*)+0x478>
+    10002f60:	ac 04 20 7c 	lwsync
+    10002f64:	f8 ff 4a 39 	addi    r10,r10,-8
+    10002f68:	28 50 20 7d 	lwarx   r9,0,r10
+    10002f6c:	ff ff 09 39 	addi    r8,r9,-1
+    10002f70:	2d 51 00 7d 	stwcx.  r8,0,r10
+    10002f74:	f4 ff 82 40 	bne     10002f68 <read_cpus(char const*)+0x3d8>
+    10002f78:	2c 01 00 4c 	isync
+    10002f7c:	b4 07 29 7d 	extsw   r9,r9
+    10002f80:	00 00 09 2c 	cmpwi   r9,0
+    10002f84:	9c fe 81 41 	bgt     10002e20 <read_cpus(char const*)+0x290>
+    10002f88:	98 01 81 38 	addi    r4,r1,408
+    10002f8c:	f5 e4 ff 4b 	bl      10001480 <00000041.plt_call._ZNSs4_Rep10_M_destroyERKSaIcE@@GLIBCXX_3.4>
+    10002f90:	18 00 41 e8 	ld      r2,24(r1)
+    10002f94:	8c fe ff 4b 	b       10002e20 <read_cpus(char const*)+0x290>
+    10002f98:	00 00 00 60 	nop
+    10002f9c:	00 00 42 60 	ori     r2,r2,0
+    10002fa0:	00 00 00 60 	nop
+    10002fa4:	28 80 42 e9 	ld      r10,-32728(r2)
+    10002fa8:	00 00 2a 2c 	cmpdi   r10,0
+    10002fac:	4c 00 82 41 	beq     10002ff8 <read_cpus(char const*)+0x468>
+    10002fb0:	ac 04 20 7c 	lwsync
+    10002fb4:	f8 ff 29 39 	addi    r9,r9,-8
+    10002fb8:	28 48 40 7d 	lwarx   r10,0,r9
+    10002fbc:	ff ff 0a 39 	addi    r8,r10,-1
+    10002fc0:	2d 49 00 7d 	stwcx.  r8,0,r9
+    10002fc4:	f4 ff 82 40 	bne     10002fb8 <read_cpus(char const*)+0x428>
+    10002fc8:	2c 01 00 4c 	isync
+    10002fcc:	b4 07 4a 7d 	extsw   r10,r10
+    10002fd0:	00 00 0a 2c 	cmpwi   r10,0
+    10002fd4:	6c fe 81 41 	bgt     10002e40 <read_cpus(char const*)+0x2b0>
+    10002fd8:	98 01 81 38 	addi    r4,r1,408
+    10002fdc:	a5 e4 ff 4b 	bl      10001480 <00000041.plt_call._ZNSs4_Rep10_M_destroyERKSaIcE@@GLIBCXX_3.4>
+    10002fe0:	18 00 41 e8 	ld      r2,24(r1)
+    10002fe4:	5c fe ff 4b 	b       10002e40 <read_cpus(char const*)+0x2b0>
+    10002fe8:	fa ff 49 e9 	lwa     r10,-8(r9)
+    10002fec:	ff ff 0a 39 	addi    r8,r10,-1
+    10002ff0:	f8 ff 09 91 	stw     r8,-8(r9)
+    10002ff4:	3c ff ff 4b 	b       10002f30 <read_cpus(char const*)+0x3a0>
+    10002ff8:	fa ff 49 e9 	lwa     r10,-8(r9)
+    10002ffc:	ff ff 0a 39 	addi    r8,r10,-1
+    10003000:	f8 ff 09 91 	stw     r8,-8(r9)
+    10003004:	cc ff ff 4b 	b       10002fd0 <read_cpus(char const*)+0x440>
+    10003008:	fa ff 2a e9 	lwa     r9,-8(r10)
+    1000300c:	ff ff 09 39 	addi    r8,r9,-1
+    10003010:	f8 ff 0a 91 	stw     r8,-8(r10)
+    10003014:	6c ff ff 4b 	b       10002f80 <read_cpus(char const*)+0x3f0>
+    10003018:	80 00 41 e9 	ld      r10,128(r1)
+    1000301c:	00 00 00 60 	nop
+    10003020:	58 80 c2 eb 	ld      r30,-32680(r2)
+    10003024:	78 1b 7f 7c 	mr      r31,r3
+    10003028:	38 00 81 fa 	std     r20,56(r1)
+    1000302c:	e8 ff 6a 38 	addi    r3,r10,-24
+    10003030:	00 f0 23 7c 	cmpd    r3,r30
+    10003034:	48 00 82 41 	beq     1000307c <read_cpus(char const*)+0x4ec>
+    10003038:	00 00 00 60 	nop
+    1000303c:	28 80 22 e9 	ld      r9,-32728(r2)
+    10003040:	f8 ff 0a 39 	addi    r8,r10,-8
+    10003044:	00 00 29 2c 	cmpdi   r9,0
+    10003048:	d8 00 82 41 	beq     10003120 <read_cpus(char const*)+0x590>
+    1000304c:	ac 04 20 7c 	lwsync
+    10003050:	28 40 20 7d 	lwarx   r9,0,r8
+    10003054:	ff ff 49 39 	addi    r10,r9,-1
+    10003058:	2d 41 40 7d 	stwcx.  r10,0,r8
+    1000305c:	f4 ff 82 40 	bne     10003050 <read_cpus(char const*)+0x4c0>
+    10003060:	2c 01 00 4c 	isync
+    10003064:	b4 07 29 7d 	extsw   r9,r9
+    10003068:	00 00 09 2c 	cmpwi   r9,0
+    1000306c:	10 00 81 41 	bgt     1000307c <read_cpus(char const*)+0x4ec>
+    10003070:	98 01 81 38 	addi    r4,r1,408
+    10003074:	0d e4 ff 4b 	bl      10001480 <00000041.plt_call._ZNSs4_Rep10_M_destroyERKSaIcE@@GLIBCXX_3.4>
+    10003078:	18 00 41 e8 	ld      r2,24(r1)
+    1000307c:	70 00 61 38 	addi    r3,r1,112
+    10003080:	38 00 21 fb 	std     r25,56(r1)
+    10003084:	8d e4 ff 4b 	bl      10001510 <00000041.plt_call._ZNSt6localeD1Ev@@GLIBCXX_3.4>
+    10003088:	18 00 41 e8 	ld      r2,24(r1)
+    1000308c:	e8 ff 15 e9 	ld      r8,-24(r21)
+    10003090:	e8 ff 5c e9 	ld      r10,-24(r28)
+    10003094:	e8 ff 3d e9 	ld      r9,-24(r29)
+    10003098:	20 00 c1 38 	addi    r6,r1,32
+    1000309c:	00 00 e0 38 	li      r7,0
+    100030a0:	14 42 01 7d 	add     r8,r1,r8
+    100030a4:	14 52 46 7d 	add     r10,r6,r10
+    100030a8:	14 4a 21 7d 	add     r9,r1,r9
+    100030ac:	20 00 c8 fa 	std     r22,32(r8)
+    100030b0:	30 00 81 fb 	std     r28,48(r1)
+    100030b4:	10 00 ea fa 	std     r23,16(r10)
+    100030b8:	20 00 a1 fb 	std     r29,32(r1)
+    100030bc:	20 00 49 fb 	std     r26,32(r9)
+    100030c0:	28 00 e1 f8 	std     r7,40(r1)
+    100030c4:	88 00 61 38 	addi    r3,r1,136
+    100030c8:	88 00 01 fb 	std     r24,136(r1)
+    100030cc:	d5 e5 ff 4b 	bl      100016a0 <00000041.plt_call._ZNSt8ios_baseD2Ev@@GLIBCXX_3.4>
+    100030d0:	18 00 41 e8 	ld      r2,24(r1)
+    100030d4:	90 01 61 e8 	ld      r3,400(r1)
+    100030d8:	e8 ff 63 38 	addi    r3,r3,-24
+    100030dc:	00 f0 23 7c 	cmpd    r3,r30
+    100030e0:	0c 00 82 41 	beq     100030ec <read_cpus(char const*)+0x55c>
+    100030e4:	98 01 81 38 	addi    r4,r1,408
+    100030e8:	01 e6 ff 4b 	bl      100016e8 <std::string::_Rep::_M_dispose(std::allocator<char> const&) [clone .part.0]+0x8>
+    100030ec:	78 fb e3 7f 	mr      r3,r31
+    100030f0:	f1 e3 ff 4b 	bl      100014e0 <00000041.plt_call._Unwind_Resume@@GCC_3.0>
+    100030f4:	18 00 41 e8 	ld      r2,24(r1)
+    100030f8:	80 00 21 e9 	ld      r9,128(r1)
+    100030fc:	00 00 00 60 	nop
+    10003100:	58 80 c2 eb 	ld      r30,-32680(r2)
+    10003104:	78 1b 7f 7c 	mr      r31,r3
+    10003108:	e8 ff 69 38 	addi    r3,r9,-24
+    1000310c:	00 f0 23 7c 	cmpd    r3,r30
+    10003110:	6c ff 82 41 	beq     1000307c <read_cpus(char const*)+0x4ec>
+    10003114:	98 01 81 38 	addi    r4,r1,408
+    10003118:	d1 e5 ff 4b 	bl      100016e8 <std::string::_Rep::_M_dispose(std::allocator<char> const&) [clone .part.0]+0x8>
+    1000311c:	60 ff ff 4b 	b       1000307c <read_cpus(char const*)+0x4ec>
+    10003120:	fa ff 2a e9 	lwa     r9,-8(r10)
+    10003124:	ff ff 09 39 	addi    r8,r9,-1
+    10003128:	f8 ff 0a 91 	stw     r8,-8(r10)
+    1000312c:	3c ff ff 4b 	b       10003068 <read_cpus(char const*)+0x4d8>
+    10003130:	00 00 00 60 	nop
+    10003134:	58 80 c2 eb 	ld      r30,-32680(r2)
+    10003138:	78 1b 7f 7c 	mr      r31,r3
+    1000313c:	40 ff ff 4b 	b       1000307c <read_cpus(char const*)+0x4ec>
+    10003140:	e8 ff 3d e9 	ld      r9,-24(r29)
+    10003144:	00 00 40 39 	li      r10,0
+    10003148:	20 00 a1 fb 	std     r29,32(r1)
+    1000314c:	00 00 00 60 	nop
+    10003150:	58 80 c2 eb 	ld      r30,-32680(r2)
+    10003154:	78 1b 7f 7c 	mr      r31,r3
+    10003158:	14 4a 21 7d 	add     r9,r1,r9
+    1000315c:	20 00 49 fb 	std     r26,32(r9)
+    10003160:	28 00 41 f9 	std     r10,40(r1)
+    10003164:	60 ff ff 4b 	b       100030c4 <read_cpus(char const*)+0x534>
+    10003168:	00 00 00 60 	nop
+    1000316c:	58 80 c2 eb 	ld      r30,-32680(r2)
+    10003170:	78 1b 7f 7c 	mr      r31,r3
+    10003174:	50 ff ff 4b 	b       100030c4 <read_cpus(char const*)+0x534>
+    10003178:	90 01 21 e9 	ld      r9,400(r1)
+    1000317c:	78 1b 7f 7c 	mr      r31,r3
+    10003180:	e8 ff 69 38 	addi    r3,r9,-24
+    10003184:	00 f0 23 7c 	cmpd    r3,r30
+    10003188:	0c 00 82 41 	beq     10003194 <read_cpus(char const*)+0x604>
+    1000318c:	98 01 81 38 	addi    r4,r1,408
+    10003190:	59 e5 ff 4b 	bl      100016e8 <std::string::_Rep::_M_dispose(std::allocator<char> const&) [clone .part.0]+0x8>
+    10003194:	20 00 61 38 	addi    r3,r1,32
+    10003198:	09 e3 ff 4b 	bl      100014a0 <00000041.plt_call._ZNSt18basic_stringstreamIcSt11char_traitsIcESaIcEED1Ev@@GLIBCXX_3.4>
+    1000319c:	18 00 41 e8 	ld      r2,24(r1)
+    100031a0:	4c ff ff 4b 	b       100030ec <read_cpus(char const*)+0x55c>
+    100031a4:	00 00 00 00 	.long 0x0
+    100031a8:	00 09 00 01 	.long 0x1000900
+    100031ac:	80 0e 00 00 	.long 0xe80
+
+00000000100031b0 <measure(int, double*, double*, double*, long long, int, int, int, int&, double&, double&, double&, double&, double&)>:
+    100031b0:	03 10 40 3c 	lis     r2,4099
+    100031b4:	00 81 42 38 	addi    r2,r2,-32512
+    100031b8:	a6 02 08 7c 	mflr    r0
+    100031bc:	90 ff 41 fa 	std     r18,-112(r1)
+    100031c0:	98 ff 61 fa 	std     r19,-104(r1)
+    100031c4:	00 00 40 3a 	li      r18,0
+    100031c8:	a0 ff 81 fa 	std     r20,-96(r1)
+    100031cc:	a8 ff a1 fa 	std     r21,-88(r1)
+    100031d0:	b0 ff c1 fa 	std     r22,-80(r1)
+    100031d4:	b8 ff e1 fa 	std     r23,-72(r1)
+    100031d8:	fe ff e2 3e 	addis   r23,r2,-2
+    100031dc:	c0 ff 01 fb 	std     r24,-64(r1)
+    100031e0:	c8 ff 21 fb 	std     r25,-56(r1)
+    100031e4:	80 a1 f7 3a 	addi    r23,r23,-24192
+    100031e8:	78 33 d9 7c 	mr      r25,r6
+    100031ec:	d0 ff 41 fb 	std     r26,-48(r1)
+    100031f0:	d8 ff 61 fb 	std     r27,-40(r1)
+    100031f4:	78 2b ba 7c 	mr      r26,r5
+    100031f8:	78 23 9b 7c 	mr      r27,r4
+    100031fc:	10 00 01 f8 	std     r0,16(r1)
+    10003200:	e0 ff 81 fb 	std     r28,-32(r1)
+    10003204:	90 00 00 38 	li      r0,144
+    10003208:	78 4b 3c 7d 	mr      r28,r9
+    1000320c:	e8 ff a1 fb 	std     r29,-24(r1)
+    10003210:	f0 ff c1 fb 	std     r30,-16(r1)
+    10003214:	78 1b 7d 7c 	mr      r29,r3
+    10003218:	f8 ff e1 fb 	std     r31,-8(r1)
+    1000321c:	88 ff 21 fa 	std     r17,-120(r1)
+    10003220:	00 00 e0 3b 	li      r31,0
+    10003224:	d1 fe 21 f8 	stdu    r1,-304(r1)
+    10003228:	ce 01 c1 7f 	stvx    v30,r1,r0
+    1000322c:	a0 00 00 38 	li      r0,160
+    10003230:	50 00 a1 3a 	addi    r21,r1,80
+    10003234:	98 01 c1 eb 	ld      r30,408(r1)
+    10003238:	67 01 ca 7f 	mtvsrd  vs62,r10
+    1000323c:	a0 01 81 ea 	ld      r20,416(r1)
+    10003240:	b0 01 61 ea 	ld      r19,432(r1)
+    10003244:	88 00 01 3b 	addi    r24,r1,136
+    10003248:	ce 01 e1 7f 	stvx    v31,r1,r0
+    1000324c:	67 01 e7 7f 	mtvsrd  vs63,r7
+    10003250:	01 00 e0 38 	li      r7,1
+    10003254:	40 00 61 90 	stw     r3,64(r1)
+    10003258:	78 bb e3 7e 	mr      r3,r23
+    1000325c:	20 00 81 f8 	std     r4,32(r1)
+    10003260:	28 00 a1 f8 	std     r5,40(r1)
+    10003264:	20 00 81 38 	addi    r4,r1,32
+    10003268:	00 00 a0 38 	li      r5,0
+    1000326c:	30 00 c1 f8 	std     r6,48(r1)
+    10003270:	00 00 c0 38 	li      r6,0
+    10003274:	78 01 01 f9 	std     r8,376(r1)
+    10003278:	44 00 e1 90 	stw     r7,68(r1)
+    1000327c:	38 00 a1 fa 	std     r21,56(r1)
+    10003280:	99 ad e0 7f 	stxsdx  vs63,0,r21
+    10003284:	dd e2 ff 4b 	bl      10001560 <00000041.plt_call.GOMP_parallel@@GOMP_4.0>
+    10003288:	18 00 41 e8 	ld      r2,24(r1)
+    1000328c:	d0 64 8c f1 	xxlxor  vs12,vs12,vs12
+    10003290:	8c 03 00 10 	vspltisw v0,0
+    10003294:	00 00 20 39 	li      r9,0
+    10003298:	70 00 00 39 	li      r8,112
+    1000329c:	78 01 c1 82 	lwz     r22,376(r1)
+    100032a0:	50 00 40 39 	li      r10,80
+    100032a4:	ce 41 01 7c 	stvx    v0,r1,r8
+    100032a8:	90 60 00 fc 	fmr     f0,f12
+    100032ac:	80 00 21 f9 	std     r9,128(r1)
+    100032b0:	ce 51 01 7c 	stvx    v0,r1,r10
+    100032b4:	00 00 9e d9 	stfd    f12,0(r30)
+    100032b8:	60 00 21 f9 	std     r9,96(r1)
+    100032bc:	48 00 00 48 	b       10003304 <measure(int, double*, double*, double*, long long, int, int, int, int&, double&, double&, double&, double&, double&)+0x154>
+    100032c0:	08 00 24 39 	addi    r9,r4,8
+    100032c4:	00 00 04 d8 	stfd    f0,0(r4)
+    100032c8:	58 00 81 e8 	ld      r4,88(r1)
+    100032cc:	78 00 21 f9 	std     r9,120(r1)
+    100032d0:	60 00 21 e9 	ld      r9,96(r1)
+    100032d4:	00 48 24 7c 	cmpd    r4,r9
+    100032d8:	08 01 82 41 	beq     100033e0 <measure(int, double*, double*, double*, long long, int, int, int, int&, double&, double&, double&, double&, double&)+0x230>
+    100032dc:	88 00 01 c8 	lfd     f0,136(r1)
+    100032e0:	08 00 24 39 	addi    r9,r4,8
+    100032e4:	00 00 04 d8 	stfd    f0,0(r4)
+    100032e8:	58 00 21 f9 	std     r9,88(r1)
+    100032ec:	00 00 1e c8 	lfd     f0,0(r30)
+    100032f0:	88 00 81 c9 	lfd     f12,136(r1)
+    100032f4:	70 00 e1 eb 	ld      r31,112(r1)
+    100032f8:	78 00 41 ea 	ld      r18,120(r1)
+    100032fc:	2a 60 00 fc 	fadd    f0,f0,f12
+    10003300:	00 00 1e d8 	stfd    f0,0(r30)
+    10003304:	50 90 3f 7e 	subf    r17,r31,r18
+    10003308:	74 1e 29 7e 	sradi   r9,r17,3
+    1000330c:	00 e0 09 7c 	cmpw    r9,r28
+    10003310:	14 00 80 41 	blt     10003324 <measure(int, double*, double*, double*, long long, int, int, int, int&, double&, double&, double&, double&, double&)+0x174>
+    10003314:	fe ff 42 3d 	addis   r10,r2,-2
+    10003318:	78 c4 8a c9 	lfd     f12,-15240(r10)
+    1000331c:	00 60 00 fc 	fcmpu   cr0,f0,f12
+    10003320:	e0 00 80 40 	bge     10003400 <measure(int, double*, double*, double*, long long, int, int, int, int&, double&, double&, double&, double&, double&)+0x250>
+    10003324:	dd e1 ff 4b 	bl      10001500 <00000041.plt_call._ZNSt6chrono3_V212steady_clock3nowEv@@GLIBCXX_3.4.19>
+    10003328:	18 00 41 e8 	ld      r2,24(r1)
+    1000332c:	88 00 21 39 	addi    r9,r1,136
+    10003330:	20 00 81 38 	addi    r4,r1,32
+    10003334:	44 00 c1 92 	stw     r22,68(r1)
+    10003338:	30 00 21 fb 	std     r25,48(r1)
+    1000333c:	00 00 c0 38 	li      r6,0
+    10003340:	00 00 a0 38 	li      r5,0
+    10003344:	28 00 41 fb 	std     r26,40(r1)
+    10003348:	20 00 61 fb 	std     r27,32(r1)
+    1000334c:	78 1b 7f 7c 	mr      r31,r3
+    10003350:	78 bb e3 7e 	mr      r3,r23
+    10003354:	99 4d e0 7f 	stxsdx  vs63,0,r9
+    10003358:	40 00 a1 93 	stw     r29,64(r1)
+    1000335c:	38 00 01 fb 	std     r24,56(r1)
+    10003360:	01 e2 ff 4b 	bl      10001560 <00000041.plt_call.GOMP_parallel@@GOMP_4.0>
+    10003364:	18 00 41 e8 	ld      r2,24(r1)
+    10003368:	99 e1 ff 4b 	bl      10001500 <00000041.plt_call._ZNSt6chrono3_V212steady_clock3nowEv@@GLIBCXX_3.4.19>
+    1000336c:	18 00 41 e8 	ld      r2,24(r1)
+    10003370:	78 01 01 c8 	lfd     f0,376(r1)
+    10003374:	fe ff 22 3d 	addis   r9,r2,-2
+    10003378:	e2 f5 80 f1 	xscvsxddp vs12,vs62
+    1000337c:	e2 fd 20 f1 	xscvsxddp vs9,vs63
+    10003380:	78 00 81 e8 	ld      r4,120(r1)
+    10003384:	50 18 ff 7f 	subf    r31,r31,r3
+    10003388:	88 c4 69 c9 	lfd     f11,-15224(r9)
+    1000338c:	80 00 21 e9 	ld      r9,128(r1)
+    10003390:	9c 06 40 fd 	fcfid   f10,f0
+    10003394:	66 01 1f 7c 	mtvsrd  vs0,r31
+    10003398:	00 48 24 7c 	cmpd    r4,r9
+    1000339c:	72 02 8c fd 	fmul    f12,f12,f9
+    100033a0:	9c 06 00 fc 	fcfid   f0,f0
+    100033a4:	b2 02 8c fd 	fmul    f12,f12,f10
+    100033a8:	24 58 00 fc 	fdiv    f0,f0,f11
+    100033ac:	24 00 8c fd 	fdiv    f12,f12,f0
+    100033b0:	88 00 01 d8 	stfd    f0,136(r1)
+    100033b4:	24 58 0c fc 	fdiv    f0,f12,f11
+    100033b8:	20 00 01 d8 	stfd    f0,32(r1)
+    100033bc:	04 ff 82 40 	bne     100032c0 <measure(int, double*, double*, double*, long long, int, int, int, int&, double&, double&, double&, double&, double&)+0x110>
+    100033c0:	20 00 a1 38 	addi    r5,r1,32
+    100033c4:	70 00 61 38 	addi    r3,r1,112
+    100033c8:	01 06 00 48 	bl      100039c8 <void std::vector<double, std::allocator<double> >::_M_realloc_insert<double const&>(__gnu_cxx::__normal_iterator<double*, std::vector<double, std::allocator<double> > >, double const&)+0x8>
+    100033cc:	00 00 00 60 	nop
+    100033d0:	58 00 81 e8 	ld      r4,88(r1)
+    100033d4:	60 00 21 e9 	ld      r9,96(r1)
+    100033d8:	00 48 24 7c 	cmpd    r4,r9
+    100033dc:	00 ff 82 40 	bne     100032dc <measure(int, double*, double*, double*, long long, int, int, int, int&, double&, double&, double&, double&, double&)+0x12c>
+    100033e0:	78 c3 05 7f 	mr      r5,r24
+    100033e4:	78 ab a3 7e 	mr      r3,r21
+    100033e8:	e1 05 00 48 	bl      100039c8 <void std::vector<double, std::allocator<double> >::_M_realloc_insert<double const&>(__gnu_cxx::__normal_iterator<double*, std::vector<double, std::allocator<double> > >, double const&)+0x8>
+    100033ec:	00 00 00 60 	nop
+    100033f0:	fc fe ff 4b 	b       100032ec <measure(int, double*, double*, double*, long long, int, int, int, int&, double&, double&, double&, double&, double&)+0x13c>
+    100033f4:	00 00 00 60 	nop
+    100033f8:	00 00 00 60 	nop
+    100033fc:	00 00 42 60 	ori     r2,r2,0
+    10003400:	40 90 3f 7c 	cmpld   r31,r18
+    10003404:	e0 00 82 41 	beq     100034e4 <measure(int, double*, double*, double*, long long, int, int, int, int&, double&, double&, double&, double&, double&)+0x334>
+    10003408:	74 00 25 7d 	cntlzd  r5,r9
+    1000340c:	00 00 c0 38 	li      r6,0
+    10003410:	78 93 44 7e 	mr      r4,r18
+    10003414:	78 fb e3 7f 	mr      r3,r31
+    10003418:	3f 00 a5 20 	subfic  r5,r5,63
+    1000341c:	08 00 df 3b 	addi    r30,r31,8
+    10003420:	b4 07 a5 7c 	extsw   r5,r5
+    10003424:	a4 0f a5 78 	rldicr  r5,r5,1,62
+    10003428:	a1 0b 00 48 	bl      10003fc8 <void std::__introsort_loop<__gnu_cxx::__normal_iterator<double*, std::vector<double, std::allocator<double> > >, long, __gnu_cxx::__ops::_Iter_less_iter>(__gnu_cxx::__normal_iterator<double*, std::vector<double, std::allocator<double> > >, __gnu_cxx::__normal_iterator<double*, std::vector<double, std::allocator<double> > >, long, __gnu_cxx::__ops::_Iter_less_iter)+0x8>
+    1000342c:	00 00 00 60 	nop
+    10003430:	80 00 31 2c 	cmpdi   r17,128
+    10003434:	2c 03 81 40 	ble     10003760 <measure(int, double*, double*, double*, long long, int, int, int, int&, double&, double&, double&, double&, double&)+0x5b0>
+    10003438:	80 00 bf 3b 	addi    r29,r31,128
+    1000343c:	00 00 42 60 	ori     r2,r2,0
+    10003440:	99 f4 e0 7f 	lxsdx   vs63,0,r30
+    10003444:	00 00 1f c8 	lfd     f0,0(r31)
+    10003448:	1c 01 1f f0 	xscmpudp cr0,vs63,vs0
+    1000344c:	b4 03 80 40 	bge     10003800 <measure(int, double*, double*, double*, long long, int, int, int, int&, double&, double&, double&, double&, double&)+0x650>
+    10003450:	40 f8 3e 7c 	cmpld   r30,r31
+    10003454:	18 00 82 41 	beq     1000346c <measure(int, double*, double*, double*, long long, int, int, int, int&, double&, double&, double&, double&, double&)+0x2bc>
+    10003458:	50 f0 bf 7c 	subf    r5,r31,r30
+    1000345c:	78 fb e4 7f 	mr      r4,r31
+    10003460:	08 00 7f 38 	addi    r3,r31,8
+    10003464:	8d e1 ff 4b 	bl      100015f0 <00000041.plt_call.memmove@@GLIBC_2.17>
+    10003468:	18 00 41 e8 	ld      r2,24(r1)
+    1000346c:	99 fd e0 7f 	stxsdx  vs63,0,r31
+    10003470:	08 00 de 3b 	addi    r30,r30,8
+    10003474:	40 f0 3d 7c 	cmpld   r29,r30
+    10003478:	c8 ff 82 40 	bne     10003440 <measure(int, double*, double*, double*, long long, int, int, int, int&, double&, double&, double&, double&, double&)+0x290>
+    1000347c:	40 90 3d 7c 	cmpld   r29,r18
+    10003480:	64 00 82 41 	beq     100034e4 <measure(int, double*, double*, double*, long long, int, int, int, int&, double&, double&, double&, double&, double&)+0x334>
+    10003484:	00 00 00 60 	nop
+    10003488:	00 00 00 60 	nop
+    1000348c:	00 00 42 60 	ori     r2,r2,0
+    10003490:	00 00 9d c9 	lfd     f12,0(r29)
+    10003494:	f8 ff 1d c8 	lfd     f0,-8(r29)
+    10003498:	f8 ff 3d 39 	addi    r9,r29,-8
+    1000349c:	00 00 0c fc 	fcmpu   cr0,f12,f0
+    100034a0:	40 04 80 40 	bge     100038e0 <measure(int, double*, double*, double*, long long, int, int, int, int&, double&, double&, double&, double&, double&)+0x730>
+    100034a4:	1c 00 00 48 	b       100034c0 <measure(int, double*, double*, double*, long long, int, int, int, int&, double&, double&, double&, double&, double&)+0x310>
+    100034a8:	00 00 00 60 	nop
+    100034ac:	00 00 00 60 	nop
+    100034b0:	00 00 00 60 	nop
+    100034b4:	00 00 00 60 	nop
+    100034b8:	00 00 00 60 	nop
+    100034bc:	00 00 42 60 	ori     r2,r2,0
+    100034c0:	08 00 09 d8 	stfd    f0,8(r9)
+    100034c4:	78 4b 2a 7d 	mr      r10,r9
+    100034c8:	f8 ff 09 cc 	lfdu    f0,-8(r9)
+    100034cc:	00 00 0c fc 	fcmpu   cr0,f12,f0
+    100034d0:	f0 ff 80 41 	blt     100034c0 <measure(int, double*, double*, double*, long long, int, int, int, int&, double&, double&, double&, double&, double&)+0x310>
+    100034d4:	08 00 bd 3b 	addi    r29,r29,8
+    100034d8:	00 00 8a d9 	stfd    f12,0(r10)
+    100034dc:	40 90 3d 7c 	cmpld   r29,r18
+    100034e0:	b0 ff 82 40 	bne     10003490 <measure(int, double*, double*, double*, long long, int, int, int, int&, double&, double&, double&, double&, double&)+0x2e0>
+    100034e4:	50 00 e1 eb 	ld      r31,80(r1)
+    100034e8:	58 00 81 eb 	ld      r28,88(r1)
+    100034ec:	40 f8 3c 7c 	cmpld   r28,r31
+    100034f0:	50 e0 bf 7f 	subf    r29,r31,r28
+    100034f4:	74 1e aa 7f 	sradi   r10,r29,3
+    100034f8:	78 53 49 7d 	mr      r9,r10
+    100034fc:	f8 00 82 41 	beq     100035f4 <measure(int, double*, double*, double*, long long, int, int, int, int&, double&, double&, double&, double&, double&)+0x444>
+    10003500:	74 00 45 7d 	cntlzd  r5,r10
+    10003504:	00 00 c0 38 	li      r6,0
+    10003508:	78 e3 84 7f 	mr      r4,r28
+    1000350c:	78 fb e3 7f 	mr      r3,r31
+    10003510:	3f 00 a5 20 	subfic  r5,r5,63
+    10003514:	08 00 df 3b 	addi    r30,r31,8
+    10003518:	b4 07 a5 7c 	extsw   r5,r5
+    1000351c:	a4 0f a5 78 	rldicr  r5,r5,1,62
+    10003520:	a9 0a 00 48 	bl      10003fc8 <void std::__introsort_loop<__gnu_cxx::__normal_iterator<double*, std::vector<double, std::allocator<double> > >, long, __gnu_cxx::__ops::_Iter_less_iter>(__gnu_cxx::__normal_iterator<double*, std::vector<double, std::allocator<double> > >, __gnu_cxx::__normal_iterator<double*, std::vector<double, std::allocator<double> > >, long, __gnu_cxx::__ops::_Iter_less_iter)+0x8>
+    10003524:	00 00 00 60 	nop
+    10003528:	80 00 3d 2c 	cmpdi   r29,128
+    1000352c:	e8 01 81 40 	ble     10003714 <measure(int, double*, double*, double*, long long, int, int, int, int&, double&, double&, double&, double&, double&)+0x564>
+    10003530:	80 00 bf 3b 	addi    r29,r31,128
+    10003534:	00 00 00 60 	nop
+    10003538:	00 00 00 60 	nop
+    1000353c:	00 00 42 60 	ori     r2,r2,0
+    10003540:	99 f4 e0 7f 	lxsdx   vs63,0,r30
+    10003544:	00 00 1f c8 	lfd     f0,0(r31)
+    10003548:	1c 01 1f f0 	xscmpudp cr0,vs63,vs0
+    1000354c:	f4 02 80 40 	bge     10003840 <measure(int, double*, double*, double*, long long, int, int, int, int&, double&, double&, double&, double&, double&)+0x690>
+    10003550:	40 f0 3f 7c 	cmpld   r31,r30
+    10003554:	18 00 82 41 	beq     1000356c <measure(int, double*, double*, double*, long long, int, int, int, int&, double&, double&, double&, double&, double&)+0x3bc>
+    10003558:	50 f0 bf 7c 	subf    r5,r31,r30
+    1000355c:	78 fb e4 7f 	mr      r4,r31
+    10003560:	08 00 7f 38 	addi    r3,r31,8
+    10003564:	8d e0 ff 4b 	bl      100015f0 <00000041.plt_call.memmove@@GLIBC_2.17>
+    10003568:	18 00 41 e8 	ld      r2,24(r1)
+    1000356c:	99 fd e0 7f 	stxsdx  vs63,0,r31
+    10003570:	08 00 de 3b 	addi    r30,r30,8
+    10003574:	40 f0 3d 7c 	cmpld   r29,r30
+    10003578:	c8 ff 82 40 	bne     10003540 <measure(int, double*, double*, double*, long long, int, int, int, int&, double&, double&, double&, double&, double&)+0x390>
+    1000357c:	40 e8 3c 7c 	cmpld   r28,r29
+    10003580:	64 00 82 41 	beq     100035e4 <measure(int, double*, double*, double*, long long, int, int, int, int&, double&, double&, double&, double&, double&)+0x434>
+    10003584:	00 00 00 60 	nop
+    10003588:	00 00 00 60 	nop
+    1000358c:	00 00 42 60 	ori     r2,r2,0
+    10003590:	00 00 9d c9 	lfd     f12,0(r29)
+    10003594:	f8 ff 1d c8 	lfd     f0,-8(r29)
+    10003598:	f8 ff 3d 39 	addi    r9,r29,-8
+    1000359c:	00 60 00 fc 	fcmpu   cr0,f0,f12
+    100035a0:	20 03 81 40 	ble     100038c0 <measure(int, double*, double*, double*, long long, int, int, int, int&, double&, double&, double&, double&, double&)+0x710>
+    100035a4:	1c 00 00 48 	b       100035c0 <measure(int, double*, double*, double*, long long, int, int, int, int&, double&, double&, double&, double&, double&)+0x410>
+    100035a8:	00 00 00 60 	nop
+    100035ac:	00 00 00 60 	nop
+    100035b0:	00 00 00 60 	nop
+    100035b4:	00 00 00 60 	nop
+    100035b8:	00 00 00 60 	nop
+    100035bc:	00 00 42 60 	ori     r2,r2,0
+    100035c0:	08 00 09 d8 	stfd    f0,8(r9)
+    100035c4:	78 4b 2a 7d 	mr      r10,r9
+    100035c8:	f8 ff 09 cc 	lfdu    f0,-8(r9)
+    100035cc:	00 00 0c fc 	fcmpu   cr0,f12,f0
+    100035d0:	f0 ff 80 41 	blt     100035c0 <measure(int, double*, double*, double*, long long, int, int, int, int&, double&, double&, double&, double&, double&)+0x410>
+    100035d4:	08 00 bd 3b 	addi    r29,r29,8
+    100035d8:	00 00 8a d9 	stfd    f12,0(r10)
+    100035dc:	40 e8 3c 7c 	cmpld   r28,r29
+    100035e0:	b0 ff 82 40 	bne     10003590 <measure(int, double*, double*, double*, long long, int, int, int, int&, double&, double&, double&, double&, double&)+0x3e0>
+    100035e4:	50 00 e1 eb 	ld      r31,80(r1)
+    100035e8:	58 00 21 e9 	ld      r9,88(r1)
+    100035ec:	50 48 3f 7d 	subf    r9,r31,r9
+    100035f0:	74 1e 29 7d 	sradi   r9,r9,3
+    100035f4:	70 00 01 e9 	ld      r8,112(r1)
+    100035f8:	78 00 e1 e8 	ld      r7,120(r1)
+    100035fc:	24 17 26 79 	rldicr  r6,r9,2,60
+    10003600:	42 f8 2a 79 	rldicl  r10,r9,63,1
+    10003604:	90 01 81 e8 	ld      r4,400(r1)
+    10003608:	50 38 28 7d 	subf    r9,r8,r7
+    1000360c:	74 1e 29 7d 	sradi   r9,r9,3
+    10003610:	24 17 25 79 	rldicr  r5,r9,2,60
+    10003614:	00 00 24 91 	stw     r9,0(r4)
+    10003618:	ae 2c 08 7c 	lfdx    f0,r8,r5
+    1000361c:	01 00 25 71 	andi.   r5,r9,1
+    10003620:	42 f8 29 79 	rldicl  r9,r9,63,1
+    10003624:	00 00 13 d8 	stfd    f0,0(r19)
+    10003628:	ae 34 1f 7c 	lfdx    f0,r31,r6
+    1000362c:	00 00 14 d8 	stfd    f0,0(r20)
+    10003630:	44 00 82 40 	bne     10003674 <measure(int, double*, double*, double*, long long, int, int, int, int&, double&, double&, double&, double&, double&)+0x4c4>
+    10003634:	ff ff 29 39 	addi    r9,r9,-1
+    10003638:	00 00 13 c8 	lfd     f0,0(r19)
+    1000363c:	fe ff c2 3c 	addis   r6,r2,-2
+    10003640:	24 1f 29 79 	rldicr  r9,r9,3,60
+    10003644:	ff ff 4a 39 	addi    r10,r10,-1
+    10003648:	90 c4 66 c9 	lfd     f11,-15216(r6)
+    1000364c:	24 1f 4a 79 	rldicr  r10,r10,3,60
+    10003650:	ae 4c 88 7d 	lfdx    f12,r8,r9
+    10003654:	2a 00 8c fd 	fadd    f12,f12,f0
+    10003658:	f2 02 8c fd 	fmul    f12,f12,f11
+    1000365c:	00 00 93 d9 	stfd    f12,0(r19)
+    10003660:	ae 54 1f 7c 	lfdx    f0,r31,r10
+    10003664:	00 00 94 c9 	lfd     f12,0(r20)
+    10003668:	2a 60 00 fc 	fadd    f0,f0,f12
+    1000366c:	f2 02 00 fc 	fmul    f0,f0,f11
+    10003670:	00 00 14 d8 	stfd    f0,0(r20)
+    10003674:	f8 ff 07 c8 	lfd     f0,-8(r7)
+    10003678:	b8 01 21 e9 	ld      r9,440(r1)
+    1000367c:	78 fb e3 7f 	mr      r3,r31
+    10003680:	00 00 09 d8 	stfd    f0,0(r9)
+    10003684:	a8 01 21 e9 	ld      r9,424(r1)
+    10003688:	00 00 1f c8 	lfd     f0,0(r31)
+    1000368c:	00 00 09 d8 	stfd    f0,0(r9)
+    10003690:	91 de ff 4b 	bl      10001520 <00000041.plt_call._ZdlPv@@GLIBCXX_3.4>
+    10003694:	18 00 41 e8 	ld      r2,24(r1)
+    10003698:	70 00 61 e8 	ld      r3,112(r1)
+    1000369c:	00 00 23 2c 	cmpdi   r3,0
+    100036a0:	0c 00 82 41 	beq     100036ac <measure(int, double*, double*, double*, long long, int, int, int, int&, double&, double&, double&, double&, double&)+0x4fc>
+    100036a4:	7d de ff 4b 	bl      10001520 <00000041.plt_call._ZdlPv@@GLIBCXX_3.4>
+    100036a8:	18 00 41 e8 	ld      r2,24(r1)
+    100036ac:	60 ff 00 38 	li      r0,-160
+    100036b0:	30 01 21 38 	addi    r1,r1,304
+    100036b4:	ce 00 c1 7f 	lvx     v30,r1,r0
+    100036b8:	70 ff 00 38 	li      r0,-144
+    100036bc:	88 ff 21 ea 	ld      r17,-120(r1)
+    100036c0:	90 ff 41 ea 	ld      r18,-112(r1)
+    100036c4:	98 ff 61 ea 	ld      r19,-104(r1)
+    100036c8:	a0 ff 81 ea 	ld      r20,-96(r1)
+    100036cc:	a8 ff a1 ea 	ld      r21,-88(r1)
+    100036d0:	b0 ff c1 ea 	ld      r22,-80(r1)
+    100036d4:	b8 ff e1 ea 	ld      r23,-72(r1)
+    100036d8:	ce 00 e1 7f 	lvx     v31,r1,r0
+    100036dc:	10 00 01 e8 	ld      r0,16(r1)
+    100036e0:	c0 ff 01 eb 	ld      r24,-64(r1)
+    100036e4:	c8 ff 21 eb 	ld      r25,-56(r1)
+    100036e8:	d0 ff 41 eb 	ld      r26,-48(r1)
+    100036ec:	d8 ff 61 eb 	ld      r27,-40(r1)
+    100036f0:	e0 ff 81 eb 	ld      r28,-32(r1)
+    100036f4:	e8 ff a1 eb 	ld      r29,-24(r1)
+    100036f8:	f0 ff c1 eb 	ld      r30,-16(r1)
+    100036fc:	f8 ff e1 eb 	ld      r31,-8(r1)
+    10003700:	a6 03 08 7c 	mtlr    r0
+    10003704:	20 00 80 4e 	blr
+    10003708:	78 f3 ca 7f 	mr      r10,r30
+    1000370c:	99 55 e0 7f 	stxsdx  vs63,0,r10
+    10003710:	08 00 de 3b 	addi    r30,r30,8
+    10003714:	40 f0 3c 7c 	cmpld   r28,r30
+    10003718:	cc fe 82 41 	beq     100035e4 <measure(int, double*, double*, double*, long long, int, int, int, int&, double&, double&, double&, double&, double&)+0x434>
+    1000371c:	99 f4 e0 7f 	lxsdx   vs63,0,r30
+    10003720:	00 00 1f c8 	lfd     f0,0(r31)
+    10003724:	1c 01 1f f0 	xscmpudp cr0,vs63,vs0
+    10003728:	58 01 80 40 	bge     10003880 <measure(int, double*, double*, double*, long long, int, int, int, int&, double&, double&, double&, double&, double&)+0x6d0>
+    1000372c:	40 f0 3f 7c 	cmpld   r31,r30
+    10003730:	18 00 82 41 	beq     10003748 <measure(int, double*, double*, double*, long long, int, int, int, int&, double&, double&, double&, double&, double&)+0x598>
+    10003734:	50 f0 bf 7c 	subf    r5,r31,r30
+    10003738:	78 fb e4 7f 	mr      r4,r31
+    1000373c:	08 00 7f 38 	addi    r3,r31,8
+    10003740:	b1 de ff 4b 	bl      100015f0 <00000041.plt_call.memmove@@GLIBC_2.17>
+    10003744:	18 00 41 e8 	ld      r2,24(r1)
+    10003748:	99 fd e0 7f 	stxsdx  vs63,0,r31
+    1000374c:	08 00 de 3b 	addi    r30,r30,8
+    10003750:	c4 ff ff 4b 	b       10003714 <measure(int, double*, double*, double*, long long, int, int, int, int&, double&, double&, double&, double&, double&)+0x564>
+    10003754:	00 00 00 60 	nop
+    10003758:	00 00 00 60 	nop
+    1000375c:	00 00 42 60 	ori     r2,r2,0
+    10003760:	40 f0 32 7c 	cmpld   r18,r30
+    10003764:	80 fd 82 41 	beq     100034e4 <measure(int, double*, double*, double*, long long, int, int, int, int&, double&, double&, double&, double&, double&)+0x334>
+    10003768:	99 f4 e0 7f 	lxsdx   vs63,0,r30
+    1000376c:	00 00 1f c8 	lfd     f0,0(r31)
+    10003770:	1c 01 1f f0 	xscmpudp cr0,vs63,vs0
+    10003774:	48 00 80 40 	bge     100037bc <measure(int, double*, double*, double*, long long, int, int, int, int&, double&, double&, double&, double&, double&)+0x60c>
+    10003778:	00 00 00 60 	nop
+    1000377c:	00 00 42 60 	ori     r2,r2,0
+    10003780:	40 f8 3e 7c 	cmpld   r30,r31
+    10003784:	18 00 82 41 	beq     1000379c <measure(int, double*, double*, double*, long long, int, int, int, int&, double&, double&, double&, double&, double&)+0x5ec>
+    10003788:	50 f0 bf 7c 	subf    r5,r31,r30
+    1000378c:	78 fb e4 7f 	mr      r4,r31
+    10003790:	08 00 7f 38 	addi    r3,r31,8
+    10003794:	5d de ff 4b 	bl      100015f0 <00000041.plt_call.memmove@@GLIBC_2.17>
+    10003798:	18 00 41 e8 	ld      r2,24(r1)
+    1000379c:	99 fd e0 7f 	stxsdx  vs63,0,r31
+    100037a0:	08 00 de 3b 	addi    r30,r30,8
+    100037a4:	40 90 3e 7c 	cmpld   r30,r18
+    100037a8:	3c fd 82 41 	beq     100034e4 <measure(int, double*, double*, double*, long long, int, int, int, int&, double&, double&, double&, double&, double&)+0x334>
+    100037ac:	99 f4 e0 7f 	lxsdx   vs63,0,r30
+    100037b0:	00 00 1f c8 	lfd     f0,0(r31)
+    100037b4:	1c 01 1f f0 	xscmpudp cr0,vs63,vs0
+    100037b8:	c8 ff 80 41 	blt     10003780 <measure(int, double*, double*, double*, long long, int, int, int, int&, double&, double&, double&, double&, double&)+0x5d0>
+    100037bc:	f8 ff 1e c8 	lfd     f0,-8(r30)
+    100037c0:	f8 ff 3e 39 	addi    r9,r30,-8
+    100037c4:	1a f9 00 f0 	xscmpudp cr0,vs0,vs63
+    100037c8:	48 01 81 40 	ble     10003910 <measure(int, double*, double*, double*, long long, int, int, int, int&, double&, double&, double&, double&, double&)+0x760>
+    100037cc:	14 00 00 48 	b       100037e0 <measure(int, double*, double*, double*, long long, int, int, int, int&, double&, double&, double&, double&, double&)+0x630>
+    100037d0:	00 00 00 60 	nop
+    100037d4:	00 00 00 60 	nop
+    100037d8:	00 00 00 60 	nop
+    100037dc:	00 00 42 60 	ori     r2,r2,0
+    100037e0:	08 00 09 d8 	stfd    f0,8(r9)
+    100037e4:	78 4b 2a 7d 	mr      r10,r9
+    100037e8:	f8 ff 09 cc 	lfdu    f0,-8(r9)
+    100037ec:	1c 01 1f f0 	xscmpudp cr0,vs63,vs0
+    100037f0:	f0 ff 80 41 	blt     100037e0 <measure(int, double*, double*, double*, long long, int, int, int, int&, double&, double&, double&, double&, double&)+0x630>
+    100037f4:	99 55 e0 7f 	stxsdx  vs63,0,r10
+    100037f8:	a8 ff ff 4b 	b       100037a0 <measure(int, double*, double*, double*, long long, int, int, int, int&, double&, double&, double&, double&, double&)+0x5f0>
+    100037fc:	00 00 42 60 	ori     r2,r2,0
+    10003800:	f8 ff 1e c8 	lfd     f0,-8(r30)
+    10003804:	f8 ff 3e 39 	addi    r9,r30,-8
+    10003808:	1c 01 1f f0 	xscmpudp cr0,vs63,vs0
+    1000380c:	ec 00 80 40 	bge     100038f8 <measure(int, double*, double*, double*, long long, int, int, int, int&, double&, double&, double&, double&, double&)+0x748>
+    10003810:	00 00 00 60 	nop
+    10003814:	00 00 00 60 	nop
+    10003818:	00 00 00 60 	nop
+    1000381c:	00 00 42 60 	ori     r2,r2,0
+    10003820:	08 00 09 d8 	stfd    f0,8(r9)
+    10003824:	78 4b 2a 7d 	mr      r10,r9
+    10003828:	f8 ff 09 cc 	lfdu    f0,-8(r9)
+    1000382c:	1c 01 1f f0 	xscmpudp cr0,vs63,vs0
+    10003830:	f0 ff 80 41 	blt     10003820 <measure(int, double*, double*, double*, long long, int, int, int, int&, double&, double&, double&, double&, double&)+0x670>
+    10003834:	99 55 e0 7f 	stxsdx  vs63,0,r10
+    10003838:	38 fc ff 4b 	b       10003470 <measure(int, double*, double*, double*, long long, int, int, int, int&, double&, double&, double&, double&, double&)+0x2c0>
+    1000383c:	00 00 42 60 	ori     r2,r2,0
+    10003840:	f8 ff 1e c8 	lfd     f0,-8(r30)
+    10003844:	f8 ff 3e 39 	addi    r9,r30,-8
+    10003848:	1c 01 1f f0 	xscmpudp cr0,vs63,vs0
+    1000384c:	b8 00 80 40 	bge     10003904 <measure(int, double*, double*, double*, long long, int, int, int, int&, double&, double&, double&, double&, double&)+0x754>
+    10003850:	00 00 00 60 	nop
+    10003854:	00 00 00 60 	nop
+    10003858:	00 00 00 60 	nop
+    1000385c:	00 00 42 60 	ori     r2,r2,0
+    10003860:	08 00 09 d8 	stfd    f0,8(r9)
+    10003864:	78 4b 2a 7d 	mr      r10,r9
+    10003868:	f8 ff 09 cc 	lfdu    f0,-8(r9)
+    1000386c:	1c 01 1f f0 	xscmpudp cr0,vs63,vs0
+    10003870:	f0 ff 80 41 	blt     10003860 <measure(int, double*, double*, double*, long long, int, int, int, int&, double&, double&, double&, double&, double&)+0x6b0>
+    10003874:	99 55 e0 7f 	stxsdx  vs63,0,r10
+    10003878:	f8 fc ff 4b 	b       10003570 <measure(int, double*, double*, double*, long long, int, int, int, int&, double&, double&, double&, double&, double&)+0x3c0>
+    1000387c:	00 00 42 60 	ori     r2,r2,0
+    10003880:	f8 ff 1e c8 	lfd     f0,-8(r30)
+    10003884:	f8 ff 3e 39 	addi    r9,r30,-8
+    10003888:	1c 01 1f f0 	xscmpudp cr0,vs63,vs0
+    1000388c:	7c fe 80 40 	bge     10003708 <measure(int, double*, double*, double*, long long, int, int, int, int&, double&, double&, double&, double&, double&)+0x558>
+    10003890:	00 00 00 60 	nop
+    10003894:	00 00 00 60 	nop
+    10003898:	00 00 00 60 	nop
+    1000389c:	00 00 42 60 	ori     r2,r2,0
+    100038a0:	08 00 09 d8 	stfd    f0,8(r9)
+    100038a4:	78 4b 2a 7d 	mr      r10,r9
+    100038a8:	f8 ff 09 cc 	lfdu    f0,-8(r9)
+    100038ac:	1c 01 1f f0 	xscmpudp cr0,vs63,vs0
+    100038b0:	f0 ff 80 41 	blt     100038a0 <measure(int, double*, double*, double*, long long, int, int, int, int&, double&, double&, double&, double&, double&)+0x6f0>
+    100038b4:	99 55 e0 7f 	stxsdx  vs63,0,r10
+    100038b8:	58 fe ff 4b 	b       10003710 <measure(int, double*, double*, double*, long long, int, int, int, int&, double&, double&, double&, double&, double&)+0x560>
+    100038bc:	00 00 42 60 	ori     r2,r2,0
+    100038c0:	78 eb aa 7f 	mr      r10,r29
+    100038c4:	08 00 bd 3b 	addi    r29,r29,8
+    100038c8:	40 e8 3c 7c 	cmpld   r28,r29
+    100038cc:	00 00 8a d9 	stfd    f12,0(r10)
+    100038d0:	c0 fc 82 40 	bne     10003590 <measure(int, double*, double*, double*, long long, int, int, int, int&, double&, double&, double&, double&, double&)+0x3e0>
+    100038d4:	10 fd ff 4b 	b       100035e4 <measure(int, double*, double*, double*, long long, int, int, int, int&, double&, double&, double&, double&, double&)+0x434>
+    100038d8:	00 00 00 60 	nop
+    100038dc:	00 00 42 60 	ori     r2,r2,0
+    100038e0:	78 eb aa 7f 	mr      r10,r29
+    100038e4:	08 00 bd 3b 	addi    r29,r29,8
+    100038e8:	40 90 3d 7c 	cmpld   r29,r18
+    100038ec:	00 00 8a d9 	stfd    f12,0(r10)
+    100038f0:	a0 fb 82 40 	bne     10003490 <measure(int, double*, double*, double*, long long, int, int, int, int&, double&, double&, double&, double&, double&)+0x2e0>
+    100038f4:	f0 fb ff 4b 	b       100034e4 <measure(int, double*, double*, double*, long long, int, int, int, int&, double&, double&, double&, double&, double&)+0x334>
+    100038f8:	78 f3 ca 7f 	mr      r10,r30
+    100038fc:	99 55 e0 7f 	stxsdx  vs63,0,r10
+    10003900:	70 fb ff 4b 	b       10003470 <measure(int, double*, double*, double*, long long, int, int, int, int&, double&, double&, double&, double&, double&)+0x2c0>
+    10003904:	78 f3 ca 7f 	mr      r10,r30
+    10003908:	99 55 e0 7f 	stxsdx  vs63,0,r10
+    1000390c:	64 fc ff 4b 	b       10003570 <measure(int, double*, double*, double*, long long, int, int, int, int&, double&, double&, double&, double&, double&)+0x3c0>
+    10003910:	78 f3 ca 7f 	mr      r10,r30
+    10003914:	99 55 e0 7f 	stxsdx  vs63,0,r10
+    10003918:	88 fe ff 4b 	b       100037a0 <measure(int, double*, double*, double*, long long, int, int, int, int&, double&, double&, double&, double&, double&)+0x5f0>
+    1000391c:	50 00 21 e9 	ld      r9,80(r1)
+    10003920:	78 1b 7f 7c 	mr      r31,r3
+    10003924:	00 00 29 2c 	cmpdi   r9,0
+    10003928:	10 00 82 41 	beq     10003938 <measure(int, double*, double*, double*, long long, int, int, int, int&, double&, double&, double&, double&, double&)+0x788>
+    1000392c:	78 4b 23 7d 	mr      r3,r9
+    10003930:	f1 db ff 4b 	bl      10001520 <00000041.plt_call._ZdlPv@@GLIBCXX_3.4>
+    10003934:	18 00 41 e8 	ld      r2,24(r1)
+    10003938:	70 00 61 e8 	ld      r3,112(r1)
+    1000393c:	00 00 23 2c 	cmpdi   r3,0
+    10003940:	0c 00 82 41 	beq     1000394c <measure(int, double*, double*, double*, long long, int, int, int, int&, double&, double&, double&, double&, double&)+0x79c>
+    10003944:	dd db ff 4b 	bl      10001520 <00000041.plt_call._ZdlPv@@GLIBCXX_3.4>
+    10003948:	18 00 41 e8 	ld      r2,24(r1)
+    1000394c:	78 fb e3 7f 	mr      r3,r31
+    10003950:	91 db ff 4b 	bl      100014e0 <00000041.plt_call._Unwind_Resume@@GCC_3.0>
+    10003954:	18 00 41 e8 	ld      r2,24(r1)
+    10003958:	00 00 00 00 	.long 0x0
+    1000395c:	00 09 00 01 	.long 0x1000900
+    10003960:	80 0f 00 00 	.long 0xf80
+    10003964:	00 00 00 60 	nop
+    10003968:	00 00 00 60 	nop
+    1000396c:	00 00 00 60 	nop
+
+0000000010003970 <std::vector<int, std::allocator<int> >::~vector()>:
+    10003970:	03 10 40 3c 	lis     r2,4099
+    10003974:	00 81 42 38 	addi    r2,r2,-32512
+    10003978:	00 00 63 e8 	ld      r3,0(r3)
+    1000397c:	00 00 23 2c 	cmpdi   r3,0
+    10003980:	20 00 82 4d 	beqlr   
+    10003984:	a6 02 08 7c 	mflr    r0
+    10003988:	10 00 01 f8 	std     r0,16(r1)
+    1000398c:	e1 ff 21 f8 	stdu    r1,-32(r1)
+    10003990:	91 db ff 4b 	bl      10001520 <00000041.plt_call._ZdlPv@@GLIBCXX_3.4>
+    10003994:	18 00 41 e8 	ld      r2,24(r1)
+    10003998:	20 00 21 38 	addi    r1,r1,32
+    1000399c:	10 00 01 e8 	ld      r0,16(r1)
+    100039a0:	a6 03 08 7c 	mtlr    r0
+    100039a4:	20 00 80 4e 	blr
+    100039a8:	00 00 00 00 	.long 0x0
+    100039ac:	00 09 00 01 	.long 0x1000900
+    100039b0:	80 00 00 00 	.long 0x80
+    100039b4:	00 00 00 60 	nop
+    100039b8:	00 00 00 60 	nop
+    100039bc:	00 00 00 60 	nop
+
+00000000100039c0 <void std::vector<double, std::allocator<double> >::_M_realloc_insert<double const&>(__gnu_cxx::__normal_iterator<double*, std::vector<double, std::allocator<double> > >, double const&)>:
+    100039c0:	03 10 40 3c 	lis     r2,4099
+    100039c4:	00 81 42 38 	addi    r2,r2,-32512
+    100039c8:	a6 02 08 7c 	mflr    r0
+    100039cc:	c0 ff 01 fb 	std     r24,-64(r1)
+    100039d0:	e8 ff a1 fb 	std     r29,-24(r1)
+    100039d4:	ff ff 00 39 	li      r8,-1
+    100039d8:	00 01 08 79 	clrldi  r8,r8,4
+    100039dc:	b8 ff e1 fa 	std     r23,-72(r1)
+    100039e0:	c8 ff 21 fb 	std     r25,-56(r1)
+    100039e4:	d0 ff 41 fb 	std     r26,-48(r1)
+    100039e8:	d8 ff 61 fb 	std     r27,-40(r1)
+    100039ec:	e0 ff 81 fb 	std     r28,-32(r1)
+    100039f0:	f0 ff c1 fb 	std     r30,-16(r1)
+    100039f4:	f8 ff e1 fb 	std     r31,-8(r1)
+    100039f8:	10 00 01 f8 	std     r0,16(r1)
+    100039fc:	91 ff 21 f8 	stdu    r1,-112(r1)
+    10003a00:	00 00 03 eb 	ld      r24,0(r3)
+    10003a04:	08 00 a3 eb 	ld      r29,8(r3)
+    10003a08:	50 e8 38 7d 	subf    r9,r24,r29
+    10003a0c:	74 1e 29 7d 	sradi   r9,r9,3
+    10003a10:	00 40 29 7c 	cmpd    r9,r8
+    10003a14:	94 01 82 41 	beq     10003ba8 <void std::vector<double, std::allocator<double> >::_M_realloc_insert<double const&>(__gnu_cxx::__normal_iterator<double*, std::vector<double, std::allocator<double> > >, double const&)+0x1e8>
+    10003a18:	00 00 29 2c 	cmpdi   r9,0
+    10003a1c:	78 1b 7f 7c 	mr      r31,r3
+    10003a20:	78 23 9a 7c 	mr      r26,r4
+    10003a24:	78 2b bc 7c 	mr      r28,r5
+    10003a28:	50 20 38 7f 	subf    r25,r24,r4
+    10003a2c:	74 01 82 41 	beq     10003ba0 <void std::vector<double, std::allocator<double> >::_M_realloc_insert<double const&>(__gnu_cxx::__normal_iterator<double*, std::vector<double, std::allocator<double> > >, double const&)+0x1e0>
+    10003a30:	a4 0f 2a 79 	rldicr  r10,r9,1,62
+    10003a34:	40 50 29 7c 	cmpld   r9,r10
+    10003a38:	a8 00 81 40 	ble     10003ae0 <void std::vector<double, std::allocator<double> >::_M_realloc_insert<double const&>(__gnu_cxx::__normal_iterator<double*, std::vector<double, std::allocator<double> > >, double const&)+0x120>
+    10003a3c:	ff 7f 60 3f 	lis     r27,32767
+    10003a40:	ff ff 7b 63 	ori     r27,r27,65535
+    10003a44:	c6 07 7b 7b 	rldicr  r27,r27,32,31
+    10003a48:	ff ff 7b 67 	oris    r27,r27,65535
+    10003a4c:	f8 ff 7b 63 	ori     r27,r27,65528
+    10003a50:	78 db 63 7f 	mr      r3,r27
+    10003a54:	50 e8 ba 7f 	subf    r29,r26,r29
+    10003a58:	99 da ff 4b 	bl      100014f0 <00000041.plt_call._Znwm@@GLIBCXX_3.4>
+    10003a5c:	18 00 41 e8 	ld      r2,24(r1)
+    10003a60:	00 00 1c c8 	lfd     f0,0(r28)
+    10003a64:	00 00 39 2c 	cmpdi   r25,0
+    10003a68:	08 00 99 3b 	addi    r28,r25,8
+    10003a6c:	78 1b 7e 7c 	mr      r30,r3
+    10003a70:	14 da 63 7f 	add     r27,r3,r27
+    10003a74:	14 e2 9e 7f 	add     r28,r30,r28
+    10003a78:	14 ea fc 7e 	add     r23,r28,r29
+    10003a7c:	ae cd 1e 7c 	stfdx   f0,r30,r25
+    10003a80:	90 00 81 41 	bgt     10003b10 <void std::vector<double, std::allocator<double> >::_M_realloc_insert<double const&>(__gnu_cxx::__normal_iterator<double*, std::vector<double, std::allocator<double> > >, double const&)+0x150>
+    10003a84:	00 00 3d 2c 	cmpdi   r29,0
+    10003a88:	f8 00 81 41 	bgt     10003b80 <void std::vector<double, std::allocator<double> >::_M_realloc_insert<double const&>(__gnu_cxx::__normal_iterator<double*, std::vector<double, std::allocator<double> > >, double const&)+0x1c0>
+    10003a8c:	00 00 38 2c 	cmpdi   r24,0
+    10003a90:	9c 00 82 40 	bne     10003b2c <void std::vector<double, std::allocator<double> >::_M_realloc_insert<double const&>(__gnu_cxx::__normal_iterator<double*, std::vector<double, std::allocator<double> > >, double const&)+0x16c>
+    10003a94:	70 00 21 38 	addi    r1,r1,112
+    10003a98:	00 00 df fb 	std     r30,0(r31)
+    10003a9c:	08 00 ff fa 	std     r23,8(r31)
+    10003aa0:	10 00 7f fb 	std     r27,16(r31)
+    10003aa4:	10 00 01 e8 	ld      r0,16(r1)
+    10003aa8:	b8 ff e1 ea 	ld      r23,-72(r1)
+    10003aac:	c0 ff 01 eb 	ld      r24,-64(r1)
+    10003ab0:	c8 ff 21 eb 	ld      r25,-56(r1)
+    10003ab4:	d0 ff 41 eb 	ld      r26,-48(r1)
+    10003ab8:	d8 ff 61 eb 	ld      r27,-40(r1)
+    10003abc:	e0 ff 81 eb 	ld      r28,-32(r1)
+    10003ac0:	e8 ff a1 eb 	ld      r29,-24(r1)
+    10003ac4:	f0 ff c1 eb 	ld      r30,-16(r1)
+    10003ac8:	f8 ff e1 eb 	ld      r31,-8(r1)
+    10003acc:	a6 03 08 7c 	mtlr    r0
+    10003ad0:	20 00 80 4e 	blr
+    10003ad4:	00 00 00 60 	nop
+    10003ad8:	00 00 00 60 	nop
+    10003adc:	00 00 42 60 	ori     r2,r2,0
+    10003ae0:	00 00 2a 2c 	cmpdi   r10,0
+    10003ae4:	d4 00 82 40 	bne     10003bb8 <void std::vector<double, std::allocator<double> >::_M_realloc_insert<double const&>(__gnu_cxx::__normal_iterator<double*, std::vector<double, std::allocator<double> > >, double const&)+0x1f8>
+    10003ae8:	00 00 1c c8 	lfd     f0,0(r28)
+    10003aec:	00 00 39 2c 	cmpdi   r25,0
+    10003af0:	00 00 c0 3b 	li      r30,0
+    10003af4:	08 00 99 3b 	addi    r28,r25,8
+    10003af8:	50 e8 ba 7f 	subf    r29,r26,r29
+    10003afc:	14 e2 9e 7f 	add     r28,r30,r28
+    10003b00:	00 00 60 3b 	li      r27,0
+    10003b04:	14 ea fc 7e 	add     r23,r28,r29
+    10003b08:	ae cd 1e 7c 	stfdx   f0,r30,r25
+    10003b0c:	78 ff 81 40 	ble     10003a84 <void std::vector<double, std::allocator<double> >::_M_realloc_insert<double const&>(__gnu_cxx::__normal_iterator<double*, std::vector<double, std::allocator<double> > >, double const&)+0xc4>
+    10003b10:	78 cb 25 7f 	mr      r5,r25
+    10003b14:	78 c3 04 7f 	mr      r4,r24
+    10003b18:	78 f3 c3 7f 	mr      r3,r30
+    10003b1c:	d5 da ff 4b 	bl      100015f0 <00000041.plt_call.memmove@@GLIBC_2.17>
+    10003b20:	18 00 41 e8 	ld      r2,24(r1)
+    10003b24:	00 00 3d 2c 	cmpdi   r29,0
+    10003b28:	58 00 81 41 	bgt     10003b80 <void std::vector<double, std::allocator<double> >::_M_realloc_insert<double const&>(__gnu_cxx::__normal_iterator<double*, std::vector<double, std::allocator<double> > >, double const&)+0x1c0>
+    10003b2c:	78 c3 03 7f 	mr      r3,r24
+    10003b30:	f1 d9 ff 4b 	bl      10001520 <00000041.plt_call._ZdlPv@@GLIBCXX_3.4>
+    10003b34:	18 00 41 e8 	ld      r2,24(r1)
+    10003b38:	70 00 21 38 	addi    r1,r1,112
+    10003b3c:	00 00 df fb 	std     r30,0(r31)
+    10003b40:	08 00 ff fa 	std     r23,8(r31)
+    10003b44:	10 00 7f fb 	std     r27,16(r31)
+    10003b48:	10 00 01 e8 	ld      r0,16(r1)
+    10003b4c:	b8 ff e1 ea 	ld      r23,-72(r1)
+    10003b50:	c0 ff 01 eb 	ld      r24,-64(r1)
+    10003b54:	c8 ff 21 eb 	ld      r25,-56(r1)
+    10003b58:	d0 ff 41 eb 	ld      r26,-48(r1)
+    10003b5c:	d8 ff 61 eb 	ld      r27,-40(r1)
+    10003b60:	e0 ff 81 eb 	ld      r28,-32(r1)
+    10003b64:	e8 ff a1 eb 	ld      r29,-24(r1)
+    10003b68:	f0 ff c1 eb 	ld      r30,-16(r1)
+    10003b6c:	f8 ff e1 eb 	ld      r31,-8(r1)
+    10003b70:	a6 03 08 7c 	mtlr    r0
+    10003b74:	20 00 80 4e 	blr
+    10003b78:	00 00 00 60 	nop
+    10003b7c:	00 00 42 60 	ori     r2,r2,0
+    10003b80:	78 eb a5 7f 	mr      r5,r29
+    10003b84:	78 d3 44 7f 	mr      r4,r26
+    10003b88:	78 e3 83 7f 	mr      r3,r28
+    10003b8c:	b5 da ff 4b 	bl      10001640 <00000041.plt_call.memcpy@@GLIBC_2.17>
+    10003b90:	18 00 41 e8 	ld      r2,24(r1)
+    10003b94:	f8 fe ff 4b 	b       10003a8c <void std::vector<double, std::allocator<double> >::_M_realloc_insert<double const&>(__gnu_cxx::__normal_iterator<double*, std::vector<double, std::allocator<double> > >, double const&)+0xcc>
+    10003b98:	00 00 00 60 	nop
+    10003b9c:	00 00 42 60 	ori     r2,r2,0
+    10003ba0:	08 00 60 3b 	li      r27,8
+    10003ba4:	ac fe ff 4b 	b       10003a50 <void std::vector<double, std::allocator<double> >::_M_realloc_insert<double const&>(__gnu_cxx::__normal_iterator<double*, std::vector<double, std::allocator<double> > >, double const&)+0x90>
+    10003ba8:	fe ff 62 3c 	addis   r3,r2,-2
+    10003bac:	08 c4 63 38 	addi    r3,r3,-15352
+    10003bb0:	21 d9 ff 4b 	bl      100014d0 <00000041.plt_call._ZSt20__throw_length_errorPKc@@GLIBCXX_3.4>
+    10003bb4:	18 00 41 e8 	ld      r2,24(r1)
+    10003bb8:	40 40 2a 7c 	cmpld   r10,r8
+    10003bbc:	78 53 5b 7d 	mr      r27,r10
+    10003bc0:	08 00 81 40 	ble     10003bc8 <void std::vector<double, std::allocator<double> >::_M_realloc_insert<double const&>(__gnu_cxx::__normal_iterator<double*, std::vector<double, std::allocator<double> > >, double const&)+0x208>
+    10003bc4:	78 43 1b 7d 	mr      r27,r8
+    10003bc8:	24 1f 7b 7b 	rldicr  r27,r27,3,60
+    10003bcc:	84 fe ff 4b 	b       10003a50 <void std::vector<double, std::allocator<double> >::_M_realloc_insert<double const&>(__gnu_cxx::__normal_iterator<double*, std::vector<double, std::allocator<double> > >, double const&)+0x90>
+    10003bd0:	00 00 00 00 	.long 0x0
+    10003bd4:	00 09 00 01 	.long 0x1000900
+    10003bd8:	80 09 00 00 	.long 0x980
+    10003bdc:	00 00 00 60 	nop
+
+0000000010003be0 <void std::vector<int, std::allocator<int> >::_M_realloc_insert<int>(__gnu_cxx::__normal_iterator<int*, std::vector<int, std::allocator<int> > >, int&&)>:
+    10003be0:	03 10 40 3c 	lis     r2,4099
+    10003be4:	00 81 42 38 	addi    r2,r2,-32512
+    10003be8:	a6 02 08 7c 	mflr    r0
+    10003bec:	c0 ff 01 fb 	std     r24,-64(r1)
+    10003bf0:	e8 ff a1 fb 	std     r29,-24(r1)
+    10003bf4:	ff ff 00 39 	li      r8,-1
+    10003bf8:	c0 00 08 79 	clrldi  r8,r8,3
+    10003bfc:	b8 ff e1 fa 	std     r23,-72(r1)
+    10003c00:	c8 ff 21 fb 	std     r25,-56(r1)
+    10003c04:	d0 ff 41 fb 	std     r26,-48(r1)
+    10003c08:	d8 ff 61 fb 	std     r27,-40(r1)
+    10003c0c:	e0 ff 81 fb 	std     r28,-32(r1)
+    10003c10:	f0 ff c1 fb 	std     r30,-16(r1)
+    10003c14:	f8 ff e1 fb 	std     r31,-8(r1)
+    10003c18:	10 00 01 f8 	std     r0,16(r1)
+    10003c1c:	91 ff 21 f8 	stdu    r1,-112(r1)
+    10003c20:	00 00 03 eb 	ld      r24,0(r3)
+    10003c24:	08 00 a3 eb 	ld      r29,8(r3)
+    10003c28:	50 e8 38 7d 	subf    r9,r24,r29
+    10003c2c:	74 16 29 7d 	sradi   r9,r9,2
+    10003c30:	00 40 29 7c 	cmpd    r9,r8
+    10003c34:	94 01 82 41 	beq     10003dc8 <void std::vector<int, std::allocator<int> >::_M_realloc_insert<int>(__gnu_cxx::__normal_iterator<int*, std::vector<int, std::allocator<int> > >, int&&)+0x1e8>
+    10003c38:	00 00 29 2c 	cmpdi   r9,0
+    10003c3c:	78 1b 7f 7c 	mr      r31,r3
+    10003c40:	78 23 9a 7c 	mr      r26,r4
+    10003c44:	78 2b bc 7c 	mr      r28,r5
+    10003c48:	50 20 38 7f 	subf    r25,r24,r4
+    10003c4c:	74 01 82 41 	beq     10003dc0 <void std::vector<int, std::allocator<int> >::_M_realloc_insert<int>(__gnu_cxx::__normal_iterator<int*, std::vector<int, std::allocator<int> > >, int&&)+0x1e0>
+    10003c50:	a4 0f 2a 79 	rldicr  r10,r9,1,62
+    10003c54:	40 50 29 7c 	cmpld   r9,r10
+    10003c58:	a8 00 81 40 	ble     10003d00 <void std::vector<int, std::allocator<int> >::_M_realloc_insert<int>(__gnu_cxx::__normal_iterator<int*, std::vector<int, std::allocator<int> > >, int&&)+0x120>
+    10003c5c:	ff 7f 60 3f 	lis     r27,32767
+    10003c60:	ff ff 7b 63 	ori     r27,r27,65535
+    10003c64:	c6 07 7b 7b 	rldicr  r27,r27,32,31
+    10003c68:	ff ff 7b 67 	oris    r27,r27,65535
+    10003c6c:	fc ff 7b 63 	ori     r27,r27,65532
+    10003c70:	78 db 63 7f 	mr      r3,r27
+    10003c74:	50 e8 ba 7f 	subf    r29,r26,r29
+    10003c78:	79 d8 ff 4b 	bl      100014f0 <00000041.plt_call._Znwm@@GLIBCXX_3.4>
+    10003c7c:	18 00 41 e8 	ld      r2,24(r1)
+    10003c80:	00 00 39 2c 	cmpdi   r25,0
+    10003c84:	00 00 3c 81 	lwz     r9,0(r28)
+    10003c88:	04 00 99 3b 	addi    r28,r25,4
+    10003c8c:	78 1b 7e 7c 	mr      r30,r3
+    10003c90:	14 da 63 7f 	add     r27,r3,r27
+    10003c94:	14 e2 9e 7f 	add     r28,r30,r28
+    10003c98:	2e c9 3e 7d 	stwx    r9,r30,r25
+    10003c9c:	14 ea fc 7e 	add     r23,r28,r29
+    10003ca0:	90 00 81 41 	bgt     10003d30 <void std::vector<int, std::allocator<int> >::_M_realloc_insert<int>(__gnu_cxx::__normal_iterator<int*, std::vector<int, std::allocator<int> > >, int&&)+0x150>
+    10003ca4:	00 00 3d 2c 	cmpdi   r29,0
+    10003ca8:	f8 00 81 41 	bgt     10003da0 <void std::vector<int, std::allocator<int> >::_M_realloc_insert<int>(__gnu_cxx::__normal_iterator<int*, std::vector<int, std::allocator<int> > >, int&&)+0x1c0>
+    10003cac:	00 00 38 2c 	cmpdi   r24,0
+    10003cb0:	9c 00 82 40 	bne     10003d4c <void std::vector<int, std::allocator<int> >::_M_realloc_insert<int>(__gnu_cxx::__normal_iterator<int*, std::vector<int, std::allocator<int> > >, int&&)+0x16c>
+    10003cb4:	70 00 21 38 	addi    r1,r1,112
+    10003cb8:	00 00 df fb 	std     r30,0(r31)
+    10003cbc:	08 00 ff fa 	std     r23,8(r31)
+    10003cc0:	10 00 7f fb 	std     r27,16(r31)
+    10003cc4:	10 00 01 e8 	ld      r0,16(r1)
+    10003cc8:	b8 ff e1 ea 	ld      r23,-72(r1)
+    10003ccc:	c0 ff 01 eb 	ld      r24,-64(r1)
+    10003cd0:	c8 ff 21 eb 	ld      r25,-56(r1)
+    10003cd4:	d0 ff 41 eb 	ld      r26,-48(r1)
+    10003cd8:	d8 ff 61 eb 	ld      r27,-40(r1)
+    10003cdc:	e0 ff 81 eb 	ld      r28,-32(r1)
+    10003ce0:	e8 ff a1 eb 	ld      r29,-24(r1)
+    10003ce4:	f0 ff c1 eb 	ld      r30,-16(r1)
+    10003ce8:	f8 ff e1 eb 	ld      r31,-8(r1)
+    10003cec:	a6 03 08 7c 	mtlr    r0
+    10003cf0:	20 00 80 4e 	blr
+    10003cf4:	00 00 00 60 	nop
+    10003cf8:	00 00 00 60 	nop
+    10003cfc:	00 00 42 60 	ori     r2,r2,0
+    10003d00:	00 00 2a 2c 	cmpdi   r10,0
+    10003d04:	d4 00 82 40 	bne     10003dd8 <void std::vector<int, std::allocator<int> >::_M_realloc_insert<int>(__gnu_cxx::__normal_iterator<int*, std::vector<int, std::allocator<int> > >, int&&)+0x1f8>
+    10003d08:	00 00 39 2c 	cmpdi   r25,0
+    10003d0c:	00 00 3c 81 	lwz     r9,0(r28)
+    10003d10:	00 00 c0 3b 	li      r30,0
+    10003d14:	04 00 99 3b 	addi    r28,r25,4
+    10003d18:	50 e8 ba 7f 	subf    r29,r26,r29
+    10003d1c:	14 e2 9e 7f 	add     r28,r30,r28
+    10003d20:	00 00 60 3b 	li      r27,0
+    10003d24:	2e c9 3e 7d 	stwx    r9,r30,r25
+    10003d28:	14 ea fc 7e 	add     r23,r28,r29
+    10003d2c:	78 ff 81 40 	ble     10003ca4 <void std::vector<int, std::allocator<int> >::_M_realloc_insert<int>(__gnu_cxx::__normal_iterator<int*, std::vector<int, std::allocator<int> > >, int&&)+0xc4>
+    10003d30:	78 cb 25 7f 	mr      r5,r25
+    10003d34:	78 c3 04 7f 	mr      r4,r24
+    10003d38:	78 f3 c3 7f 	mr      r3,r30
+    10003d3c:	b5 d8 ff 4b 	bl      100015f0 <00000041.plt_call.memmove@@GLIBC_2.17>
+    10003d40:	18 00 41 e8 	ld      r2,24(r1)
+    10003d44:	00 00 3d 2c 	cmpdi   r29,0
+    10003d48:	58 00 81 41 	bgt     10003da0 <void std::vector<int, std::allocator<int> >::_M_realloc_insert<int>(__gnu_cxx::__normal_iterator<int*, std::vector<int, std::allocator<int> > >, int&&)+0x1c0>
+    10003d4c:	78 c3 03 7f 	mr      r3,r24
+    10003d50:	d1 d7 ff 4b 	bl      10001520 <00000041.plt_call._ZdlPv@@GLIBCXX_3.4>
+    10003d54:	18 00 41 e8 	ld      r2,24(r1)
+    10003d58:	70 00 21 38 	addi    r1,r1,112
+    10003d5c:	00 00 df fb 	std     r30,0(r31)
+    10003d60:	08 00 ff fa 	std     r23,8(r31)
+    10003d64:	10 00 7f fb 	std     r27,16(r31)
+    10003d68:	10 00 01 e8 	ld      r0,16(r1)
+    10003d6c:	b8 ff e1 ea 	ld      r23,-72(r1)
+    10003d70:	c0 ff 01 eb 	ld      r24,-64(r1)
+    10003d74:	c8 ff 21 eb 	ld      r25,-56(r1)
+    10003d78:	d0 ff 41 eb 	ld      r26,-48(r1)
+    10003d7c:	d8 ff 61 eb 	ld      r27,-40(r1)
+    10003d80:	e0 ff 81 eb 	ld      r28,-32(r1)
+    10003d84:	e8 ff a1 eb 	ld      r29,-24(r1)
+    10003d88:	f0 ff c1 eb 	ld      r30,-16(r1)
+    10003d8c:	f8 ff e1 eb 	ld      r31,-8(r1)
+    10003d90:	a6 03 08 7c 	mtlr    r0
+    10003d94:	20 00 80 4e 	blr
+    10003d98:	00 00 00 60 	nop
+    10003d9c:	00 00 42 60 	ori     r2,r2,0
+    10003da0:	78 eb a5 7f 	mr      r5,r29
+    10003da4:	78 d3 44 7f 	mr      r4,r26
+    10003da8:	78 e3 83 7f 	mr      r3,r28
+    10003dac:	95 d8 ff 4b 	bl      10001640 <00000041.plt_call.memcpy@@GLIBC_2.17>
+    10003db0:	18 00 41 e8 	ld      r2,24(r1)
+    10003db4:	f8 fe ff 4b 	b       10003cac <void std::vector<int, std::allocator<int> >::_M_realloc_insert<int>(__gnu_cxx::__normal_iterator<int*, std::vector<int, std::allocator<int> > >, int&&)+0xcc>
+    10003db8:	00 00 00 60 	nop
+    10003dbc:	00 00 42 60 	ori     r2,r2,0
+    10003dc0:	04 00 60 3b 	li      r27,4
+    10003dc4:	ac fe ff 4b 	b       10003c70 <void std::vector<int, std::allocator<int> >::_M_realloc_insert<int>(__gnu_cxx::__normal_iterator<int*, std::vector<int, std::allocator<int> > >, int&&)+0x90>
+    10003dc8:	fe ff 62 3c 	addis   r3,r2,-2
+    10003dcc:	08 c4 63 38 	addi    r3,r3,-15352
+    10003dd0:	01 d7 ff 4b 	bl      100014d0 <00000041.plt_call._ZSt20__throw_length_errorPKc@@GLIBCXX_3.4>
+    10003dd4:	18 00 41 e8 	ld      r2,24(r1)
+    10003dd8:	40 40 2a 7c 	cmpld   r10,r8
+    10003ddc:	78 53 5b 7d 	mr      r27,r10
+    10003de0:	08 00 81 40 	ble     10003de8 <void std::vector<int, std::allocator<int> >::_M_realloc_insert<int>(__gnu_cxx::__normal_iterator<int*, std::vector<int, std::allocator<int> > >, int&&)+0x208>
+    10003de4:	78 43 1b 7d 	mr      r27,r8
+    10003de8:	64 17 7b 7b 	rldicr  r27,r27,2,61
+    10003dec:	84 fe ff 4b 	b       10003c70 <void std::vector<int, std::allocator<int> >::_M_realloc_insert<int>(__gnu_cxx::__normal_iterator<int*, std::vector<int, std::allocator<int> > >, int&&)+0x90>
+    10003df0:	00 00 00 00 	.long 0x0
+    10003df4:	00 09 00 01 	.long 0x1000900
+    10003df8:	80 09 00 00 	.long 0x980
+    10003dfc:	00 00 00 60 	nop
+
+0000000010003e00 <void std::__adjust_heap<__gnu_cxx::__normal_iterator<double*, std::vector<double, std::allocator<double> > >, long, double, __gnu_cxx::__ops::_Iter_less_iter>(__gnu_cxx::__normal_iterator<double*, std::vector<double, std::allocator<double> > >, long, long, double, __gnu_cxx::__ops::_Iter_less_iter)>:
+    10003e00:	ff ff 65 39 	addi    r11,r5,-1
+    10003e04:	f8 ff e1 fb 	std     r31,-8(r1)
+    10003e08:	e0 07 bf 78 	clrldi  r31,r5,63
+    10003e0c:	74 0e 6b 7d 	sradi   r11,r11,1
+    10003e10:	94 01 6b 7d 	addze   r11,r11
+    10003e14:	00 58 24 7c 	cmpd    r4,r11
+    10003e18:	28 01 80 40 	bge     10003f40 <void std::__adjust_heap<__gnu_cxx::__normal_iterator<double*, std::vector<double, std::allocator<double> > >, long, double, __gnu_cxx::__ops::_Iter_less_iter>(__gnu_cxx::__normal_iterator<double*, std::vector<double, std::allocator<double> > >, long, long, double, __gnu_cxx::__ops::_Iter_less_iter)+0x140>
+    10003e1c:	78 23 88 7c 	mr      r8,r4
+    10003e20:	01 00 28 39 	addi    r9,r8,1
+    10003e24:	24 1f 0c 79 	rldicr  r12,r8,3,60
+    10003e28:	a4 0f 2a 79 	rldicr  r10,r9,1,62
+    10003e2c:	e4 26 29 79 	rldicr  r9,r9,4,59
+    10003e30:	ff ff ea 38 	addi    r7,r10,-1
+    10003e34:	00 50 ab 7e 	cmpd    cr5,r11,r10
+    10003e38:	24 1f e6 78 	rldicr  r6,r7,3,60
+    10003e3c:	ae 4c 83 7d 	lfdx    f12,r3,r9
+    10003e40:	00 38 ab 7f 	cmpd    cr7,r11,r7
+    10003e44:	14 32 03 7c 	add     r0,r3,r6
+    10003e48:	14 4a 23 7d 	add     r9,r3,r9
+    10003e4c:	ae 34 03 7c 	lfdx    f0,r3,r6
+    10003e50:	00 60 00 fc 	fcmpu   cr0,f0,f12
+    10003e54:	50 00 81 41 	bgt     10003ea4 <void std::__adjust_heap<__gnu_cxx::__normal_iterator<double*, std::vector<double, std::allocator<double> > >, long, double, __gnu_cxx::__ops::_Iter_less_iter>(__gnu_cxx::__normal_iterator<double*, std::vector<double, std::allocator<double> > >, long, long, double, __gnu_cxx::__ops::_Iter_less_iter)+0xa4>
+    10003e58:	00 00 00 60 	nop
+    10003e5c:	00 00 42 60 	ori     r2,r2,0
+    10003e60:	ae 65 83 7d 	stfdx   f12,r3,r12
+    10003e64:	64 00 95 40 	ble     cr5,10003ec8 <void std::__adjust_heap<__gnu_cxx::__normal_iterator<double*, std::vector<double, std::allocator<double> > >, long, double, __gnu_cxx::__ops::_Iter_less_iter>(__gnu_cxx::__normal_iterator<double*, std::vector<double, std::allocator<double> > >, long, long, double, __gnu_cxx::__ops::_Iter_less_iter)+0xc8>
+    10003e68:	78 53 48 7d 	mr      r8,r10
+    10003e6c:	01 00 28 39 	addi    r9,r8,1
+    10003e70:	24 1f 0c 79 	rldicr  r12,r8,3,60
+    10003e74:	a4 0f 2a 79 	rldicr  r10,r9,1,62
+    10003e78:	e4 26 29 79 	rldicr  r9,r9,4,59
+    10003e7c:	ff ff ea 38 	addi    r7,r10,-1
+    10003e80:	00 50 ab 7e 	cmpd    cr5,r11,r10
+    10003e84:	24 1f e6 78 	rldicr  r6,r7,3,60
+    10003e88:	ae 4c 83 7d 	lfdx    f12,r3,r9
+    10003e8c:	00 38 ab 7f 	cmpd    cr7,r11,r7
+    10003e90:	14 32 03 7c 	add     r0,r3,r6
+    10003e94:	14 4a 23 7d 	add     r9,r3,r9
+    10003e98:	ae 34 03 7c 	lfdx    f0,r3,r6
+    10003e9c:	00 60 00 fc 	fcmpu   cr0,f0,f12
+    10003ea0:	c0 ff 81 40 	ble     10003e60 <void std::__adjust_heap<__gnu_cxx::__normal_iterator<double*, std::vector<double, std::allocator<double> > >, long, double, __gnu_cxx::__ops::_Iter_less_iter>(__gnu_cxx::__normal_iterator<double*, std::vector<double, std::allocator<double> > >, long, long, double, __gnu_cxx::__ops::_Iter_less_iter)+0x60>
+    10003ea4:	ae 65 03 7c 	stfdx   f0,r3,r12
+    10003ea8:	18 00 9d 40 	ble     cr7,10003ec0 <void std::__adjust_heap<__gnu_cxx::__normal_iterator<double*, std::vector<double, std::allocator<double> > >, long, double, __gnu_cxx::__ops::_Iter_less_iter>(__gnu_cxx::__normal_iterator<double*, std::vector<double, std::allocator<double> > >, long, long, double, __gnu_cxx::__ops::_Iter_less_iter)+0xc0>
+    10003eac:	78 3b ea 7c 	mr      r10,r7
+    10003eb0:	78 53 48 7d 	mr      r8,r10
+    10003eb4:	b8 ff ff 4b 	b       10003e6c <void std::__adjust_heap<__gnu_cxx::__normal_iterator<double*, std::vector<double, std::allocator<double> > >, long, double, __gnu_cxx::__ops::_Iter_less_iter>(__gnu_cxx::__normal_iterator<double*, std::vector<double, std::allocator<double> > >, long, long, double, __gnu_cxx::__ops::_Iter_less_iter)+0x6c>
+    10003eb8:	00 00 00 60 	nop
+    10003ebc:	00 00 42 60 	ori     r2,r2,0
+    10003ec0:	78 03 09 7c 	mr      r9,r0
+    10003ec4:	78 3b ea 7c 	mr      r10,r7
+    10003ec8:	00 00 3f 2c 	cmpdi   r31,0
+    10003ecc:	94 00 82 41 	beq     10003f60 <void std::__adjust_heap<__gnu_cxx::__normal_iterator<double*, std::vector<double, std::allocator<double> > >, long, double, __gnu_cxx::__ops::_Iter_less_iter>(__gnu_cxx::__normal_iterator<double*, std::vector<double, std::allocator<double> > >, long, long, double, __gnu_cxx::__ops::_Iter_less_iter)+0x160>
+    10003ed0:	00 20 2a 7c 	cmpd    r10,r4
+    10003ed4:	ff ff 0a 39 	addi    r8,r10,-1
+    10003ed8:	74 0e 08 7d 	sradi   r8,r8,1
+    10003edc:	94 01 08 7d 	addze   r8,r8
+    10003ee0:	18 00 81 41 	bgt     10003ef8 <void std::__adjust_heap<__gnu_cxx::__normal_iterator<double*, std::vector<double, std::allocator<double> > >, long, double, __gnu_cxx::__ops::_Iter_less_iter>(__gnu_cxx::__normal_iterator<double*, std::vector<double, std::allocator<double> > >, long, long, double, __gnu_cxx::__ops::_Iter_less_iter)+0xf8>
+    10003ee4:	48 00 00 48 	b       10003f2c <void std::__adjust_heap<__gnu_cxx::__normal_iterator<double*, std::vector<double, std::allocator<double> > >, long, double, __gnu_cxx::__ops::_Iter_less_iter>(__gnu_cxx::__normal_iterator<double*, std::vector<double, std::allocator<double> > >, long, long, double, __gnu_cxx::__ops::_Iter_less_iter)+0x12c>
+    10003ee8:	00 00 00 60 	nop
+    10003eec:	00 00 42 60 	ori     r2,r2,0
+    10003ef0:	ae 2d 03 7c 	stfdx   f0,r3,r5
+    10003ef4:	9c 00 9c 40 	bge     cr7,10003f90 <void std::__adjust_heap<__gnu_cxx::__normal_iterator<double*, std::vector<double, std::allocator<double> > >, long, double, __gnu_cxx::__ops::_Iter_less_iter>(__gnu_cxx::__normal_iterator<double*, std::vector<double, std::allocator<double> > >, long, long, double, __gnu_cxx::__ops::_Iter_less_iter)+0x190>
+    10003ef8:	24 1f 07 79 	rldicr  r7,r8,3,60
+    10003efc:	ff ff c8 38 	addi    r6,r8,-1
+    10003f00:	74 0e c6 7c 	sradi   r6,r6,1
+    10003f04:	94 01 c6 7c 	addze   r6,r6
+    10003f08:	24 1f 45 79 	rldicr  r5,r10,3,60
+    10003f0c:	ae 3c 03 7c 	lfdx    f0,r3,r7
+    10003f10:	00 40 a4 7f 	cmpd    cr7,r4,r8
+    10003f14:	78 43 0a 7d 	mr      r10,r8
+    10003f18:	14 3a e3 7c 	add     r7,r3,r7
+    10003f1c:	14 2a 23 7d 	add     r9,r3,r5
+    10003f20:	78 33 c8 7c 	mr      r8,r6
+    10003f24:	00 00 01 fc 	fcmpu   cr0,f1,f0
+    10003f28:	c8 ff 81 41 	bgt     10003ef0 <void std::__adjust_heap<__gnu_cxx::__normal_iterator<double*, std::vector<double, std::allocator<double> > >, long, double, __gnu_cxx::__ops::_Iter_less_iter>(__gnu_cxx::__normal_iterator<double*, std::vector<double, std::allocator<double> > >, long, long, double, __gnu_cxx::__ops::_Iter_less_iter)+0xf0>
+    10003f2c:	f8 ff e1 eb 	ld      r31,-8(r1)
+    10003f30:	00 00 29 d8 	stfd    f1,0(r9)
+    10003f34:	20 00 80 4e 	blr
+    10003f38:	00 00 00 60 	nop
+    10003f3c:	00 00 42 60 	ori     r2,r2,0
+    10003f40:	00 00 3f 2c 	cmpdi   r31,0
+    10003f44:	24 1f 89 78 	rldicr  r9,r4,3,60
+    10003f48:	14 4a 23 7d 	add     r9,r3,r9
+    10003f4c:	e0 ff 82 40 	bne     10003f2c <void std::__adjust_heap<__gnu_cxx::__normal_iterator<double*, std::vector<double, std::allocator<double> > >, long, double, __gnu_cxx::__ops::_Iter_less_iter>(__gnu_cxx::__normal_iterator<double*, std::vector<double, std::allocator<double> > >, long, long, double, __gnu_cxx::__ops::_Iter_less_iter)+0x12c>
+    10003f50:	78 23 8a 7c 	mr      r10,r4
+    10003f54:	00 00 00 60 	nop
+    10003f58:	00 00 00 60 	nop
+    10003f5c:	00 00 42 60 	ori     r2,r2,0
+    10003f60:	fe ff a5 38 	addi    r5,r5,-2
+    10003f64:	74 0e a5 7c 	sradi   r5,r5,1
+    10003f68:	94 01 a5 7c 	addze   r5,r5
+    10003f6c:	00 50 25 7c 	cmpd    r5,r10
+    10003f70:	60 ff 82 40 	bne     10003ed0 <void std::__adjust_heap<__gnu_cxx::__normal_iterator<double*, std::vector<double, std::allocator<double> > >, long, double, __gnu_cxx::__ops::_Iter_less_iter>(__gnu_cxx::__normal_iterator<double*, std::vector<double, std::allocator<double> > >, long, long, double, __gnu_cxx::__ops::_Iter_less_iter)+0xd0>
+    10003f74:	a4 0f 4a 79 	rldicr  r10,r10,1,62
+    10003f78:	01 00 4a 39 	addi    r10,r10,1
+    10003f7c:	24 1f 48 79 	rldicr  r8,r10,3,60
+    10003f80:	ae 44 03 7c 	lfdx    f0,r3,r8
+    10003f84:	00 00 09 d8 	stfd    f0,0(r9)
+    10003f88:	14 42 23 7d 	add     r9,r3,r8
+    10003f8c:	44 ff ff 4b 	b       10003ed0 <void std::__adjust_heap<__gnu_cxx::__normal_iterator<double*, std::vector<double, std::allocator<double> > >, long, double, __gnu_cxx::__ops::_Iter_less_iter>(__gnu_cxx::__normal_iterator<double*, std::vector<double, std::allocator<double> > >, long, long, double, __gnu_cxx::__ops::_Iter_less_iter)+0xd0>
+    10003f90:	f8 ff e1 eb 	ld      r31,-8(r1)
+    10003f94:	78 3b e9 7c 	mr      r9,r7
+    10003f98:	00 00 29 d8 	stfd    f1,0(r9)
+    10003f9c:	20 00 80 4e 	blr
+    10003fa0:	00 00 00 00 	.long 0x0
+    10003fa4:	00 09 00 00 	.long 0x900
+    10003fa8:	00 01 00 00 	.long 0x100
+    10003fac:	00 00 00 60 	nop
+    10003fb0:	00 00 00 60 	nop
+    10003fb4:	00 00 00 60 	nop
+    10003fb8:	00 00 00 60 	nop
+    10003fbc:	00 00 00 60 	nop
+
+0000000010003fc0 <void std::__introsort_loop<__gnu_cxx::__normal_iterator<double*, std::vector<double, std::allocator<double> > >, long, __gnu_cxx::__ops::_Iter_less_iter>(__gnu_cxx::__normal_iterator<double*, std::vector<double, std::allocator<double> > >, __gnu_cxx::__normal_iterator<double*, std::vector<double, std::allocator<double> > >, long, __gnu_cxx::__ops::_Iter_less_iter)>:
+    10003fc0:	03 10 40 3c 	lis     r2,4099
+    10003fc4:	00 81 42 38 	addi    r2,r2,-32512
+    10003fc8:	50 20 23 7d 	subf    r9,r3,r4
+    10003fcc:	80 00 29 2c 	cmpdi   r9,128
+    10003fd0:	20 00 81 4c 	blelr   
+    10003fd4:	a6 02 08 7c 	mflr    r0
+    10003fd8:	00 00 25 2c 	cmpdi   r5,0
+    10003fdc:	e0 ff 81 fb 	std     r28,-32(r1)
+    10003fe0:	f8 ff e1 fb 	std     r31,-8(r1)
+    10003fe4:	e8 ff a1 fb 	std     r29,-24(r1)
+    10003fe8:	f0 ff c1 fb 	std     r30,-16(r1)
+    10003fec:	78 1b 7f 7c 	mr      r31,r3
+    10003ff0:	78 2b bc 7c 	mr      r28,r5
+    10003ff4:	10 00 01 f8 	std     r0,16(r1)
+    10003ff8:	b1 ff 21 f8 	stdu    r1,-80(r1)
+    10003ffc:	14 02 82 41 	beq     10004210 <void std::__introsort_loop<__gnu_cxx::__normal_iterator<double*, std::vector<double, std::allocator<double> > >, long, __gnu_cxx::__ops::_Iter_less_iter>(__gnu_cxx::__normal_iterator<double*, std::vector<double, std::allocator<double> > >, __gnu_cxx::__normal_iterator<double*, std::vector<double, std::allocator<double> > >, long, __gnu_cxx::__ops::_Iter_less_iter)+0x250>
+    10004000:	28 00 61 fb 	std     r27,40(r1)
+    10004004:	08 00 63 3b 	addi    r27,r3,8
+    10004008:	50 20 3f 7d 	subf    r9,r31,r4
+    1000400c:	08 00 9f c9 	lfd     f12,8(r31)
+    10004010:	f8 ff 44 c9 	lfd     f10,-8(r4)
+    10004014:	ff ff 9c 3b 	addi    r28,r28,-1
+    10004018:	74 1e 29 7d 	sradi   r9,r9,3
+    1000401c:	00 00 1f c8 	lfd     f0,0(r31)
+    10004020:	74 0e 29 7d 	sradi   r9,r9,1
+    10004024:	94 01 29 7d 	addze   r9,r9
+    10004028:	24 1f 29 79 	rldicr  r9,r9,3,60
+    1000402c:	ae 4c 7f 7d 	lfdx    f11,r31,r9
+    10004030:	00 58 0c fc 	fcmpu   cr0,f12,f11
+    10004034:	8c 00 80 40 	bge     100040c0 <void std::__introsort_loop<__gnu_cxx::__normal_iterator<double*, std::vector<double, std::allocator<double> > >, long, __gnu_cxx::__ops::_Iter_less_iter>(__gnu_cxx::__normal_iterator<double*, std::vector<double, std::allocator<double> > >, __gnu_cxx::__normal_iterator<double*, std::vector<double, std::allocator<double> > >, long, __gnu_cxx::__ops::_Iter_less_iter)+0x100>
+    10004038:	00 50 0b fc 	fcmpu   cr0,f11,f10
+    1000403c:	e4 00 80 41 	blt     10004120 <void std::__introsort_loop<__gnu_cxx::__normal_iterator<double*, std::vector<double, std::allocator<double> > >, long, __gnu_cxx::__ops::_Iter_less_iter>(__gnu_cxx::__normal_iterator<double*, std::vector<double, std::allocator<double> > >, __gnu_cxx::__normal_iterator<double*, std::vector<double, std::allocator<double> > >, long, __gnu_cxx::__ops::_Iter_less_iter)+0x160>
+    10004040:	00 50 0c fc 	fcmpu   cr0,f12,f10
+    10004044:	8c 00 80 41 	blt     100040d0 <void std::__introsort_loop<__gnu_cxx::__normal_iterator<double*, std::vector<double, std::allocator<double> > >, long, __gnu_cxx::__ops::_Iter_less_iter>(__gnu_cxx::__normal_iterator<double*, std::vector<double, std::allocator<double> > >, __gnu_cxx::__normal_iterator<double*, std::vector<double, std::allocator<double> > >, long, __gnu_cxx::__ops::_Iter_less_iter)+0x110>
+    10004048:	00 00 9f d9 	stfd    f12,0(r31)
+    1000404c:	08 00 1f d8 	stfd    f0,8(r31)
+    10004050:	f8 ff 04 c8 	lfd     f0,-8(r4)
+    10004054:	78 db 7e 7f 	mr      r30,r27
+    10004058:	78 23 89 7c 	mr      r9,r4
+    1000405c:	00 00 42 60 	ori     r2,r2,0
+    10004060:	00 00 7e c9 	lfd     f11,0(r30)
+    10004064:	78 f3 dd 7f 	mr      r29,r30
+    10004068:	00 58 0c fc 	fcmpu   cr0,f12,f11
+    1000406c:	44 00 81 41 	bgt     100040b0 <void std::__introsort_loop<__gnu_cxx::__normal_iterator<double*, std::vector<double, std::allocator<double> > >, long, __gnu_cxx::__ops::_Iter_less_iter>(__gnu_cxx::__normal_iterator<double*, std::vector<double, std::allocator<double> > >, __gnu_cxx::__normal_iterator<double*, std::vector<double, std::allocator<double> > >, long, __gnu_cxx::__ops::_Iter_less_iter)+0xf0>
+    10004070:	00 00 0c fc 	fcmpu   cr0,f12,f0
+    10004074:	f8 ff 49 39 	addi    r10,r9,-8
+    10004078:	f0 ff 29 39 	addi    r9,r9,-16
+    1000407c:	18 00 80 40 	bge     10004094 <void std::__introsort_loop<__gnu_cxx::__normal_iterator<double*, std::vector<double, std::allocator<double> > >, long, __gnu_cxx::__ops::_Iter_less_iter>(__gnu_cxx::__normal_iterator<double*, std::vector<double, std::allocator<double> > >, __gnu_cxx::__normal_iterator<double*, std::vector<double, std::allocator<double> > >, long, __gnu_cxx::__ops::_Iter_less_iter)+0xd4>
+    10004080:	78 4b 2a 7d 	mr      r10,r9
+    10004084:	f8 ff 29 39 	addi    r9,r9,-8
+    10004088:	08 00 09 c8 	lfd     f0,8(r9)
+    1000408c:	00 00 0c fc 	fcmpu   cr0,f12,f0
+    10004090:	f0 ff 80 41 	blt     10004080 <void std::__introsort_loop<__gnu_cxx::__normal_iterator<double*, std::vector<double, std::allocator<double> > >, long, __gnu_cxx::__ops::_Iter_less_iter>(__gnu_cxx::__normal_iterator<double*, std::vector<double, std::allocator<double> > >, __gnu_cxx::__normal_iterator<double*, std::vector<double, std::allocator<double> > >, long, __gnu_cxx::__ops::_Iter_less_iter)+0xc0>
+    10004094:	40 f0 2a 7c 	cmpld   r10,r30
+    10004098:	58 00 81 40 	ble     100040f0 <void std::__introsort_loop<__gnu_cxx::__normal_iterator<double*, std::vector<double, std::allocator<double> > >, long, __gnu_cxx::__ops::_Iter_less_iter>(__gnu_cxx::__normal_iterator<double*, std::vector<double, std::allocator<double> > >, __gnu_cxx::__normal_iterator<double*, std::vector<double, std::allocator<double> > >, long, __gnu_cxx::__ops::_Iter_less_iter)+0x130>
+    1000409c:	00 00 1e d8 	stfd    f0,0(r30)
+    100040a0:	00 00 6a d9 	stfd    f11,0(r10)
+    100040a4:	78 53 49 7d 	mr      r9,r10
+    100040a8:	00 00 9f c9 	lfd     f12,0(r31)
+    100040ac:	f8 ff 0a c8 	lfd     f0,-8(r10)
+    100040b0:	08 00 de 3b 	addi    r30,r30,8
+    100040b4:	ac ff ff 4b 	b       10004060 <void std::__introsort_loop<__gnu_cxx::__normal_iterator<double*, std::vector<double, std::allocator<double> > >, long, __gnu_cxx::__ops::_Iter_less_iter>(__gnu_cxx::__normal_iterator<double*, std::vector<double, std::allocator<double> > >, __gnu_cxx::__normal_iterator<double*, std::vector<double, std::allocator<double> > >, long, __gnu_cxx::__ops::_Iter_less_iter)+0xa0>
+    100040b8:	00 00 00 60 	nop
+    100040bc:	00 00 42 60 	ori     r2,r2,0
+    100040c0:	00 50 0c fc 	fcmpu   cr0,f12,f10
+    100040c4:	84 ff 80 41 	blt     10004048 <void std::__introsort_loop<__gnu_cxx::__normal_iterator<double*, std::vector<double, std::allocator<double> > >, long, __gnu_cxx::__ops::_Iter_less_iter>(__gnu_cxx::__normal_iterator<double*, std::vector<double, std::allocator<double> > >, __gnu_cxx::__normal_iterator<double*, std::vector<double, std::allocator<double> > >, long, __gnu_cxx::__ops::_Iter_less_iter)+0x88>
+    100040c8:	00 50 0b fc 	fcmpu   cr0,f11,f10
+    100040cc:	54 00 80 40 	bge     10004120 <void std::__introsort_loop<__gnu_cxx::__normal_iterator<double*, std::vector<double, std::allocator<double> > >, long, __gnu_cxx::__ops::_Iter_less_iter>(__gnu_cxx::__normal_iterator<double*, std::vector<double, std::allocator<double> > >, __gnu_cxx::__normal_iterator<double*, std::vector<double, std::allocator<double> > >, long, __gnu_cxx::__ops::_Iter_less_iter)+0x160>
+    100040d0:	00 00 5f d9 	stfd    f10,0(r31)
+    100040d4:	f8 ff 04 d8 	stfd    f0,-8(r4)
+    100040d8:	00 00 42 60 	ori     r2,r2,0
+    100040dc:	00 00 9f c9 	lfd     f12,0(r31)
+    100040e0:	74 ff ff 4b 	b       10004054 <void std::__introsort_loop<__gnu_cxx::__normal_iterator<double*, std::vector<double, std::allocator<double> > >, long, __gnu_cxx::__ops::_Iter_less_iter>(__gnu_cxx::__normal_iterator<double*, std::vector<double, std::allocator<double> > >, __gnu_cxx::__normal_iterator<double*, std::vector<double, std::allocator<double> > >, long, __gnu_cxx::__ops::_Iter_less_iter)+0x94>
+    100040e4:	00 00 00 60 	nop
+    100040e8:	00 00 00 60 	nop
+    100040ec:	00 00 42 60 	ori     r2,r2,0
+    100040f0:	00 00 c0 38 	li      r6,0
+    100040f4:	78 e3 85 7f 	mr      r5,r28
+    100040f8:	78 f3 c3 7f 	mr      r3,r30
+    100040fc:	cd fe ff 4b 	bl      10003fc8 <void std::__introsort_loop<__gnu_cxx::__normal_iterator<double*, std::vector<double, std::allocator<double> > >, long, __gnu_cxx::__ops::_Iter_less_iter>(__gnu_cxx::__normal_iterator<double*, std::vector<double, std::allocator<double> > >, __gnu_cxx::__normal_iterator<double*, std::vector<double, std::allocator<double> > >, long, __gnu_cxx::__ops::_Iter_less_iter)+0x8>
+    10004100:	00 00 00 60 	nop
+    10004104:	50 f0 3f 7d 	subf    r9,r31,r30
+    10004108:	80 00 29 2c 	cmpdi   r9,128
+    1000410c:	34 00 81 40 	ble     10004140 <void std::__introsort_loop<__gnu_cxx::__normal_iterator<double*, std::vector<double, std::allocator<double> > >, long, __gnu_cxx::__ops::_Iter_less_iter>(__gnu_cxx::__normal_iterator<double*, std::vector<double, std::allocator<double> > >, __gnu_cxx::__normal_iterator<double*, std::vector<double, std::allocator<double> > >, long, __gnu_cxx::__ops::_Iter_less_iter)+0x180>
+    10004110:	00 00 3c 2c 	cmpdi   r28,0
+    10004114:	5c 00 82 41 	beq     10004170 <void std::__introsort_loop<__gnu_cxx::__normal_iterator<double*, std::vector<double, std::allocator<double> > >, long, __gnu_cxx::__ops::_Iter_less_iter>(__gnu_cxx::__normal_iterator<double*, std::vector<double, std::allocator<double> > >, __gnu_cxx::__normal_iterator<double*, std::vector<double, std::allocator<double> > >, long, __gnu_cxx::__ops::_Iter_less_iter)+0x1b0>
+    10004118:	78 f3 c4 7f 	mr      r4,r30
+    1000411c:	ec fe ff 4b 	b       10004008 <void std::__introsort_loop<__gnu_cxx::__normal_iterator<double*, std::vector<double, std::allocator<double> > >, long, __gnu_cxx::__ops::_Iter_less_iter>(__gnu_cxx::__normal_iterator<double*, std::vector<double, std::allocator<double> > >, __gnu_cxx::__normal_iterator<double*, std::vector<double, std::allocator<double> > >, long, __gnu_cxx::__ops::_Iter_less_iter)+0x48>
+    10004120:	00 00 7f d9 	stfd    f11,0(r31)
+    10004124:	ae 4d 1f 7c 	stfdx   f0,r31,r9
+    10004128:	00 00 42 60 	ori     r2,r2,0
+    1000412c:	00 00 9f c9 	lfd     f12,0(r31)
+    10004130:	f8 ff 04 c8 	lfd     f0,-8(r4)
+    10004134:	20 ff ff 4b 	b       10004054 <void std::__introsort_loop<__gnu_cxx::__normal_iterator<double*, std::vector<double, std::allocator<double> > >, long, __gnu_cxx::__ops::_Iter_less_iter>(__gnu_cxx::__normal_iterator<double*, std::vector<double, std::allocator<double> > >, __gnu_cxx::__normal_iterator<double*, std::vector<double, std::allocator<double> > >, long, __gnu_cxx::__ops::_Iter_less_iter)+0x94>
+    10004138:	00 00 00 60 	nop
+    1000413c:	00 00 42 60 	ori     r2,r2,0
+    10004140:	28 00 61 eb 	ld      r27,40(r1)
+    10004144:	50 00 21 38 	addi    r1,r1,80
+    10004148:	10 00 01 e8 	ld      r0,16(r1)
+    1000414c:	e0 ff 81 eb 	ld      r28,-32(r1)
+    10004150:	e8 ff a1 eb 	ld      r29,-24(r1)
+    10004154:	f0 ff c1 eb 	ld      r30,-16(r1)
+    10004158:	f8 ff e1 eb 	ld      r31,-8(r1)
+    1000415c:	a6 03 08 7c 	mtlr    r0
+    10004160:	20 00 80 4e 	blr
+    10004164:	00 00 00 60 	nop
+    10004168:	00 00 00 60 	nop
+    1000416c:	00 00 42 60 	ori     r2,r2,0
+    10004170:	28 00 61 eb 	ld      r27,40(r1)
+    10004174:	74 1e 3e 7d 	sradi   r30,r9,3
+    10004178:	fe ff 9e 3b 	addi    r28,r30,-2
+    1000417c:	74 0e 9c 7f 	sradi   r28,r28,1
+    10004180:	24 1f 89 7b 	rldicr  r9,r28,3,60
+    10004184:	78 e3 84 7f 	mr      r4,r28
+    10004188:	00 00 e0 38 	li      r7,0
+    1000418c:	78 f3 c5 7f 	mr      r5,r30
+    10004190:	ae 4c 3f 7c 	lfdx    f1,r31,r9
+    10004194:	78 fb e3 7f 	mr      r3,r31
+    10004198:	69 fc ff 4b 	bl      10003e00 <void std::__adjust_heap<__gnu_cxx::__normal_iterator<double*, std::vector<double, std::allocator<double> > >, long, double, __gnu_cxx::__ops::_Iter_less_iter>(__gnu_cxx::__normal_iterator<double*, std::vector<double, std::allocator<double> > >, long, long, double, __gnu_cxx::__ops::_Iter_less_iter)>
+    1000419c:	00 00 00 60 	nop
+    100041a0:	00 00 3c 2c 	cmpdi   r28,0
+    100041a4:	ff ff 9c 3b 	addi    r28,r28,-1
+    100041a8:	d8 ff 82 40 	bne     10004180 <void std::__introsort_loop<__gnu_cxx::__normal_iterator<double*, std::vector<double, std::allocator<double> > >, long, __gnu_cxx::__ops::_Iter_less_iter>(__gnu_cxx::__normal_iterator<double*, std::vector<double, std::allocator<double> > >, __gnu_cxx::__normal_iterator<double*, std::vector<double, std::allocator<double> > >, long, __gnu_cxx::__ops::_Iter_less_iter)+0x1c0>
+    100041ac:	f8 ff dd 3b 	addi    r30,r29,-8
+    100041b0:	00 00 1f c8 	lfd     f0,0(r31)
+    100041b4:	00 00 3e c8 	lfd     f1,0(r30)
+    100041b8:	50 f0 bf 7f 	subf    r29,r31,r30
+    100041bc:	00 00 e0 38 	li      r7,0
+    100041c0:	74 1e a5 7f 	sradi   r5,r29,3
+    100041c4:	00 00 80 38 	li      r4,0
+    100041c8:	78 fb e3 7f 	mr      r3,r31
+    100041cc:	f8 ff de 3b 	addi    r30,r30,-8
+    100041d0:	08 00 1e d8 	stfd    f0,8(r30)
+    100041d4:	2d fc ff 4b 	bl      10003e00 <void std::__adjust_heap<__gnu_cxx::__normal_iterator<double*, std::vector<double, std::allocator<double> > >, long, double, __gnu_cxx::__ops::_Iter_less_iter>(__gnu_cxx::__normal_iterator<double*, std::vector<double, std::allocator<double> > >, long, long, double, __gnu_cxx::__ops::_Iter_less_iter)>
+    100041d8:	00 00 00 60 	nop
+    100041dc:	08 00 3d 2c 	cmpdi   r29,8
+    100041e0:	d0 ff 81 41 	bgt     100041b0 <void std::__introsort_loop<__gnu_cxx::__normal_iterator<double*, std::vector<double, std::allocator<double> > >, long, __gnu_cxx::__ops::_Iter_less_iter>(__gnu_cxx::__normal_iterator<double*, std::vector<double, std::allocator<double> > >, __gnu_cxx::__normal_iterator<double*, std::vector<double, std::allocator<double> > >, long, __gnu_cxx::__ops::_Iter_less_iter)+0x1f0>
+    100041e4:	50 00 21 38 	addi    r1,r1,80
+    100041e8:	10 00 01 e8 	ld      r0,16(r1)
+    100041ec:	e0 ff 81 eb 	ld      r28,-32(r1)
+    100041f0:	e8 ff a1 eb 	ld      r29,-24(r1)
+    100041f4:	f0 ff c1 eb 	ld      r30,-16(r1)
+    100041f8:	f8 ff e1 eb 	ld      r31,-8(r1)
+    100041fc:	a6 03 08 7c 	mtlr    r0
+    10004200:	20 00 80 4e 	blr
+    10004204:	00 00 00 60 	nop
+    10004208:	00 00 00 60 	nop
+    1000420c:	00 00 42 60 	ori     r2,r2,0
+    10004210:	78 23 9d 7c 	mr      r29,r4
+    10004214:	60 ff ff 4b 	b       10004174 <void std::__introsort_loop<__gnu_cxx::__normal_iterator<double*, std::vector<double, std::allocator<double> > >, long, __gnu_cxx::__ops::_Iter_less_iter>(__gnu_cxx::__normal_iterator<double*, std::vector<double, std::allocator<double> > >, __gnu_cxx::__normal_iterator<double*, std::vector<double, std::allocator<double> > >, long, __gnu_cxx::__ops::_Iter_less_iter)+0x1b4>
+    10004218:	00 00 00 00 	.long 0x0
+    1000421c:	00 09 00 01 	.long 0x1000900
+    10004220:	80 05 00 00 	.long 0x580
+    10004224:	00 00 00 60 	nop
+    10004228:	00 00 00 60 	nop
+    1000422c:	00 00 00 60 	nop
+
+0000000010004230 <__libc_csu_init>:
+    10004230:	03 10 40 3c 	lis     r2,4099
+    10004234:	00 81 42 38 	addi    r2,r2,-32512
+    10004238:	a6 02 08 7c 	mflr    r0
+    1000423c:	d0 ff 41 fb 	std     r26,-48(r1)
+    10004240:	d8 ff 61 fb 	std     r27,-40(r1)
+    10004244:	78 1b 7a 7c 	mr      r26,r3
+    10004248:	e0 ff 81 fb 	std     r28,-32(r1)
+    1000424c:	e8 ff a1 fb 	std     r29,-24(r1)
+    10004250:	ff ff a2 3f 	addis   r29,r2,-1
+    10004254:	78 23 9b 7c 	mr      r27,r4
+    10004258:	f0 ff c1 fb 	std     r30,-16(r1)
+    1000425c:	f8 ff e1 fb 	std     r31,-8(r1)
+    10004260:	ff ff c2 3f 	addis   r30,r2,-1
+    10004264:	b8 7c bd 3b 	addi    r29,r29,31928
+    10004268:	a8 7c de 3b 	addi    r30,r30,31912
+    1000426c:	78 2b bc 7c 	mr      r28,r5
+    10004270:	50 e8 be 7f 	subf    r29,r30,r29
+    10004274:	00 00 e0 3b 	li      r31,0
+    10004278:	10 00 01 f8 	std     r0,16(r1)
+    1000427c:	b1 ff 21 f8 	stdu    r1,-80(r1)
+    10004280:	f8 ff de 3b 	addi    r30,r30,-8
+    10004284:	b5 d1 ff 4b 	bl      10001438 <_init+0x8>
+    10004288:	00 00 00 60 	nop
+    1000428c:	75 1e bd 7f 	sradi.  r29,r29,3
+    10004290:	40 00 82 41 	beq     100042d0 <__libc_csu_init+0xa0>
+    10004294:	00 00 00 60 	nop
+    10004298:	00 00 00 60 	nop
+    1000429c:	00 00 42 60 	ori     r2,r2,0
+    100042a0:	09 00 3e e9 	ldu     r9,8(r30)
+    100042a4:	78 d3 43 7f 	mr      r3,r26
+    100042a8:	18 00 41 f8 	std     r2,24(r1)
+    100042ac:	78 db 64 7f 	mr      r4,r27
+    100042b0:	78 e3 85 7f 	mr      r5,r28
+    100042b4:	01 00 ff 3b 	addi    r31,r31,1
+    100042b8:	a6 03 29 7d 	mtctr   r9
+    100042bc:	78 4b 2c 7d 	mr      r12,r9
+    100042c0:	21 04 80 4e 	bctrl
+    100042c4:	18 00 41 e8 	ld      r2,24(r1)
+    100042c8:	40 e8 bf 7f 	cmpld   cr7,r31,r29
+    100042cc:	d4 ff 9e 40 	bne     cr7,100042a0 <__libc_csu_init+0x70>
+    100042d0:	50 00 21 38 	addi    r1,r1,80
+    100042d4:	10 00 01 e8 	ld      r0,16(r1)
+    100042d8:	d0 ff 41 eb 	ld      r26,-48(r1)
+    100042dc:	d8 ff 61 eb 	ld      r27,-40(r1)
+    100042e0:	e0 ff 81 eb 	ld      r28,-32(r1)
+    100042e4:	e8 ff a1 eb 	ld      r29,-24(r1)
+    100042e8:	f0 ff c1 eb 	ld      r30,-16(r1)
+    100042ec:	f8 ff e1 eb 	ld      r31,-8(r1)
+    100042f0:	a6 03 08 7c 	mtlr    r0
+    100042f4:	20 00 80 4e 	blr
+    100042f8:	00 00 00 00 	.long 0x0
+    100042fc:	00 00 00 01 	.long 0x1000000
+    10004300:	80 06 00 00 	.long 0x680
+    10004304:	00 00 00 60 	nop
+    10004308:	00 00 00 60 	nop
+    1000430c:	00 00 42 60 	ori     r2,r2,0
+
+0000000010004310 <__libc_csu_fini>:
+    10004310:	20 00 80 4e 	blr
+	...
+    10004320:	48 be 01 00 	.long 0x1be48
+    10004324:	00 00 00 00 	.long 0x0
+
+0000000010004328 <__glink_PLTresolve>:
+    10004328:	a6 02 08 7c 	mflr    r0
+    1000432c:	05 00 9f 42 	bcl     20,4*cr7+so,10004330 <__glink_PLTresolve+0x8>
+    10004330:	a6 02 68 7d 	mflr    r11
+    10004334:	f0 ff 4b e8 	ld      r2,-16(r11)
+    10004338:	a6 03 08 7c 	mtlr    r0
+    1000433c:	50 60 8b 7d 	subf    r12,r11,r12
+    10004340:	14 5a 62 7d 	add     r11,r2,r11
+    10004344:	d0 ff 0c 38 	addi    r0,r12,-48
+    10004348:	00 00 8b e9 	ld      r12,0(r11)
+    1000434c:	82 f0 00 78 	rldicl  r0,r0,62,2
+    10004350:	a6 03 89 7d 	mtctr   r12
+    10004354:	08 00 6b e9 	ld      r11,8(r11)
+    10004358:	20 04 80 4e 	bctr
+    1000435c:	00 00 00 60 	nop
+
+0000000010004360 <std::__throw_length_error(char const*)@plt>:
+    10004360:	c8 ff ff 4b 	b       10004328 <__glink_PLTresolve>
+
+0000000010004364 <std::basic_istream<char, std::char_traits<char> >& std::getline<char, std::char_traits<char>, std::allocator<char> >(std::basic_istream<char, std::char_traits<char> >&, std::basic_string<char, std::char_traits<char>, std::allocator<char> >&, char)@plt>:
+    10004364:	c4 ff ff 4b 	b       10004328 <__glink_PLTresolve>
+
+0000000010004368 <std::ostream::operator<<(int)@plt>:
+    10004368:	c0 ff ff 4b 	b       10004328 <__glink_PLTresolve>
+
+000000001000436c <omp_get_num_threads@plt>:
+    1000436c:	bc ff ff 4b 	b       10004328 <__glink_PLTresolve>
+
+0000000010004370 <__libc_start_main@plt>:
+    10004370:	b8 ff ff 4b 	b       10004328 <__glink_PLTresolve>
+
+0000000010004374 <std::ios_base::ios_base()@plt>:
+    10004374:	b4 ff ff 4b 	b       10004328 <__glink_PLTresolve>
+
+0000000010004378 <std::basic_string<char, std::char_traits<char>, std::allocator<char> >::basic_string(char const*, unsigned long, std::allocator<char> const&)@plt>:
+    10004378:	b0 ff ff 4b 	b       10004328 <__glink_PLTresolve>
+
+000000001000437c <__gmon_start__@plt>:
+    1000437c:	ac ff ff 4b 	b       10004328 <__glink_PLTresolve>
+
+0000000010004380 <operator delete(void*)@plt>:
+    10004380:	a8 ff ff 4b 	b       10004328 <__glink_PLTresolve>
+
+0000000010004384 <posix_memalign@plt>:
+    10004384:	a4 ff ff 4b 	b       10004328 <__glink_PLTresolve>
+
+0000000010004388 <std::ios_base::Init::Init()@plt>:
+    10004388:	a0 ff ff 4b 	b       10004328 <__glink_PLTresolve>
+
+000000001000438c <memcpy@plt>:
+    1000438c:	9c ff ff 4b 	b       10004328 <__glink_PLTresolve>
+
+0000000010004390 <__cxa_atexit@plt>:
+    10004390:	98 ff ff 4b 	b       10004328 <__glink_PLTresolve>
+
+0000000010004394 <std::ios_base::Init::~Init()@plt>:
+    10004394:	94 ff ff 4b 	b       10004328 <__glink_PLTresolve>
+
+0000000010004398 <std::basic_ostream<char, std::char_traits<char> >& std::operator<< <std::char_traits<char> >(std::basic_ostream<char, std::char_traits<char> >&, char const*)@plt>:
+    10004398:	90 ff ff 4b 	b       10004328 <__glink_PLTresolve>
+
+000000001000439c <omp_get_thread_num@plt>:
+    1000439c:	8c ff ff 4b 	b       10004328 <__glink_PLTresolve>
+
+00000000100043a0 <std::string::_Rep::_M_destroy(std::allocator<char> const&)@plt>:
+    100043a0:	88 ff ff 4b 	b       10004328 <__glink_PLTresolve>
+
+00000000100043a4 <std::basic_string<char, std::char_traits<char>, std::allocator<char> >::basic_string(char const*, std::allocator<char> const&)@plt>:
+    100043a4:	84 ff ff 4b 	b       10004328 <__glink_PLTresolve>
+
+00000000100043a8 <strtoll@plt>:
+    100043a8:	80 ff ff 4b 	b       10004328 <__glink_PLTresolve>
+
+00000000100043ac <omp_set_dynamic@plt>:
+    100043ac:	7c ff ff 4b 	b       10004328 <__glink_PLTresolve>
+
+00000000100043b0 <std::locale::locale()@plt>:
+    100043b0:	78 ff ff 4b 	b       10004328 <__glink_PLTresolve>
+
+00000000100043b4 <std::basic_ostream<char, std::char_traits<char> >& std::__ostream_insert<char, std::char_traits<char> >(std::basic_ostream<char, std::char_traits<char> >&, char const*, long)@plt>:
+    100043b4:	74 ff ff 4b 	b       10004328 <__glink_PLTresolve>
+
+00000000100043b8 <GOMP_parallel@plt>:
+    100043b8:	70 ff ff 4b 	b       10004328 <__glink_PLTresolve>
+
+00000000100043bc <std::basic_ios<char, std::char_traits<char> >::init(std::basic_streambuf<char, std::char_traits<char> >*)@plt>:
+    100043bc:	6c ff ff 4b 	b       10004328 <__glink_PLTresolve>
+
+00000000100043c0 <sched_setaffinity@plt>:
+    100043c0:	68 ff ff 4b 	b       10004328 <__glink_PLTresolve>
+
+00000000100043c4 <std::ios_base::~ios_base()@plt>:
+    100043c4:	64 ff ff 4b 	b       10004328 <__glink_PLTresolve>
+
+00000000100043c8 <std::basic_stringbuf<char, std::char_traits<char>, std::allocator<char> >::_M_sync(char*, unsigned long, unsigned long)@plt>:
+    100043c8:	60 ff ff 4b 	b       10004328 <__glink_PLTresolve>
+
+00000000100043cc <strtol@plt>:
+    100043cc:	5c ff ff 4b 	b       10004328 <__glink_PLTresolve>
+
+00000000100043d0 <omp_set_num_threads@plt>:
+    100043d0:	58 ff ff 4b 	b       10004328 <__glink_PLTresolve>
+
+00000000100043d4 <__pthread_key_create@plt>:
+    100043d4:	54 ff ff 4b 	b       10004328 <__glink_PLTresolve>
+
+00000000100043d8 <std::basic_ios<char, std::char_traits<char> >::clear(std::_Ios_Iostate)@plt>:
+    100043d8:	50 ff ff 4b 	b       10004328 <__glink_PLTresolve>
+
+00000000100043dc <std::ostream& std::ostream::_M_insert<double>(double)@plt>:
+    100043dc:	4c ff ff 4b 	b       10004328 <__glink_PLTresolve>
+
+00000000100043e0 <free@plt>:
+    100043e0:	48 ff ff 4b 	b       10004328 <__glink_PLTresolve>
+
+00000000100043e4 <std::basic_stringstream<char, std::char_traits<char>, std::allocator<char> >::~basic_stringstream()@plt>:
+    100043e4:	44 ff ff 4b 	b       10004328 <__glink_PLTresolve>
+
+00000000100043e8 <std::chrono::_V2::steady_clock::now()@plt>:
+    100043e8:	40 ff ff 4b 	b       10004328 <__glink_PLTresolve>
+
+00000000100043ec <__gxx_personality_v0@plt>:
+    100043ec:	3c ff ff 4b 	b       10004328 <__glink_PLTresolve>
+
+00000000100043f0 <memmove@plt>:
+    100043f0:	38 ff ff 4b 	b       10004328 <__glink_PLTresolve>
+
+00000000100043f4 <operator new(unsigned long)@plt>:
+    100043f4:	34 ff ff 4b 	b       10004328 <__glink_PLTresolve>
+
+00000000100043f8 <_Unwind_Resume@plt>:
+    100043f8:	30 ff ff 4b 	b       10004328 <__glink_PLTresolve>
+
+00000000100043fc <std::locale::~locale()@plt>:
+    100043fc:	2c ff ff 4b 	b       10004328 <__glink_PLTresolve>
+
+0000000010004400 <strlen@plt>:
+    10004400:	28 ff ff 4b 	b       10004328 <__glink_PLTresolve>
+
+0000000010004404 <std::ostream& std::ostream::_M_insert<long long>(long long)@plt>:
+    10004404:	24 ff ff 4b 	b       10004328 <__glink_PLTresolve>
+
+Disassembly of section .fini:
+
+0000000010004408 <_fini>:
+    10004408:	03 10 40 3c 	lis     r2,4099
+    1000440c:	00 81 42 38 	addi    r2,r2,-32512
+    10004410:	a6 02 08 7c 	mflr    r0
+    10004414:	10 00 01 f8 	std     r0,16(r1)
+    10004418:	a1 ff 21 f8 	stdu    r1,-96(r1)
+    1000441c:	60 00 21 38 	addi    r1,r1,96
+    10004420:	10 00 01 e8 	ld      r0,16(r1)
+    10004424:	a6 03 08 7c 	mtlr    r0
+    10004428:	20 00 80 4e 	blr

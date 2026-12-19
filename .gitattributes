@@ -4,3 +4,9 @@
 /polus/data/** -text -whitespace
 /polus/reference/official/data/** -text -whitespace
 /polus/graphs/** -whitespace
+*.md text eol=lf
+*.py text eol=lf
+*.cff text eol=lf
+*.yml text eol=lf
+/reports/*.pdf binary
+/reports/*.docx binary

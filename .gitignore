@@ -9,3 +9,4 @@ polus/data/campaigns/
 polus/data/perf_experiments/
 polus/lsf/*.out
 polus/lsf/*.err
+/stream_completed.tar.gz

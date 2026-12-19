@@ -1,0 +1,17 @@
+{
+  "programs": {
+    "gcc": {
+      "sha256": "f6e66ed65c7b418af365b768b6817f3538d857072889e9d385077cd2797ec50c",
+      "source": "/polusfs/home_edu/edu-cmc-sqi26/edu-cmc-sqi26-11/stream-polus-symmetric/data/campaigns/run_1618407/compilation/stream"
+    },
+    "xl": {
+      "sha256": "6e9cb041d4a6581c152a02d5f74dbaaba878f578f9721a782003a9e61673e561",
+      "source": "/polusfs/home_edu/edu-cmc-sqi26/edu-cmc-sqi26-11/stream-polus-symmetric/data/campaigns/run_1618415/compilation/stream"
+    }
+  },
+  "seed": 20261122,
+  "environment": {},
+  "started_utc": "2026-11-21T21:24:29.189474",
+  "job_id": "1625038",
+  "runs": 6
+}

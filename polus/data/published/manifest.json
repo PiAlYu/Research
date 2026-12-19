@@ -1,0 +1,1466 @@
+{
+  "version": "2026.12",
+  "campaigns": 98,
+  "selection": "All completed campaigns, all recorded values; no outlier filtering.",
+  "files": {
+    "measurements.csv.gz": {
+      "rows": 282240,
+      "sha256": "c53dbf9a329841b762a872c0fb30b0cf8287f382b5f68abd686a5840aadb420e",
+      "sources": [
+        {
+          "path": "data/campaigns/run_1617868/measurements.csv",
+          "sha256": "7a9e958679e2da2302c551256c7a415adf4e01d25d52fac16d5543354e410c45"
+        },
+        {
+          "path": "data/campaigns/run_1617869/measurements.csv",
+          "sha256": "edc302b88d50b54dd4781e3dc2ddb166cd990868bfbc502a0088c055cf324f28"
+        },
+        {
+          "path": "data/campaigns/run_1617870/measurements.csv",
+          "sha256": "423ba824e78f0728fefcaf0c1e9eacd07818ae21e047d0cf83608b033cc20941"
+        },
+        {
+          "path": "data/campaigns/run_1617913/measurements.csv",
+          "sha256": "27178ef94e901432d54807958462d21adcfeaaebc2f1bedf28610d2683a13ab1"
+        },
+        {
+          "path": "data/campaigns/run_1617941/measurements.csv",
+          "sha256": "efb2f45a8375b999fb947f5811f708382f7ef0615f581a5255cee139a608e914"
+        },
+        {
+          "path": "data/campaigns/run_1617956/measurements.csv",
+          "sha256": "e3408c15bfb9af48ba53d81eb3b73e5c099bf1282e6ce813c9ea9501099dfb10"
+        },
+        {
+          "path": "data/campaigns/run_1617957/measurements.csv",
+          "sha256": "0742f20c725169459637b2b2ca8dfe265be4b5999a2463ed311ca3ec77deab10"
+        },
+        {
+          "path": "data/campaigns/run_1618220/measurements.csv",
+          "sha256": "a054952c9f5d9bdff6dfc16061c377671af86c0c057d7cbc41a8eff0dad6ae27"
+        },
+        {
+          "path": "data/campaigns/run_1618221/measurements.csv",
+          "sha256": "2a23d21e9cffbcb0fb7a7e7a4ece590bea1fd5a3254173b4738ddf7717b156fb"
+        },
+        {
+          "path": "data/campaigns/run_1618222/measurements.csv",
+          "sha256": "3f4e7608538619a4474ad7b9319336dca398594dc115cf7e595df9b1720afd6e"
+        },
+        {
+          "path": "data/campaigns/run_1618223/measurements.csv",
+          "sha256": "7c27f480e4840fdad56a4c4ec07d3a4bcd71cbbdabb4a78d289c298be41da7a2"
+        },
+        {
+          "path": "data/campaigns/run_1618224/measurements.csv",
+          "sha256": "712aecb79686600b911aa9988b15416756cdc480a889ce7b5552ff7ec373583e"
+        },
+        {
+          "path": "data/campaigns/run_1618228/measurements.csv",
+          "sha256": "b0ea48c28d56df83d40b0306721982c614f6a59feafd9d3cbcac289c6d50fd38"
+        },
+        {
+          "path": "data/campaigns/run_1618234/measurements.csv",
+          "sha256": "6c03087c0b311819529b99d366a0df20efd67706e2249e2579217c51a0b6419f"
+        },
+        {
+          "path": "data/campaigns/run_1618235/measurements.csv",
+          "sha256": "96fc2fad771c98edb235c17e78329d80eb50c9991ec5fa2e5b30017534baa92c"
+        },
+        {
+          "path": "data/campaigns/run_1618330/measurements.csv",
+          "sha256": "ccf4cc217b3f948614572ee5dc0ade94cc0964942ad19e0e8db276ab655d0ffc"
+        },
+        {
+          "path": "data/campaigns/run_1618383/measurements.csv",
+          "sha256": "45099a2960b047b568b1538221d6b085c1237a695612a1cb01e140435e5c7bfe"
+        },
+        {
+          "path": "data/campaigns/run_1618405/measurements.csv",
+          "sha256": "1a531ddecae192c2263788f968e3fb71b9355ffa4bcc0ce52cb30e66241ba892"
+        },
+        {
+          "path": "data/campaigns/run_1618407/measurements.csv",
+          "sha256": "877be346db34ec101871aa5d7e4ecd5e618cb08bf74255ffb22e099b4af05c78"
+        },
+        {
+          "path": "data/campaigns/run_1618415/measurements.csv",
+          "sha256": "2191d50f287e0618ab16c87b89c3bb1c152e5ec52aefffc23d67dd981478f11f"
+        },
+        {
+          "path": "data/campaigns/run_1618430/measurements.csv",
+          "sha256": "2870e6676cecd4d0a13f75755d4b3581ec96157429897e5dd138d3590e5144e4"
+        },
+        {
+          "path": "data/campaigns/run_1618438/measurements.csv",
+          "sha256": "424d06dc007103a195a07fb4132c9a3633dd3c224764b9b15c4550aca69352bd"
+        },
+        {
+          "path": "data/campaigns/run_1618456/measurements.csv",
+          "sha256": "2a4bd79687dee930f73c32070668dee46aa4e1f07deb531167faf425d41f3438"
+        },
+        {
+          "path": "data/campaigns/run_1618459/measurements.csv",
+          "sha256": "e4abab5e011fa15fe088f7cdefca781dad6ee761429d5901508db5f830da55ed"
+        },
+        {
+          "path": "data/campaigns/run_1618545/measurements.csv",
+          "sha256": "6fa65505c494a26a94dc1af95921bc327c3333762dfab88f088074c601ed6c51"
+        },
+        {
+          "path": "data/campaigns/run_1618578/measurements.csv",
+          "sha256": "668a930ed5c56cc97e51e6effca7508ac0bfba1d77370110b11eb345a8820d80"
+        },
+        {
+          "path": "data/campaigns/run_1618599/measurements.csv",
+          "sha256": "0ed4bc132ce3f34f0cadd2a66c222005479e21f9455a653fff1a383e3fe8cda5"
+        },
+        {
+          "path": "data/campaigns/run_1618609/measurements.csv",
+          "sha256": "cc7db4b40afa4249dd0b25e49d1e40edf89ac54f0dcda5e7e9da6a562ca96ee8"
+        },
+        {
+          "path": "data/campaigns/run_1618663/measurements.csv",
+          "sha256": "6c983d8220b53c44e44863807979a77469942620f8e30888d538da38def3c8b0"
+        },
+        {
+          "path": "data/campaigns/run_1619261/measurements.csv",
+          "sha256": "e6e1b182f8b274f0ad0b67fb6569be858033816aedba39899291d97b7581ee81"
+        },
+        {
+          "path": "data/campaigns/run_1619442/measurements.csv",
+          "sha256": "59d5a13ae2be5fded7a60cca32b5dbe21948ac9527ed99e05fedefed84028710"
+        },
+        {
+          "path": "data/campaigns/run_1619563/measurements.csv",
+          "sha256": "716f7d32f95dca6b12361aad4920b690af3e07f07b60528f639d306de2952963"
+        },
+        {
+          "path": "data/campaigns/run_1619564/measurements.csv",
+          "sha256": "37ca5e5f9690e0a091ef99b05517cc64c6639c8d37bceaa89131d9760c23bc4f"
+        },
+        {
+          "path": "data/campaigns/run_1619565/measurements.csv",
+          "sha256": "99f36122ca7e38bcdfcc687a36e807da53c969ea8cf3cd744ee8c6dcc473a810"
+        },
+        {
+          "path": "data/campaigns/run_1619575/measurements.csv",
+          "sha256": "4e80beca81469671bc7af4a9ff3ab65af7f520b98bf1af962a50a0c54ddcd237"
+        },
+        {
+          "path": "data/campaigns/run_1619603/measurements.csv",
+          "sha256": "34c430189cc10f8ce0dce4e2af8ddb131e7e09173dd1c5cde13801598344f87f"
+        },
+        {
+          "path": "data/campaigns/run_1619652/measurements.csv",
+          "sha256": "bb486ed23b131beca02e8688da9d73265c0bfd634290b98aed06577d486db943"
+        },
+        {
+          "path": "data/campaigns/run_1619725/measurements.csv",
+          "sha256": "194d625458ea4ef8b70e1776f8c32538faa836c8f8d04d866aead283c002cf6f"
+        },
+        {
+          "path": "data/campaigns/run_1620949/measurements.csv",
+          "sha256": "c7365f0fc596390b39c3200c03f172f980de432aa9f36a177e023de1eb2dca9a"
+        },
+        {
+          "path": "data/campaigns/run_1621239/measurements.csv",
+          "sha256": "431d9118b9a570e96fa702e2115f17f23684533095d3f2c1eaa607b992e8f86c"
+        },
+        {
+          "path": "data/campaigns/run_1621262/measurements.csv",
+          "sha256": "76c7db96ad386cb9478e05bba193fec7bc3a738f44e6c822559cd162260a3152"
+        },
+        {
+          "path": "data/campaigns/run_1621266/measurements.csv",
+          "sha256": "12840fead61661249531213a92b83b9bfa2556f24c7926af4c5c527efb88da74"
+        },
+        {
+          "path": "data/campaigns/run_1621267/measurements.csv",
+          "sha256": "0d29772b46bd22fcde7483bc87e3e3420add658a4ea241900cc6ccfd84baf24b"
+        },
+        {
+          "path": "data/campaigns/run_1621268/measurements.csv",
+          "sha256": "5bccdd385c61f27d60c47d8a949e0de043bedabfa2ed1c30cb5ec22c2af08420"
+        },
+        {
+          "path": "data/campaigns/run_1621270/measurements.csv",
+          "sha256": "a8f30be2cd0162261f1bb8079bcc005f759cbd23ce6bb7774b08230ca75052ba"
+        },
+        {
+          "path": "data/campaigns/run_1621271/measurements.csv",
+          "sha256": "cfcf9f6805640868ffaed8649def67ae480eb0b6b0b87ac071e922b7a31889d8"
+        },
+        {
+          "path": "data/campaigns/run_1621272/measurements.csv",
+          "sha256": "3829ac15e42888bd320eb5b0e91edd3b8abc5f834f690f17410cd31f331e0159"
+        },
+        {
+          "path": "data/campaigns/run_1621279/measurements.csv",
+          "sha256": "ee56e25631336b3c005a4861923a79e38da6770af166f6c21d10cde65f5f6524"
+        },
+        {
+          "path": "data/campaigns/run_1621280/measurements.csv",
+          "sha256": "814d3ed8267dc3013c711a16340545b2dc17e90ae0be3450773d066b38d46007"
+        },
+        {
+          "path": "data/campaigns/run_1621281/measurements.csv",
+          "sha256": "2f085273f0d984eb55c34b4fa44c34370b1dffd525f3016d021dc5def04901d2"
+        },
+        {
+          "path": "data/campaigns/run_1621286/measurements.csv",
+          "sha256": "e198fbbf90d1f96b6f6e3066e4b308811181917a5fda824f4de7342dec05a37b"
+        },
+        {
+          "path": "data/campaigns/run_1621316/measurements.csv",
+          "sha256": "5fad1eca542ac6b7305af3c516b7e504f4f8a1c1ced04ebc28eab4b5de4c17dc"
+        },
+        {
+          "path": "data/campaigns/run_1621358/measurements.csv",
+          "sha256": "8ae50f86d0b84c7b4c6209cdb3b31789061dfcf803d0f4ddfb6bc8eda9b4db9d"
+        },
+        {
+          "path": "data/campaigns/run_1622378/measurements.csv",
+          "sha256": "85d71aae8b88860e0c38f35357928e5d25b107f9d2f5803ed78574c9eca99156"
+        },
+        {
+          "path": "data/campaigns/run_1622514/measurements.csv",
+          "sha256": "acec8404df6fd5bfc5faf991454e8170fdc0913050c6bce4f7c3606b8b59f88a"
+        },
+        {
+          "path": "data/campaigns/run_1622524/measurements.csv",
+          "sha256": "206003a36620a9104af0158aee24d91fd6191f693954e3b790024d49d89cbb23"
+        },
+        {
+          "path": "data/campaigns/run_1622525/measurements.csv",
+          "sha256": "2e04586eabc18c944ef2ce3b2af34074329b6f01bb8cdbef062d2a93d150ea82"
+        },
+        {
+          "path": "data/campaigns/run_1622528/measurements.csv",
+          "sha256": "78c4ceecfa5d73c5abd5ed262ccd99a3e02b86594e208d166c3b4a6847947f7e"
+        },
+        {
+          "path": "data/campaigns/run_1622529/measurements.csv",
+          "sha256": "13e368c2adbf02491b2268e44865a864dad3401cbaac903a22492a54043fcbde"
+        },
+        {
+          "path": "data/campaigns/run_1622530/measurements.csv",
+          "sha256": "c6793333065f9bc1e9298e0d9206ffaf8c41361876ec447b144020bc3a2b9e62"
+        },
+        {
+          "path": "data/campaigns/run_1622531/measurements.csv",
+          "sha256": "a57f1515214b8bb47c91fc250d6fc651b0ae5bb64df4dcd9133838654c0898d5"
+        },
+        {
+          "path": "data/campaigns/run_1622532/measurements.csv",
+          "sha256": "38fc116ffb75c6e4f535aa87bfbf1725aa81550d628dec92b90e2d3f662d6020"
+        },
+        {
+          "path": "data/campaigns/run_1622542/measurements.csv",
+          "sha256": "8d4d8ef3cedd5b7a566396d042b67f5bb1598fa4bc48d189e6e81d2202688a83"
+        },
+        {
+          "path": "data/campaigns/run_1622544/measurements.csv",
+          "sha256": "4b6bb7c4988e15ca7ff608a55bad33c64c999e3c3e1d9f2dff91d5687686c1dd"
+        },
+        {
+          "path": "data/campaigns/run_1622551/measurements.csv",
+          "sha256": "5ec9e6c19c7d0649ea131e90351972f3a2da9d9dbdbec367994a39aae6cfc770"
+        },
+        {
+          "path": "data/campaigns/run_1622555/measurements.csv",
+          "sha256": "71f0cb58e811d00de2786e4b8de6528607feebc5c5c0dd7a2c0f08e8e466155d"
+        },
+        {
+          "path": "data/campaigns/run_1622556/measurements.csv",
+          "sha256": "5b9d78cc5dc8a429ea773e3e0fd0cf5040c1f150dd0c19fb66fe6b2e49ba3fd2"
+        },
+        {
+          "path": "data/campaigns/run_1622558/measurements.csv",
+          "sha256": "da43420ad2dcc2d9022dd17267892fb27ca3995e3822d19c4b316b0b990779a0"
+        },
+        {
+          "path": "data/campaigns/run_1622569/measurements.csv",
+          "sha256": "0b8d6338ab6629f247199d680a348d9e93e2efb5ede1c8d452e14ca1df459c86"
+        },
+        {
+          "path": "data/campaigns/run_1622570/measurements.csv",
+          "sha256": "46720e4e95649dfac43727ce6cc841e2439dbe4c4003a64b6038392706c9f6dd"
+        },
+        {
+          "path": "data/campaigns/run_1622571/measurements.csv",
+          "sha256": "8b2e46780707b1f2172fdec58da2ca510767d5890726d9230baef9db9cecdf95"
+        },
+        {
+          "path": "data/campaigns/run_1622572/measurements.csv",
+          "sha256": "f9302bd81c5e8cd932c10d4b8b1a81b7358df232420eedc2af5f57b8d8effde2"
+        },
+        {
+          "path": "data/campaigns/run_1622574/measurements.csv",
+          "sha256": "f88f16b616d6129f26d7e447bc5042836cddf3079239e1acaab2fbbe76805d28"
+        },
+        {
+          "path": "data/campaigns/run_1622575/measurements.csv",
+          "sha256": "59f82b1ecee4eb55e6489b0324a6f8924b1750ec1827c40a5edbcefa9828a081"
+        },
+        {
+          "path": "data/campaigns/run_1622576/measurements.csv",
+          "sha256": "2a3444de2afb31a5fc0e25e660e44c80d2e14be08da143c09c27559ef0c264b6"
+        },
+        {
+          "path": "data/campaigns/run_1622577/measurements.csv",
+          "sha256": "bbad801e967ef922743799c9aa6f3c90ed921a53ed71019333a7f594756d3734"
+        },
+        {
+          "path": "data/campaigns/run_1622578/measurements.csv",
+          "sha256": "a2e4e1afea849376fb76c4af3544d2a49ca5d6561e36f3fbeeff9a59c185d04e"
+        },
+        {
+          "path": "data/campaigns/run_1622579/measurements.csv",
+          "sha256": "1ab72cdb459981f6b186411457d69ef3c3150bbbd34d176cff3ae73cebcc97a1"
+        },
+        {
+          "path": "data/campaigns/run_1622580/measurements.csv",
+          "sha256": "872fd8d4f34f8ecbe38f0f0d62e0862a01a15813ff9dd87544b90b24c1ccbf5d"
+        },
+        {
+          "path": "data/campaigns/run_1622586/measurements.csv",
+          "sha256": "4fb5e271332d3918c0132bf007b9857081b2008fa086d349ddf7177723b36ca9"
+        },
+        {
+          "path": "data/campaigns/run_1622591/measurements.csv",
+          "sha256": "2bb344969b09f880edafffdf88e513ed88bb4f450509ea90344b0fa5031cdf63"
+        },
+        {
+          "path": "data/campaigns/run_1622747/measurements.csv",
+          "sha256": "17104512bce2ebb84da5c85fdaaaaa3a6b20c6c81f234055d61fac7e125fca16"
+        },
+        {
+          "path": "data/campaigns/run_1622754/measurements.csv",
+          "sha256": "ca7af37eb6ecec794d01dde80d943e2e2164c93d835a12a839af2c8f6c2e67f4"
+        },
+        {
+          "path": "data/campaigns/run_1622759/measurements.csv",
+          "sha256": "60af0701e9e8e088082ae97775f0625994180cb223631645ccea70b82787a2e5"
+        },
+        {
+          "path": "data/campaigns/run_1622764/measurements.csv",
+          "sha256": "0776b70c1aabac5e23a3c65d7a03d8a9e868c7f5c97f10e024b42220b00b5206"
+        },
+        {
+          "path": "data/campaigns/run_1622765/measurements.csv",
+          "sha256": "43ba61632651843c3e260e715e28b721ad2ddb70527443323dfdfde7df362373"
+        },
+        {
+          "path": "data/campaigns/run_1622775/measurements.csv",
+          "sha256": "f2464af10d3ac7e83c98e0fc58d0db9e42167c25a0cec4924587811ab0105151"
+        },
+        {
+          "path": "data/campaigns/run_1622776/measurements.csv",
+          "sha256": "01922b7bd85007d73320510b78c29a2b09d67e02d1736da402f792079d008ee8"
+        },
+        {
+          "path": "data/campaigns/run_1622777/measurements.csv",
+          "sha256": "4c2cc0541aece217d140a979400bafcd83475543fa1a1c296ab917a7c6df9ae0"
+        },
+        {
+          "path": "data/campaigns/run_1622778/measurements.csv",
+          "sha256": "3b277689253fe3796251f70367b4d14b465b9ce745d44f39d894a462509fdf88"
+        },
+        {
+          "path": "data/campaigns/run_1622779/measurements.csv",
+          "sha256": "2746d5c37e1764f7f4b8b5558ac81bdc81510191982755f2b92a080390f39ef8"
+        },
+        {
+          "path": "data/campaigns/run_1622780/measurements.csv",
+          "sha256": "19fc7e3d3eedc4a17488bb486174c78cf8f60d15680ab34a1a251c47757860bc"
+        },
+        {
+          "path": "data/campaigns/run_1622786/measurements.csv",
+          "sha256": "101f608782f5de696fc4cdc3283683072ed46846241d1a5acb30caf9a444cf14"
+        },
+        {
+          "path": "data/campaigns/run_1622789/measurements.csv",
+          "sha256": "04ff86097c95d4ef9c56a742eef928228177e006d4ab6a8a12d235a6e1105203"
+        },
+        {
+          "path": "data/campaigns/run_1622800/measurements.csv",
+          "sha256": "510d13780d5ab8cdb0fd541e6cf6320316081cdc48334f4f0cb0fa7d123ccc64"
+        },
+        {
+          "path": "data/campaigns/run_1622801/measurements.csv",
+          "sha256": "3ecf73e3b78249a4163f32167f9239e90a35ebc3aaeee89a3a57bcbcc49091b9"
+        },
+        {
+          "path": "data/campaigns/run_1622868/measurements.csv",
+          "sha256": "155c13e2e553c0e3badcd8ad27d9fcc90ebcc354bc4819743cadb245c1ccb4dc"
+        },
+        {
+          "path": "data/campaigns/run_1623040/measurements.csv",
+          "sha256": "b858195b6dcce7f22e1555f096b18e037ccfefac97f16c06e5951a0849577d8b"
+        }
+      ]
+    },
+    "counters.csv.gz": {
+      "rows": 282240,
+      "sha256": "811db30e50e61ec45ac26e6d2db1ebef24a9b332ddaa627be68121c2662f7eea",
+      "sources": [
+        {
+          "path": "data/campaigns/run_1617868/counters.csv",
+          "sha256": "0df90035593e41e16e0775a1eace32d66062f5c6b3e9bd68418e94d88e65d778"
+        },
+        {
+          "path": "data/campaigns/run_1617869/counters.csv",
+          "sha256": "caf2b24b1c1b1d1a4a4a1d396bacbbd8a5e03f795b3a665a6e06967b39033bb9"
+        },
+        {
+          "path": "data/campaigns/run_1617870/counters.csv",
+          "sha256": "5eae0c60e605dd44d1fcb08d403f5b33811dde51c11adcf65a44c2a77ad48d09"
+        },
+        {
+          "path": "data/campaigns/run_1617913/counters.csv",
+          "sha256": "421570b5f5fa1d179dbf1036c7f4317f45e19cc3ba4cf59037abc551816ad92b"
+        },
+        {
+          "path": "data/campaigns/run_1617941/counters.csv",
+          "sha256": "9a437a5713993343d4243604e1a530e1cd47bbf919505a2b28d62399843de34c"
+        },
+        {
+          "path": "data/campaigns/run_1617956/counters.csv",
+          "sha256": "9be1559851689de73a93f97aaa3a24ade892fea5826074d1bd908c884824a451"
+        },
+        {
+          "path": "data/campaigns/run_1617957/counters.csv",
+          "sha256": "7849945d9174d588d5880244e5582f6f2f036d3aabc57b0feb0252e4f2aaa751"
+        },
+        {
+          "path": "data/campaigns/run_1618220/counters.csv",
+          "sha256": "ccc97f0442129b974c4194c018992c0cfbb02176fab5413023e47d1fa9e71906"
+        },
+        {
+          "path": "data/campaigns/run_1618221/counters.csv",
+          "sha256": "3efaf1f084c1b15de84677ac94d6aa0288b73b603e674eef76c9e72011b246c5"
+        },
+        {
+          "path": "data/campaigns/run_1618222/counters.csv",
+          "sha256": "d086d9ce3b60b75a95a0dba808e1ee66834d3a140ecc521da5010b4ccb200da4"
+        },
+        {
+          "path": "data/campaigns/run_1618223/counters.csv",
+          "sha256": "5a330dfee11ba2e2a26fd8e487127494a4672ae248a6fa6723172489df5abf97"
+        },
+        {
+          "path": "data/campaigns/run_1618224/counters.csv",
+          "sha256": "47baabaa0330b4c97db017c11ba6e832a9f4ffac0187085ee97b2bc1161e12a8"
+        },
+        {
+          "path": "data/campaigns/run_1618228/counters.csv",
+          "sha256": "4d77704e32ddbbb79004fa4e8e866260d374baecdebf3a482ffbc1f16f84fbde"
+        },
+        {
+          "path": "data/campaigns/run_1618234/counters.csv",
+          "sha256": "b718f921f7b2f4509b261ba48f590b2e43ce8245e5ee8ff646c186a8dde53b60"
+        },
+        {
+          "path": "data/campaigns/run_1618235/counters.csv",
+          "sha256": "bc69ccf08662f2512c67acc73bb255ca7fa2fa58cfd2e6a567f248c07b554f65"
+        },
+        {
+          "path": "data/campaigns/run_1618330/counters.csv",
+          "sha256": "a48c9affb6ab8c3ca5a5c8afbcf6af3373a648fce0e25ff8fdabf84809423b2d"
+        },
+        {
+          "path": "data/campaigns/run_1618383/counters.csv",
+          "sha256": "9f90ac30549c49837b1a44063fa7ef956b96770cd4e78a1f0b5d135395ca541d"
+        },
+        {
+          "path": "data/campaigns/run_1618405/counters.csv",
+          "sha256": "c22c5ba54e32444dc66294fc50422d56b2e5808a027115fe102bdedc44266e2a"
+        },
+        {
+          "path": "data/campaigns/run_1618407/counters.csv",
+          "sha256": "b97c25e8286d18dbdf77bb8412215bfad69ae389fb3bea69be4f0fb53f4589b4"
+        },
+        {
+          "path": "data/campaigns/run_1618415/counters.csv",
+          "sha256": "dac798f987d457b16ec638dd8daa49605edeb13394812146875261abd0094daf"
+        },
+        {
+          "path": "data/campaigns/run_1618430/counters.csv",
+          "sha256": "e570c2a2f5df764ffab6ab13750dd853a1c23b62cb7917f6e3c7958ec751ab71"
+        },
+        {
+          "path": "data/campaigns/run_1618438/counters.csv",
+          "sha256": "6c01f5541b247988f993bcc7280237dabc28e9972f2703511f6075c5ec3f6274"
+        },
+        {
+          "path": "data/campaigns/run_1618456/counters.csv",
+          "sha256": "2d361965a554bf15122bef7059802a8e2007ff87de70e0002c166b726cd17d85"
+        },
+        {
+          "path": "data/campaigns/run_1618459/counters.csv",
+          "sha256": "84e8584ffc0b0e0c1e0a454d3deac3079bef3281a7cb147811da538290e4fab1"
+        },
+        {
+          "path": "data/campaigns/run_1618545/counters.csv",
+          "sha256": "4b46ad1a3d23edf195d0cbb224c009a482560dfcc0fb16250614360b1d40abe2"
+        },
+        {
+          "path": "data/campaigns/run_1618578/counters.csv",
+          "sha256": "27675c2227ded3105c4dfd4ddddfbe2ff21f6c214c06b6a617343f77ea1af301"
+        },
+        {
+          "path": "data/campaigns/run_1618599/counters.csv",
+          "sha256": "10a042352b6516773dbb00a4839699e1e7787e9e03dd85c12717256f18990ccd"
+        },
+        {
+          "path": "data/campaigns/run_1618609/counters.csv",
+          "sha256": "7f1abf879f1d7c4062977ef6bcaa433d7287ba6e5a2cb6cc1a68a4aa9cce5253"
+        },
+        {
+          "path": "data/campaigns/run_1618663/counters.csv",
+          "sha256": "c173bbf443eddfc2aec8d1a3bbbbfba656a10126bd04dccc2b062d01962885db"
+        },
+        {
+          "path": "data/campaigns/run_1619261/counters.csv",
+          "sha256": "15f621aeba09541a4f2899c5e12eace87c0eb4e6f60bbe915bc6761bd544e8ef"
+        },
+        {
+          "path": "data/campaigns/run_1619442/counters.csv",
+          "sha256": "f49fe181148a9b02aed9287e002f8d460ae094c8fc61a3acb613b745060cd099"
+        },
+        {
+          "path": "data/campaigns/run_1619563/counters.csv",
+          "sha256": "7b60461882c047220f44dd40ba6829d5c6eb8320fed3b64802880186f168908f"
+        },
+        {
+          "path": "data/campaigns/run_1619564/counters.csv",
+          "sha256": "8b432925269a1d53fbe84200a4a644af13ded91aadb3291ba5a71ecff8909698"
+        },
+        {
+          "path": "data/campaigns/run_1619565/counters.csv",
+          "sha256": "6036e1e3cbe45ad0ca15483b7d44bc78e0196bf6f4e891081f94d899937aba4b"
+        },
+        {
+          "path": "data/campaigns/run_1619575/counters.csv",
+          "sha256": "fa503cd7426b69bb06c002ae35301180f987b97ebfc8ce4a9a57499598388ab0"
+        },
+        {
+          "path": "data/campaigns/run_1619603/counters.csv",
+          "sha256": "11276e578d1e3fa044966c5ee6f424241f08a45b0803070904d98960829101d8"
+        },
+        {
+          "path": "data/campaigns/run_1619652/counters.csv",
+          "sha256": "b58f25a036bc0f6f61d53866607c83f275418bffbabf7d9f88af0f7a80f11528"
+        },
+        {
+          "path": "data/campaigns/run_1619725/counters.csv",
+          "sha256": "fd84dbb0d94dd381efd47dcb0bf9df0fcc9467c948218ac4daabbe055a531826"
+        },
+        {
+          "path": "data/campaigns/run_1620949/counters.csv",
+          "sha256": "9d15ea4cd79fec19acd0cafd57c22ea5a242cef1717b137bebb5e153c8d1ceea"
+        },
+        {
+          "path": "data/campaigns/run_1621239/counters.csv",
+          "sha256": "7db20bb42c9f7a0e323ad943af1c00171987a09195a38bb7708094a2088aa2e9"
+        },
+        {
+          "path": "data/campaigns/run_1621262/counters.csv",
+          "sha256": "6836b7ed29eae11cde91e09bbcedc930234bfbf398a642b3a4a377a91dddf106"
+        },
+        {
+          "path": "data/campaigns/run_1621266/counters.csv",
+          "sha256": "567db6229f6be422ce900f64b63c6e9c99df9c2cce82b659d2707d1904258a6c"
+        },
+        {
+          "path": "data/campaigns/run_1621267/counters.csv",
+          "sha256": "e708e6057aff6eb4ef290a4b90ca92969b88b9fd9f1e4c50633062459777a20a"
+        },
+        {
+          "path": "data/campaigns/run_1621268/counters.csv",
+          "sha256": "65920fff6bce8f7d2c3959374e08802b6043d996c5dff0836181083aa94a2d39"
+        },
+        {
+          "path": "data/campaigns/run_1621270/counters.csv",
+          "sha256": "0e5dd2362aea19320d970bfa8cbc3d6e4a6e9e9c47634977c43426a3b196e163"
+        },
+        {
+          "path": "data/campaigns/run_1621271/counters.csv",
+          "sha256": "a216cee9a38995493782c20eeb9985731aaba33de10b2acf0c755b4d1ee3c3ce"
+        },
+        {
+          "path": "data/campaigns/run_1621272/counters.csv",
+          "sha256": "f8054b2b34cc4843bd81a80fba49b5f92b54c59953b791a83b26dc722c7a34d3"
+        },
+        {
+          "path": "data/campaigns/run_1621279/counters.csv",
+          "sha256": "ebed55fa3598230337744e5379a78c5425e409101cfc7f4cd9fd0484933c500d"
+        },
+        {
+          "path": "data/campaigns/run_1621280/counters.csv",
+          "sha256": "55b58f0ff9cfca949e49a6f85ed431ef1bff602e7cef483fc47faeca0bf099ff"
+        },
+        {
+          "path": "data/campaigns/run_1621281/counters.csv",
+          "sha256": "85830ee1ec47a20baa37f380b86c3fa1f5b5522da80e524d96dbe00eb8e03858"
+        },
+        {
+          "path": "data/campaigns/run_1621286/counters.csv",
+          "sha256": "eb83ad1b063514383fe8c3077abe71ec9a92cbc6efe503fc29bd710b1c17ab7b"
+        },
+        {
+          "path": "data/campaigns/run_1621316/counters.csv",
+          "sha256": "9eefda360dbd0cd29e198396ce0c293dd2d7b34fdb879b6fa4fd910883cf2400"
+        },
+        {
+          "path": "data/campaigns/run_1621358/counters.csv",
+          "sha256": "60b427836645ae97f880ebceddeaec2659243952bbbe1164f19ccb61a5eadc5f"
+        },
+        {
+          "path": "data/campaigns/run_1622378/counters.csv",
+          "sha256": "6a92bbbf87db834680e95cfbc53086830f884d4fcc0eb8aba91cc675566294eb"
+        },
+        {
+          "path": "data/campaigns/run_1622514/counters.csv",
+          "sha256": "00fd069a1e186a231867b68aba289d5156076f82ada5eb1b41adf5b8bd913b54"
+        },
+        {
+          "path": "data/campaigns/run_1622524/counters.csv",
+          "sha256": "83766e0d9b117bfa1b9be0142c30e4117888962c1bf2be1f3cea03ec961abf78"
+        },
+        {
+          "path": "data/campaigns/run_1622525/counters.csv",
+          "sha256": "0e5c9adfdf659c9f50b89b18f0a02824f2166e09d6717a1ed9114c63e709643d"
+        },
+        {
+          "path": "data/campaigns/run_1622528/counters.csv",
+          "sha256": "f475c1701dbbc44ca982f17ba94302160d11d3bee341e94eabc774863cb0cfdd"
+        },
+        {
+          "path": "data/campaigns/run_1622529/counters.csv",
+          "sha256": "fe7dc64c22072c045d059a11c56ab017e68ab4f8f52b7af3dbcb6425fc716b9b"
+        },
+        {
+          "path": "data/campaigns/run_1622530/counters.csv",
+          "sha256": "c45a896402ea914a8fe498407255d341e544eeee7d6c73183087a6712c20c098"
+        },
+        {
+          "path": "data/campaigns/run_1622531/counters.csv",
+          "sha256": "7afdfa29dbcc685543632211346f6044b6a09febb0d691e9cba34ff35389024a"
+        },
+        {
+          "path": "data/campaigns/run_1622532/counters.csv",
+          "sha256": "de080259ca391836fa1aac575a90431a8044f5185f37913816bb44c1cf636268"
+        },
+        {
+          "path": "data/campaigns/run_1622542/counters.csv",
+          "sha256": "e8d84d4605dfa7f567ca2d9c6d733fb9bf02bc8f5fc6b6b65ec7bc2aeeb5455d"
+        },
+        {
+          "path": "data/campaigns/run_1622544/counters.csv",
+          "sha256": "3de105cf5bad5f1edee44e5b7c805a477ae58259a38db41de08f61b8ffe94e10"
+        },
+        {
+          "path": "data/campaigns/run_1622551/counters.csv",
+          "sha256": "692e8b3031daefb16165daf12a67ebd41cb1295852fd21ca20d5c58ed36c3c89"
+        },
+        {
+          "path": "data/campaigns/run_1622555/counters.csv",
+          "sha256": "ccccb3e4c75e00a0e196f1129bf56e8bbf3be41b8bce3ecaa4c0f19e1c189562"
+        },
+        {
+          "path": "data/campaigns/run_1622556/counters.csv",
+          "sha256": "6f8a76b10d46cb90000dc7519f75605a5b97dd2cdec5de36e75d23ba82b8c3dc"
+        },
+        {
+          "path": "data/campaigns/run_1622558/counters.csv",
+          "sha256": "5549e07ab5e6869962c40dbf823f66c12cc0e417e53498df34756d7b34fbfa4c"
+        },
+        {
+          "path": "data/campaigns/run_1622569/counters.csv",
+          "sha256": "d408f7be7776c62ac003686d4d241232648625e89e105fc6181eef44f742eb77"
+        },
+        {
+          "path": "data/campaigns/run_1622570/counters.csv",
+          "sha256": "cf375d45f22995962236a7ac79444d353e9e4947d55db63fde19d3fc6f36d398"
+        },
+        {
+          "path": "data/campaigns/run_1622571/counters.csv",
+          "sha256": "4bdf05c5dae2d0044a5cfe033e9e4ec2c614c8c54091491a5ff628e255712a61"
+        },
+        {
+          "path": "data/campaigns/run_1622572/counters.csv",
+          "sha256": "a477ef9128ac120c962588b25903855aca7dc460df4e57903fd80d726c547c68"
+        },
+        {
+          "path": "data/campaigns/run_1622574/counters.csv",
+          "sha256": "e64879c4eb9e0341deb6ec9b54400b459c92be47eaba3b1147841a3679284ed5"
+        },
+        {
+          "path": "data/campaigns/run_1622575/counters.csv",
+          "sha256": "1880ccad373cc3a01ca2e7f541b9cb40ff03833164407031c16b8d8575a51362"
+        },
+        {
+          "path": "data/campaigns/run_1622576/counters.csv",
+          "sha256": "5bc0e80520aea1f1a9f2394fade74378bc78f97dda44446fbf3ddf2e76697120"
+        },
+        {
+          "path": "data/campaigns/run_1622577/counters.csv",
+          "sha256": "d5f9da15b13dd3fd14404b620e6599440fb9f3f020751d9e64d1631f62dba553"
+        },
+        {
+          "path": "data/campaigns/run_1622578/counters.csv",
+          "sha256": "5f3658ac09ed1255d1beeb94927c22115ba170c98d653effa186a75f42bf17d1"
+        },
+        {
+          "path": "data/campaigns/run_1622579/counters.csv",
+          "sha256": "d192aef4a2e6b3edcd7082ec4d08eec7b54fd4d9c313f598e68b6c2dc4500d73"
+        },
+        {
+          "path": "data/campaigns/run_1622580/counters.csv",
+          "sha256": "bff2d52e2e74e99e44998a573212c837830d84c36e7fda0c906c74fe03afa0c5"
+        },
+        {
+          "path": "data/campaigns/run_1622586/counters.csv",
+          "sha256": "9220bb1492691501626d096ddae55fca7574c17f1611411545c221bb50b25d12"
+        },
+        {
+          "path": "data/campaigns/run_1622591/counters.csv",
+          "sha256": "fdfadf3120e7a387e664af7820d51389fb085679432c4278c298c3d9e1a02c62"
+        },
+        {
+          "path": "data/campaigns/run_1622747/counters.csv",
+          "sha256": "0a6c4691c0ac3037d120bdec049033788612765639e8cee2d043e9e49d18d4b5"
+        },
+        {
+          "path": "data/campaigns/run_1622754/counters.csv",
+          "sha256": "59d68c653a4ff08fd9d27f080b54a70ae157aff4cf6313c62bbaa62f8f0ac175"
+        },
+        {
+          "path": "data/campaigns/run_1622759/counters.csv",
+          "sha256": "2c2e0b7c221434e64de2c134969f6d31a8136e567c158eaf11f8e56bcfbb74f3"
+        },
+        {
+          "path": "data/campaigns/run_1622764/counters.csv",
+          "sha256": "d2380e3492ad9f3e90d2e88b1ebd57e9c256fda4dc1f5156edf3b995fa46fa5a"
+        },
+        {
+          "path": "data/campaigns/run_1622765/counters.csv",
+          "sha256": "23655e4920c438d3f4f65054162efa8a30d9bb9ea7d843bfc62c1625698de5ee"
+        },
+        {
+          "path": "data/campaigns/run_1622775/counters.csv",
+          "sha256": "dd9562c770bb6409653e49c61665a599d8818592acce5e09d1f6855c0acb4b51"
+        },
+        {
+          "path": "data/campaigns/run_1622776/counters.csv",
+          "sha256": "1c10845534e9ffc3f862f92cbfa05539299f534ec3b2df5e4f4867dff6dc1fee"
+        },
+        {
+          "path": "data/campaigns/run_1622777/counters.csv",
+          "sha256": "107676ab1a16d6637c31f3c0a701b8054c8a72554b9fbb1f75fee02450a8cc08"
+        },
+        {
+          "path": "data/campaigns/run_1622778/counters.csv",
+          "sha256": "1f18d7ad97e78463ccb99bee12425775141ceaaa5d90904dfc4a4dee629fb089"
+        },
+        {
+          "path": "data/campaigns/run_1622779/counters.csv",
+          "sha256": "965d9c7f9e5f5fd6486a11a36f6b121a5f86094499e8c330e7bebd60f6818a1d"
+        },
+        {
+          "path": "data/campaigns/run_1622780/counters.csv",
+          "sha256": "32e089506693f2a3d3ae1b304913bcef8e22094794a14f3c3918fe59ef585ca5"
+        },
+        {
+          "path": "data/campaigns/run_1622786/counters.csv",
+          "sha256": "ad341c61d873261a026d20f16a3dc6503e1c4f741a0df4844c012306894afe3e"
+        },
+        {
+          "path": "data/campaigns/run_1622789/counters.csv",
+          "sha256": "cfbc1c2ba1da0ca9a45e349b86d3e5c9e56fc3fb55e6758f31307c213851ee5b"
+        },
+        {
+          "path": "data/campaigns/run_1622800/counters.csv",
+          "sha256": "b9ba22e14d8bdb6959c8892b18ee024bfce464c52d2ca66a307c6f1cac05d3b3"
+        },
+        {
+          "path": "data/campaigns/run_1622801/counters.csv",
+          "sha256": "0c6fd4dbfe1b310cb85c7ce86ef54968a6a346bcceab9495d6892dd439795df9"
+        },
+        {
+          "path": "data/campaigns/run_1622868/counters.csv",
+          "sha256": "298f523a616a74968b702870cc1b900344f5d50e1ca1d0f6f9a146d0752026a9"
+        },
+        {
+          "path": "data/campaigns/run_1623040/counters.csv",
+          "sha256": "4ec74b068b366e125f16ef7ecddb412131ea32d27a7ac2530c02bc980dc05a48"
+        }
+      ]
+    }
+  },
+  "jobs": [
+    {
+      "status": "complete",
+      "job_id": "1617868",
+      "compiler": "GCC_9.3.1",
+      "stage": "all"
+    },
+    {
+      "stage": "all",
+      "compiler": "IBM_XL_C++",
+      "job_id": "1617869",
+      "status": "complete"
+    },
+    {
+      "status": "complete",
+      "job_id": "1617870",
+      "compiler": "GCC_9.3.1",
+      "stage": "all"
+    },
+    {
+      "job_id": "1617913",
+      "status": "complete",
+      "compiler": "IBM_XL_C++",
+      "stage": "all"
+    },
+    {
+      "status": "complete",
+      "compiler": "GCC_9.3.1",
+      "stage": "all",
+      "job_id": "1617941"
+    },
+    {
+      "stage": "all",
+      "job_id": "1617956",
+      "status": "complete",
+      "compiler": "IBM_XL_C++"
+    },
+    {
+      "compiler": "GCC_9.3.1",
+      "status": "complete",
+      "stage": "all",
+      "job_id": "1617957"
+    },
+    {
+      "status": "complete",
+      "compiler": "IBM_XL_C++",
+      "stage": "all",
+      "job_id": "1618220"
+    },
+    {
+      "status": "complete",
+      "compiler": "GCC_9.3.1",
+      "job_id": "1618221",
+      "stage": "all"
+    },
+    {
+      "compiler": "IBM_XL_C++",
+      "stage": "all",
+      "status": "complete",
+      "job_id": "1618222"
+    },
+    {
+      "job_id": "1618223",
+      "stage": "all",
+      "status": "complete",
+      "compiler": "GCC_9.3.1"
+    },
+    {
+      "job_id": "1618224",
+      "compiler": "IBM_XL_C++",
+      "status": "complete",
+      "stage": "all"
+    },
+    {
+      "status": "complete",
+      "stage": "all",
+      "compiler": "GCC_9.3.1",
+      "job_id": "1618228"
+    },
+    {
+      "compiler": "IBM_XL_C++",
+      "status": "complete",
+      "stage": "all",
+      "job_id": "1618234"
+    },
+    {
+      "job_id": "1618235",
+      "status": "complete",
+      "compiler": "GCC_9.3.1",
+      "stage": "all"
+    },
+    {
+      "stage": "all",
+      "compiler": "IBM_XL_C++",
+      "job_id": "1618330",
+      "status": "complete"
+    },
+    {
+      "status": "complete",
+      "job_id": "1618383",
+      "stage": "all",
+      "compiler": "GCC_9.3.1"
+    },
+    {
+      "stage": "all",
+      "compiler": "IBM_XL_C++",
+      "status": "complete",
+      "job_id": "1618405"
+    },
+    {
+      "compiler": "GCC_9.3.1",
+      "job_id": "1618407",
+      "status": "complete",
+      "stage": "all"
+    },
+    {
+      "status": "complete",
+      "compiler": "IBM_XL_C++",
+      "job_id": "1618415",
+      "stage": "all"
+    },
+    {
+      "job_id": "1618430",
+      "status": "complete",
+      "stage": "all",
+      "compiler": "GCC_9.3.1"
+    },
+    {
+      "stage": "all",
+      "compiler": "IBM_XL_C++",
+      "status": "complete",
+      "job_id": "1618438"
+    },
+    {
+      "status": "complete",
+      "compiler": "GCC_9.3.1",
+      "stage": "all",
+      "job_id": "1618456"
+    },
+    {
+      "stage": "all",
+      "job_id": "1618459",
+      "status": "complete",
+      "compiler": "IBM_XL_C++"
+    },
+    {
+      "job_id": "1618545",
+      "status": "complete",
+      "compiler": "GCC_9.3.1",
+      "stage": "all"
+    },
+    {
+      "status": "complete",
+      "job_id": "1618578",
+      "stage": "all",
+      "compiler": "IBM_XL_C++"
+    },
+    {
+      "status": "complete",
+      "compiler": "GCC_9.3.1",
+      "job_id": "1618599",
+      "stage": "all"
+    },
+    {
+      "compiler": "IBM_XL_C++",
+      "status": "complete",
+      "stage": "all",
+      "job_id": "1618609"
+    },
+    {
+      "status": "complete",
+      "job_id": "1618663",
+      "stage": "all",
+      "compiler": "GCC_9.3.1"
+    },
+    {
+      "stage": "all",
+      "status": "complete",
+      "compiler": "IBM_XL_C++",
+      "job_id": "1619261"
+    },
+    {
+      "compiler": "GCC_9.3.1",
+      "status": "complete",
+      "stage": "all",
+      "job_id": "1619442"
+    },
+    {
+      "compiler": "IBM_XL_C++",
+      "job_id": "1619563",
+      "status": "complete",
+      "stage": "all"
+    },
+    {
+      "status": "complete",
+      "compiler": "GCC_9.3.1",
+      "job_id": "1619564",
+      "stage": "all"
+    },
+    {
+      "job_id": "1619565",
+      "stage": "all",
+      "compiler": "IBM_XL_C++",
+      "status": "complete"
+    },
+    {
+      "compiler": "GCC_9.3.1",
+      "stage": "all",
+      "status": "complete",
+      "job_id": "1619575"
+    },
+    {
+      "compiler": "IBM_XL_C++",
+      "stage": "all",
+      "status": "complete",
+      "job_id": "1619603"
+    },
+    {
+      "stage": "all",
+      "compiler": "GCC_9.3.1",
+      "status": "complete",
+      "job_id": "1619652"
+    },
+    {
+      "status": "complete",
+      "compiler": "IBM_XL_C++",
+      "job_id": "1619725",
+      "stage": "all"
+    },
+    {
+      "status": "complete",
+      "stage": "all",
+      "job_id": "1620949",
+      "compiler": "GCC_9.3.1"
+    },
+    {
+      "job_id": "1621239",
+      "status": "complete",
+      "compiler": "IBM_XL_C++",
+      "stage": "all"
+    },
+    {
+      "status": "complete",
+      "compiler": "GCC_9.3.1",
+      "job_id": "1621262",
+      "stage": "all"
+    },
+    {
+      "status": "complete",
+      "job_id": "1621266",
+      "stage": "all",
+      "compiler": "IBM_XL_C++"
+    },
+    {
+      "compiler": "GCC_9.3.1",
+      "status": "complete",
+      "job_id": "1621267",
+      "stage": "all"
+    },
+    {
+      "compiler": "IBM_XL_C++",
+      "stage": "all",
+      "status": "complete",
+      "job_id": "1621268"
+    },
+    {
+      "stage": "all",
+      "job_id": "1621270",
+      "status": "complete",
+      "compiler": "GCC_9.3.1"
+    },
+    {
+      "status": "complete",
+      "compiler": "IBM_XL_C++",
+      "stage": "all",
+      "job_id": "1621271"
+    },
+    {
+      "job_id": "1621272",
+      "stage": "all",
+      "compiler": "GCC_9.3.1",
+      "status": "complete"
+    },
+    {
+      "job_id": "1621279",
+      "status": "complete",
+      "compiler": "IBM_XL_C++",
+      "stage": "all"
+    },
+    {
+      "stage": "all",
+      "job_id": "1621280",
+      "status": "complete",
+      "compiler": "GCC_9.3.1"
+    },
+    {
+      "job_id": "1621281",
+      "status": "complete",
+      "compiler": "IBM_XL_C++",
+      "stage": "all"
+    },
+    {
+      "compiler": "GCC_9.3.1",
+      "status": "complete",
+      "stage": "all",
+      "job_id": "1621286"
+    },
+    {
+      "stage": "all",
+      "status": "complete",
+      "job_id": "1621316",
+      "compiler": "IBM_XL_C++"
+    },
+    {
+      "status": "complete",
+      "compiler": "GCC_9.3.1",
+      "job_id": "1621358",
+      "stage": "all"
+    },
+    {
+      "job_id": "1622378",
+      "compiler": "IBM_XL_C++",
+      "stage": "all",
+      "status": "complete"
+    },
+    {
+      "compiler": "GCC_9.3.1",
+      "status": "complete",
+      "stage": "all",
+      "job_id": "1622514"
+    },
+    {
+      "job_id": "1622524",
+      "status": "complete",
+      "stage": "all",
+      "compiler": "IBM_XL_C++"
+    },
+    {
+      "job_id": "1622525",
+      "status": "complete",
+      "stage": "all",
+      "compiler": "GCC_9.3.1"
+    },
+    {
+      "job_id": "1622528",
+      "status": "complete",
+      "compiler": "IBM_XL_C++",
+      "stage": "all"
+    },
+    {
+      "status": "complete",
+      "job_id": "1622529",
+      "compiler": "GCC_9.3.1",
+      "stage": "all"
+    },
+    {
+      "compiler": "IBM_XL_C++",
+      "status": "complete",
+      "job_id": "1622530",
+      "stage": "all"
+    },
+    {
+      "compiler": "GCC_9.3.1",
+      "job_id": "1622531",
+      "stage": "all",
+      "status": "complete"
+    },
+    {
+      "stage": "all",
+      "status": "complete",
+      "compiler": "IBM_XL_C++",
+      "job_id": "1622532"
+    },
+    {
+      "job_id": "1622542",
+      "status": "complete",
+      "stage": "all",
+      "compiler": "GCC_9.3.1"
+    },
+    {
+      "job_id": "1622544",
+      "stage": "all",
+      "status": "complete",
+      "compiler": "IBM_XL_C++"
+    },
+    {
+      "job_id": "1622551",
+      "stage": "all",
+      "compiler": "GCC_9.3.1",
+      "status": "complete"
+    },
+    {
+      "job_id": "1622555",
+      "compiler": "IBM_XL_C++",
+      "status": "complete",
+      "stage": "all"
+    },
+    {
+      "stage": "all",
+      "compiler": "GCC_9.3.1",
+      "status": "complete",
+      "job_id": "1622556"
+    },
+    {
+      "stage": "all",
+      "status": "complete",
+      "compiler": "IBM_XL_C++",
+      "job_id": "1622558"
+    },
+    {
+      "compiler": "GCC_9.3.1",
+      "job_id": "1622569",
+      "status": "complete",
+      "stage": "all"
+    },
+    {
+      "status": "complete",
+      "compiler": "IBM_XL_C++",
+      "job_id": "1622570",
+      "stage": "all"
+    },
+    {
+      "status": "complete",
+      "stage": "all",
+      "job_id": "1622571",
+      "compiler": "GCC_9.3.1"
+    },
+    {
+      "status": "complete",
+      "compiler": "IBM_XL_C++",
+      "stage": "all",
+      "job_id": "1622572"
+    },
+    {
+      "job_id": "1622574",
+      "stage": "all",
+      "status": "complete",
+      "compiler": "GCC_9.3.1"
+    },
+    {
+      "status": "complete",
+      "compiler": "IBM_XL_C++",
+      "stage": "all",
+      "job_id": "1622575"
+    },
+    {
+      "job_id": "1622576",
+      "status": "complete",
+      "compiler": "GCC_9.3.1",
+      "stage": "all"
+    },
+    {
+      "status": "complete",
+      "compiler": "IBM_XL_C++",
+      "job_id": "1622577",
+      "stage": "all"
+    },
+    {
+      "stage": "all",
+      "job_id": "1622578",
+      "compiler": "GCC_9.3.1",
+      "status": "complete"
+    },
+    {
+      "status": "complete",
+      "stage": "all",
+      "compiler": "IBM_XL_C++",
+      "job_id": "1622579"
+    },
+    {
+      "compiler": "GCC_9.3.1",
+      "job_id": "1622580",
+      "status": "complete",
+      "stage": "all"
+    },
+    {
+      "status": "complete",
+      "compiler": "IBM_XL_C++",
+      "job_id": "1622586",
+      "stage": "all"
+    },
+    {
+      "compiler": "GCC_9.3.1",
+      "job_id": "1622591",
+      "status": "complete",
+      "stage": "all"
+    },
+    {
+      "job_id": "1622747",
+      "status": "complete",
+      "compiler": "IBM_XL_C++",
+      "stage": "all"
+    },
+    {
+      "compiler": "GCC_9.3.1",
+      "stage": "all",
+      "job_id": "1622754",
+      "status": "complete"
+    },
+    {
+      "status": "complete",
+      "compiler": "IBM_XL_C++",
+      "job_id": "1622759",
+      "stage": "all"
+    },
+    {
+      "job_id": "1622764",
+      "status": "complete",
+      "compiler": "GCC_9.3.1",
+      "stage": "all"
+    },
+    {
+      "status": "complete",
+      "stage": "all",
+      "compiler": "IBM_XL_C++",
+      "job_id": "1622765"
+    },
+    {
+      "compiler": "GCC_9.3.1",
+      "job_id": "1622775",
+      "status": "complete",
+      "stage": "all"
+    },
+    {
+      "job_id": "1622776",
+      "compiler": "IBM_XL_C++",
+      "status": "complete",
+      "stage": "all"
+    },
+    {
+      "compiler": "GCC_9.3.1",
+      "job_id": "1622777",
+      "status": "complete",
+      "stage": "all"
+    },
+    {
+      "compiler": "IBM_XL_C++",
+      "status": "complete",
+      "job_id": "1622778",
+      "stage": "all"
+    },
+    {
+      "status": "complete",
+      "compiler": "GCC_9.3.1",
+      "stage": "all",
+      "job_id": "1622779"
+    },
+    {
+      "job_id": "1622780",
+      "status": "complete",
+      "compiler": "IBM_XL_C++",
+      "stage": "all"
+    },
+    {
+      "status": "complete",
+      "compiler": "GCC_9.3.1",
+      "job_id": "1622786",
+      "stage": "all"
+    },
+    {
+      "job_id": "1622789",
+      "stage": "all",
+      "status": "complete",
+      "compiler": "IBM_XL_C++"
+    },
+    {
+      "status": "complete",
+      "compiler": "GCC_9.3.1",
+      "stage": "all",
+      "job_id": "1622800"
+    },
+    {
+      "stage": "all",
+      "compiler": "IBM_XL_C++",
+      "status": "complete",
+      "job_id": "1622801"
+    },
+    {
+      "stage": "all",
+      "status": "complete",
+      "job_id": "1622868",
+      "compiler": "GCC_9.3.1"
+    },
+    {
+      "job_id": "1623040",
+      "status": "complete",
+      "compiler": "IBM_XL_C++",
+      "stage": "all"
+    }
+  ],
+  "artifacts": {
+    "compilation/gcc/disassembly.log": "f3876d267a3207d95da9fc1d9c90a2cd9c83eb90b60cc5efb47009be5483611f",
+    "compilation/gcc/stream": "f6e66ed65c7b418af365b768b6817f3538d857072889e9d385077cd2797ec50c",
+    "compilation/gcc/version.log": "e75bb98126852a625c8cea2b1bc9094d3db5b558eecbf75b63b5a6fdbea6ad8b",
+    "compilation/xl/disassembly.log": "9147b8ebe00b3524d3828353b2c031da0db26ba608f8089f7b52315799a29ee9",
+    "compilation/xl/stream": "6e9cb041d4a6581c152a02d5f74dbaaba878f578f9721a782003a9e61673e561",
+    "compilation/xl/version.log": "7b7bbcfa28d7be82af3c819ef16ed6565a1aa79fc7eeefd11e90599f26c89db0",
+    "counters.csv.gz": "811db30e50e61ec45ac26e6d2db1ebef24a9b332ddaa627be68121c2662f7eea",
+    "measurements.csv.gz": "c53dbf9a329841b762a872c0fb30b0cf8287f382b5f68abd686a5840aadb420e",
+    "perf_checks/affinity/gcc_10cores_1p9.affinity.csv": "c4c8e71085cae661b2f0505df74629d5099cc0b0a4300d8a6999cae657fc86d4",
+    "perf_checks/affinity/gcc_10cores_5p5.affinity.csv": "076c75f1b8d5add5027fc2a432d91772f02ff77447fa46e60ff7586f1d808a85",
+    "perf_checks/affinity/gcc_10cores_9p1.affinity.csv": "2d94ce9252f55772ff0b06bb62e37dc92c2ccc53a30d85c5f1b726ead7c9262a",
+    "perf_checks/affinity/gcc_20cores_10p10.affinity.csv": "d34ba816d653b57f0c455098fb124dedf6d3ba47ba87eab1876c9b7a14ead951",
+    "perf_checks/affinity/gcc_20threads_0p20_smt2.affinity.csv": "681c50b4136ab3c934cbcd5d891715db714909e05de82f6f7223659158eb6980",
+    "perf_checks/affinity/gcc_20threads_20p0_smt2.affinity.csv": "ed865c47961a2bdfa3bc63e21ba7954c549f735551b1233c3b7e399df1828689",
+    "perf_checks/affinity/gcc_4cores_1p3.affinity.csv": "79dc6fc9e811217f3410112af02d01c4aad0871080448e1e7d789cff00d170d1",
+    "perf_checks/affinity/gcc_4cores_2p2.affinity.csv": "4a260019220dbbf2b6ce19be412865febeebc2500998fa92c791290171e545ac",
+    "perf_checks/affinity/gcc_4cores_3p1.affinity.csv": "5c6514ea7ec609cc7d99b471c6dc0f2d633a237c43d237618f77a0267c1a3562",
+    "perf_checks/affinity/xl_10cores_1p9.affinity.csv": "3831115d11e4d3ca23a1b5503fb0073fa5c2cbe84f0f20e085dce2ce366d886b",
+    "perf_checks/affinity/xl_10cores_5p5.affinity.csv": "debda00ef031c87c9513810ef3bf6a66a27520be888527a6fc55b75c86584784",
+    "perf_checks/affinity/xl_10cores_9p1.affinity.csv": "967ea4233c5065be67dfa988996442861ee2cb073138479c1c11efe0d38b5f69",
+    "perf_checks/affinity/xl_20cores_10p10.affinity.csv": "ca24b4bdd5d60d2f09089ba256205d8eefb228459a1a2ed03c72a4eff4719e60",
+    "perf_checks/affinity/xl_20threads_0p20_smt2.affinity.csv": "54624b69eba01544dbc9fe7b6ea3c6941c2019e11b7606f43a9249f5b23a3d5f",
+    "perf_checks/affinity/xl_20threads_20p0_smt2.affinity.csv": "35fa8809ca5739bc5f70c3bd07924b293af6bc967d9b3da0fff35cb391d59da3",
+    "perf_checks/affinity/xl_4cores_1p3.affinity.csv": "0ed3c5cb5b6f1c0087e55d147a5fcb91f9d19904838118a1a03ff173200976cd",
+    "perf_checks/affinity/xl_4cores_2p2.affinity.csv": "94ad99f0879d7576f6eb63f888e7ae8f9b960d765a41dcdce343286b90236544",
+    "perf_checks/affinity/xl_4cores_3p1.affinity.csv": "df9ba1cedfdec31ab7dbfb8d5ae908cce2dfaa6bdbadb95844192fba39255ec9",
+    "perf_checks/affinity_summary.csv": "bbd2609da0754299175b6b99798b37bb10a851008d595670aa7729b653a010f7",
+    "perf_checks/complete.json": "aba29a8c56ca2ab8fe817319f8c454acd204fa746e473516d4e87fcfad35216a",
+    "perf_checks/decode.json": "e087310c3d8c22a5016fc803608ba4225d5e6f848a7473234b5f8f75a037d26d",
+    "perf_checks/measurements.csv": "24616191260cdd31d56a15562419c28b1ca0d7adec4af4cbfb05f21d16b74143",
+    "perf_checks/metadata.json": "faf1906bd81873a54701b1006cdb4c02954b0851571dbb7cd20abf5e156c3566",
+    "perf_checks/normalized_counters.csv": "64c4e7c667446e58822fd72f6fb5d73de4e6b1c15b9d2ef2b2553baef3fc1a62",
+    "perf_checks/raw_stat/gcc_n16384_stat_r1.perf.csv": "35dbbd2e31386604dc4b9489e26ba33f288edaaa6047d74e066eb8dbd6d648b4",
+    "perf_checks/raw_stat/gcc_n16384_stat_r2.perf.csv": "a63f7ec82f1e750be28ab6650fd71d08482a3ba342c85ca649326484c74e8bec",
+    "perf_checks/raw_stat/gcc_n16384_stat_r3.perf.csv": "caba2767717d57819c18ddd28fd052215c829842da41f90a017c247d3456a2ac",
+    "perf_checks/raw_stat/gcc_n16384_stat_r4.perf.csv": "06cda60ca3fdc37d05334576415718c67a70883c8b06696fa678f16091760630",
+    "perf_checks/raw_stat/gcc_n16384_stat_r5.perf.csv": "25b9890a6d93ee47609afa96d950186823737777384b34b777fb20f180f2ee37",
+    "perf_checks/raw_stat/gcc_n16384_stat_r6.perf.csv": "1365fb3ebea3e3e16c38b5e178afa4c52451599f0d2934962b5a6325a1481cce",
+    "perf_checks/raw_stat/gcc_n67108864_stat_r1.perf.csv": "b48ce6a52c6c2aa67840a6c638d1b5dee4b1cfd76eb80e43d3f407e85fea23d6",
+    "perf_checks/raw_stat/gcc_n67108864_stat_r2.perf.csv": "05846ede73ef697a7463ee007eb04a3a4eeef3472ff27a8abde9fea6d9b1f7fd",
+    "perf_checks/raw_stat/gcc_n67108864_stat_r3.perf.csv": "2a390338b205c5b60a8f5735d7ff127864d2da4758d8d51cc86ec5e543ff61ec",
+    "perf_checks/raw_stat/gcc_n67108864_stat_r4.perf.csv": "d4c0733b5a4aefd02c068cb52d75c0dc2b1f2f4314ab94a5e02dc8a3b7bbddd0",
+    "perf_checks/raw_stat/gcc_n67108864_stat_r5.perf.csv": "bf4c1cf98cdd365af01934107dafb721589f99f37a36551dfe1225e67bfa5499",
+    "perf_checks/raw_stat/gcc_n67108864_stat_r6.perf.csv": "1c1d4f3ff419b06a75c1948b01a4815c4d4010b99ee61c22c3fd6ab7599924db",
+    "perf_checks/raw_stat/xl_n16384_stat_r1.perf.csv": "2ffca3e5ac7adf1099d218ae7b3bfd0f427fd4537e50c3ff88c28f71e33dd4c9",
+    "perf_checks/raw_stat/xl_n16384_stat_r2.perf.csv": "b97f43cecc9321968cf3a2d9f34b3acb80adaa89f1e88560256d85221bf23228",
+    "perf_checks/raw_stat/xl_n16384_stat_r3.perf.csv": "1cfabea79bd8b1dc9f309376c3cbbe13bb261cf5331234e5cd90eb5c9468bd41",
+    "perf_checks/raw_stat/xl_n16384_stat_r4.perf.csv": "ca210e91f38a579aa099ed1115e1a901a5ac70859ea0ac948066dfbff679d49d",
+    "perf_checks/raw_stat/xl_n16384_stat_r5.perf.csv": "44c5a9873c14d700f8e5eebd50a68dc46ac78bf4c0ed467f679513baabae0fdd",
+    "perf_checks/raw_stat/xl_n16384_stat_r6.perf.csv": "9b1bd1a7747962770139696c22fe5f41310d93871d982a4a0f5661e2bd448115",
+    "perf_checks/raw_stat/xl_n67108864_interval100_r1.perf.csv": "3b61e3c5c872aa6a3457734934a50dac57192b8ea89736a5d91f2257f58c2804",
+    "perf_checks/raw_stat/xl_n67108864_interval100_r2.perf.csv": "53eca2d5a3fd2948fb902b00e8722ff9615340f5b191d4566553769e1afbf7d8",
+    "perf_checks/raw_stat/xl_n67108864_interval100_r3.perf.csv": "7aba6a17af6f1fd1528fe0855718c5bb1ca4571c08706929cdc69384b2d31933",
+    "perf_checks/raw_stat/xl_n67108864_interval100_r4.perf.csv": "8cb77b0d714f568f854ba7ae6bdda9dda559fdf5408b383b1d0475445893ef90",
+    "perf_checks/raw_stat/xl_n67108864_interval100_r5.perf.csv": "55f626aa919bace6a7f29ba671de7b4b43e71ebc0811e9bb9bb18ae6c4fc9c4f",
+    "perf_checks/raw_stat/xl_n67108864_interval100_r6.perf.csv": "2e81d4c70e273c487dc34c8e9f66335284ff120e9e28b1ecca14af3c2a90eade",
+    "perf_checks/raw_stat/xl_n67108864_interval101_r1.perf.csv": "9a29cd03349b7dce2b6c2e626d2160146262efbcd806b2ed8d8753ddcdec7513",
+    "perf_checks/raw_stat/xl_n67108864_interval101_r2.perf.csv": "22286dbab441412de87708d84f3e39c3569169e3fee4c4de77730f06bf394767",
+    "perf_checks/raw_stat/xl_n67108864_interval101_r3.perf.csv": "4ee169f7f13f03c4b47e9e61c7ba9102ea5e1e6790e8ca57c16a1504fae2b0b8",
+    "perf_checks/raw_stat/xl_n67108864_interval101_r4.perf.csv": "9131b28fe5b1999a28ad1c83e5d9e2b6ddb70a6c8da60d710cc20bbadfb32ee6",
+    "perf_checks/raw_stat/xl_n67108864_interval101_r5.perf.csv": "414be08fb4f08ebec7acee8459b687386c41ec210e345845214479d8c58d0a0b",
+    "perf_checks/raw_stat/xl_n67108864_interval101_r6.perf.csv": "071427f005a3d2a3c8533ecba61b709a65bb657a5a5de405df60566c807da579",
+    "perf_checks/raw_stat/xl_n67108864_stat_r1.perf.csv": "110977e59b7e9e9115d5c01e6947210c712c09b1d06dfac531915ff65fedfb34",
+    "perf_checks/raw_stat/xl_n67108864_stat_r2.perf.csv": "5cecd4f54e7915817d7b413d16db424d6fda75579c771ecbbcae8b4d4cb49c6f",
+    "perf_checks/raw_stat/xl_n67108864_stat_r3.perf.csv": "90b771968a6014b12ed63aadaae25cf28b47322157ac99f302525a150d9211e7",
+    "perf_checks/raw_stat/xl_n67108864_stat_r4.perf.csv": "923ccd2154a1e38e3b17ab53aacfcbc8ad4582bed1592a5b44870edce1aa93fe",
+    "perf_checks/raw_stat/xl_n67108864_stat_r5.perf.csv": "bbcf7e47d2ed45ff40620f1a3d2358e21be1de9ae8b1e686cd2b23080abc7c8d",
+    "perf_checks/raw_stat/xl_n67108864_stat_r6.perf.csv": "4b06de9844f85e199b89d4f16113d0243d4d7645919b407f2f50abcd8a780337",
+    "perf_checks/sample_cpu_summary.csv": "1c790e99cd2394df4ede54cd8b5a01348258f821f7d0b67157bb97c140a304ce",
+    "perf_checks/timing_summary.csv": "47c2dc9c56acb068247ec0744ce968ec9b745c40d064514f61d57a997fb27c23",
+    "perf_checks/trace_summary.json": "5a8c270cbb26644f6c8ed12ccfd84c7b27f4aee45612f623de232266d6b29b1b"
+  }
+}

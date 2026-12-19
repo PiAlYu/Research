@@ -1,0 +1,24 @@
+cff-version: 1.2.0
+message: "При использовании кода или данных укажите репозиторий, версию и идентификаторы измерений."
+title: "Исследование STREAM: компиляторы и размещение памяти на POWER8"
+type: software
+authors:
+  - family-names: "aypir"
+    website: "https://github.com/PiAlYu"
+version: "2026.12"
+date-released: 2026-12-19
+repository-code: "https://github.com/PiAlYu/Research"
+url: "https://github.com/PiAlYu/Research"
+abstract: >-
+  Собственная реализация операций STREAM, сравнение GCC 9.3.1 и IBM XL C/C++
+  13.1.6 на POWER8, исследование масштабирования, размещения памяти,
+  машинного кода, аппаратных счётчиков и закрепления потоков.
+  Содержит опубликованный снимок таблиц, описание методики и инструкции
+  воспроизведения. Измерения относятся к производной реализации STREAM.
+keywords:
+  - STREAM
+  - memory-bandwidth
+  - POWER8
+  - OpenMP
+  - compiler-comparison
+  - reproducible-research

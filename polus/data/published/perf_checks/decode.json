@@ -1,0 +1,5 @@
+{
+  "finished_utc": "2026-11-21T21:47:36.388767",
+  "command": "perf script -i PROFILE -F tid,cpu,time,ip,sym",
+  "stderr": "separate .samples.stderr.log files; raw perf.data unchanged"
+}

@@ -1,5 +1,6 @@
 """Графики актуальных измерений своей реализации STREAM на Polus."""
 import csv
+import gzip
 import json
 import statistics
 import sys
@@ -27,7 +28,8 @@ METRICS = {"ipc": "Инструкций за такт",
 def load_csv(path):
     if not path.exists():
         return []
-    with path.open(encoding="utf-8", newline="") as inp:
+    opener = gzip.open if path.suffix == ".gz" else open
+    with opener(path, "rt", encoding="utf-8", newline="") as inp:
         return list(csv.DictReader(inp))
 
 
@@ -47,15 +49,19 @@ def compiler_label(name):
 
 def load_data():
     data = ROOT / "data"
-    speeds = load_csv(data / "measurements.csv")
-    counters = load_csv(data / "counters.csv")
-    for manifest in sorted((data / "campaigns").glob("*/manifest.json"), key=lambda p: p.stat().st_mtime):
+    published = data / "published"
+    source = published if (published / "manifest.json").exists() else data
+    suffix = ".gz" if source == published else ""
+    speeds = load_csv(source / ("measurements.csv" + suffix))
+    counters = load_csv(source / ("counters.csv" + suffix))
+    for manifest in sorted((data / "campaigns").glob("*/manifest.json"),
+                           key=lambda p: int(p.parent.name.split("_")[-1])):
         info = json.loads(manifest.read_text(encoding="utf-8"))
         if info["status"] != "complete" or info["stage"] == "check":
             continue
         new_speeds = load_csv(manifest.parent / "measurements.csv")
         new_counters = load_csv(manifest.parent / "counters.csv")
-        fields = ("compiler", "profile", "memory", "n", "stage")
+        fields = ("compiler", "profile", "memory", "n")
         replaced = {tuple(row[k] for k in fields) for row in new_speeds}
         # Новая законченная серия заменяет прежние замеры той же конфигурации.
         speeds = [row for row in speeds if tuple(row[k] for k in fields) not in replaced]
@@ -146,7 +152,7 @@ def main():
         plt.close(fig)
 
     sweep = [r for r in speed_summary if r["stage"] == "sweep" and r["memory"] == "local" and r["profile"] in standard]
-    # Для 2+2 и 5+5 пока есть только точка RAM: показываем её без выдуманной линии.
+    # Если для профиля есть только точка RAM, добавляем её к графику размеров.
     sweep_keys = {(r["compiler"], r["profile"], r["n"], r["metric"]) for r in sweep}
     sweep += [r for r in speed_summary if r["stage"] == "ram" and r["memory"] == "local"
               and r["profile"] in standard
